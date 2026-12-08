@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Care coordinator requests a 45-minute quarterly care plan meeting for Lillian Chen on December 10 or 11.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-12-10T14:00:00\",\n      \"length_minutes\": 45\n    },\n    {\n      \"start\": \"2026-12-11T10:00:00\",\n      \"length_minutes\": 45\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Lillian Chen quarterly care plan meeting\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "414Pa_aKF-mcur8PrbCNsQg",
+ "usageMetadata": {
+  "candidatesTokenCount": 210,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 210
+   }
+  ],
+  "promptTokenCount": 1539,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1539
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 517,
+  "totalTokenCount": 2266
+ }
+}

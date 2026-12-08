@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="steward-token" content="__TOKEN__">
+<title>Steward</title>
+<link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/ui/app.css">
+<!-- Layout and card styles adapted from the Loki Mode dashboard (MIT); see THIRD_PARTY_NOTICES.md. -->
+</head>
+<body>
+<header class="header">
+  <div class="logo">
+    <svg class="logo-icon" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#D85A30"/><circle cx="32" cy="32" r="22" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="7 4.5"/><circle cx="32" cy="32" r="19" fill="#fff"/><text x="32" y="42" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="700" fill="#D85A30" text-anchor="middle">S</text></svg>
+    <div>
+      <h1 class="logo-text">Steward</h1>
+      <div class="logo-sub" data-i18n="logo_sub">unattended Gmail and Calendar agent</div>
+    </div>
+  </div>
+  <div class="status-bar">
+    <div class="status-item"><span class="status-dot" id="worker-dot"></span><span id="worker-text">connecting…</span></div>
+    <div class="status-item" id="next-item"><span class="muted" data-i18n="next_run">next run</span> <span id="next-run">–</span></div>
+    <button class="gmail-btn" id="gmail-btn" type="button" aria-haspopup="dialog" aria-label="Connect Gmail"><svg class="gmail-mark" viewBox="0 0 24 24" aria-hidden="true"><path class="gm-l" d="M4 18.5V7"/><path class="gm-r" d="M20 7v11.5"/><path class="gm-v" d="M4 7l8 6.5L20 7"/></svg></button>
+    <button class="btn btn-model" id="model-btn" type="button" aria-haspopup="dialog"><span class="model-dot" id="model-dot"></span><span id="model-label">Model</span></button>
+    <a class="btn" href="/inbox" data-i18n="approvals_phone">Approvals</a>
+    <button class="btn" id="run-now" type="button" data-i18n="run_now">Run now</button>
+    <button class="btn" id="resume" type="button" hidden data-i18n="resume">Resume</button>
+    <button class="btn btn-stop" id="stop" type="button" data-i18n="stop">STOP</button>
+  </div>
+</header>
+
+<div class="banner" id="banner" hidden></div>
+
+<dialog class="model-dialog" id="model-dialog" aria-labelledby="model-title">
+  <form method="dialog" id="model-form" autocomplete="off">
+    <div class="ai-top"><h2 id="model-title" data-i18n="model_title">Settings</h2><button class="btn" id="model-close" type="button" data-i18n="model_close">Done</button></div>
+    <div class="group-title" data-i18n="ai_group">AI service</div>
+    <div class="ai-card">
+      <label class="field"><span data-i18n="ai_service">Service</span>
+        <select id="ai-provider"><option value="openai" data-i18n="ai_openai">OpenAI-compatible (local MLX / Ollama / OpenAI)</option><option value="anthropic">Anthropic</option><option value="gemini">Gemini</option><option value="mock" data-i18n="ai_rules">AI features off (built-in rules)</option></select></label>
+      <label class="field"><span data-i18n="ai_address">Address</span><input id="ai-address" type="text" inputmode="url" spellcheck="false" autocapitalize="off"></label>
+      <label class="field"><span data-i18n="ai_model">Model</span><input id="ai-model" type="text" spellcheck="false" autocapitalize="off" list="ai-models"></label>
+      <datalist id="ai-models"></datalist>
+      <label class="field"><span data-i18n="ai_key">API key (leave empty for a local model)</span>
+        <input id="ai-key" type="password" autocomplete="new-password" spellcheck="false" autocapitalize="off" data-1p-ignore data-lpignore="true"></label>
+      <label class="field"><span data-i18n="ai_prefix">System prompt prefix (/no_think turns off thinking for SmolLM3/Qwen3)</span><input id="ai-prefix" type="text" spellcheck="false" autocapitalize="off"></label>
+      <div class="ai-row"><button class="btn btn-ink" id="ai-check" type="button" data-i18n="ai_check">Check Connection &amp; Save</button><span class="faint" id="ai-result" role="status" aria-live="polite"></span></div>
+    </div>
+    <p class="faint ai-note" id="ai-note" data-i18n="ai_note">The key stays on this computer, encrypted.</p>
+    <p class="faint ai-note" id="ai-env" hidden></p>
+    <p class="ai-note ai-problem" id="ai-problem" role="status" hidden></p>
+  </form>
+</dialog>
+
+<dialog class="model-dialog gmail-dialog" id="gmail-dialog" aria-labelledby="gmail-title">
+  <form method="dialog" id="gmail-form" autocomplete="off">
+    <div class="ai-top"><h2 id="gmail-title">Gmail</h2><button class="btn" id="gmail-close" type="button" data-i18n="model_close">Done</button></div>
+    <svg class="gmail-link" id="gmail-link" viewBox="0 0 320 64" role="img" aria-label="Gmail to Steward's inbox" data-i18n-aria="gm_link">
+      <circle class="gl-ring" cx="36" cy="32" r="24"/>
+      <g transform="translate(20 16) scale(1.34)"><path class="gm-l" d="M4 18.5V7"/><path class="gm-r" d="M20 7v11.5"/><path class="gm-v" d="M4 7l8 6.5L20 7"/></g>
+      <path class="gl-rail" d="M68 32H244"/><path class="gl-line" pathLength="1" d="M68 32H244"/>
+      <circle class="gl-dot" cx="244" cy="32" r="6"/>
+      <rect class="gl-tile" x="260" y="12" width="48" height="40" rx="8"/><path class="gl-env" d="M270 24l14 10 14-10"/>
+    </svg>
+    <div class="gmail-chips"><span class="chip" data-i18n="gm_scope_mail">Gmail</span><span class="chip" data-i18n="gm_scope_busy">Calendar free/busy</span><span class="chip" data-i18n="gm_scope_events">Calendar events</span></div>
+    <label class="gmail-drop" id="gmail-drop"><input id="gmail-file" type="file" accept=".json,application/json"><span id="gmail-drop-text" data-i18n="gm_drop">Drop the Google client file</span></label>
+    <div class="ai-row"><button class="btn btn-ink" id="gmail-connect" type="button" data-i18n="gm_connect">Connect Gmail</button>
+      <button class="btn" id="gmail-disconnect" type="button" hidden data-i18n="gm_disconnect">Disconnect</button></div>
+    <p class="faint ai-note" id="gmail-status" role="status" aria-live="polite"></p>
+  </form>
+</dialog>
+
+<nav class="tabs" aria-label="Screens" data-i18n-aria="tabs_aria">
+  <a href="#week" data-tab="week" data-i18n="tab_week">Your week</a>
+  <a href="#keys" data-tab="keys" data-i18n="tab_keys">Keys</a>
+  <a href="#overview" data-tab="overview" data-i18n="tab_overview">Overview</a>
+  <a href="#live" data-tab="live" data-i18n="tab_live">Live</a>
+  <a href="#mail" data-tab="mail" data-i18n="tab_mail">Mail</a>
+  <a href="#meetings" data-tab="meetings" data-i18n="tab_meetings">Meetings</a>
+  <a href="#safety" data-tab="safety" data-i18n="tab_safety">Safety</a>
+  <a href="#runs" data-tab="runs" data-i18n="tab_runs">Runs &amp; audit</a>
+</nav>
+
+<main>
+<section class="screen" id="screen-week" hidden>
+  <div class="toolbar week-bar">
+    <button class="btn btn-primary" id="week-play" type="button">Replay the week</button>
+    <button class="btn" id="week-speed" type="button">1×</button>
+    <input id="week-scrub" type="range" min="0" max="0" value="0" aria-label="Step through the week" data-i18n-aria="scrub">
+    <button class="btn" id="week-live" type="button" data-i18n="now_btn">Now</button>
+    <button class="btn" id="week-ring" type="button" hidden title="Sandbox: a stranger writes to you" data-i18n="ring" data-i18n-title="ring_title">Ring the bell</button>
+    <span class="week-clock" id="week-clock"></span>
+  </div>
+  <div class="week-bell" id="week-bell" hidden></div>
+  <div class="week-stage" id="week-stage"></div>
+  <div class="week-caption" id="week-caption" aria-live="polite"></div>
+  <div class="week-stats" id="week-stats"></div>
+  <div class="week-toast" id="week-toast" role="status" aria-live="polite" hidden></div>
+</section>
+
+<section class="screen" id="screen-keys" hidden>
+  <div class="section">
+    <h2 class="section-title" data-i18n="keys_title">Approval for your inbox</h2>
+    <div class="stats" id="keys-stats"></div>
+    <div class="card"><div id="keys-baseline"></div>
+      <p class="muted small" data-i18n="keys_note">Replies stay in their thread, to one person, and wait 15 seconds for Undo.</p></div>
+  </div>
+  <div class="section">
+    <h2 class="section-title" data-i18n="keys_book">Book without asking (keys.md)</h2>
+    <div id="keys-problems"></div>
+    <table class="table" id="keys-table"><thead><tr><th data-i18n="th_who">Who</th><th data-i18n="th_until">Until</th><th data-i18n="th_state">State</th><th data-i18n="th_from">From</th><th></th></tr></thead><tbody></tbody></table>
+  </div>
+  <div class="section two">
+    <div class="card"><h3 class="card-title" data-i18n="never_title">Never</h3><div id="keys-never"></div></div>
+    <div class="card"><h3 class="card-title" data-i18n="permits_title">One-time permits</h3>
+      <table class="table" id="keys-permits"><thead><tr><th data-i18n="th_permit">Permit</th><th data-i18n="th_answer">Answer</th><th data-i18n="th_state">State</th><th data-i18n="th_when">When</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="section">
+    <h2 class="section-title"><span data-i18n="tasks_title">Tasks you approved</span> <span class="queue-count" id="tasks-count">0</span></h2>
+    <div class="cards" id="keys-tasks"></div>
+  </div>
+</section>
+
+<section class="screen" id="screen-overview" hidden>
+  <div class="section">
+    <h2 class="section-title"><span data-i18n="today">Today</span> <span class="muted" id="today-label"></span></h2>
+    <div class="stats" id="today-stats"></div>
+  </div>
+  <div class="section">
+    <h2 class="section-title"><span data-i18n="needs_you">Needs you</span> <span class="queue-count" id="needs-count">0</span></h2>
+    <div class="cards" id="needs-you"></div>
+  </div>
+  <div class="section two">
+    <div class="card">
+      <h3 class="card-title" data-i18n="worker">Worker</h3>
+      <dl class="kv" id="worker-kv"></dl>
+    </div>
+    <div class="card">
+      <h3 class="card-title" data-i18n="kill_switch">Kill switch</h3>
+      <dl class="kv" id="kill-kv"></dl>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="screen-live" hidden>
+  <div class="section">
+    <h2 class="section-title"><span data-i18n="this_run">This run</span> <span class="muted" id="live-run"></span></h2>
+    <div class="stats" id="live-stats"></div>
+  </div>
+  <div class="section">
+    <h2 class="section-title" data-i18n="outbox_title">Outbox (the undo window)</h2>
+    <div class="queue-columns">
+      <div class="queue-column pending"><div class="queue-header"><span class="queue-title" data-i18n="q_waiting">Waiting to send</span><span class="queue-count" id="q-waiting-n">0</span></div><div id="q-waiting"></div></div>
+      <div class="queue-column completed"><div class="queue-header"><span class="queue-title" data-i18n="q_sent">Sent</span><span class="queue-count" id="q-sent-n">0</span></div><div id="q-sent"></div></div>
+      <div class="queue-column in-progress"><div class="queue-header"><span class="queue-title" data-i18n="q_cancelled">Undone or cancelled</span><span class="queue-count" id="q-cancelled-n">0</span></div><div id="q-cancelled"></div></div>
+      <div class="queue-column failed"><div class="queue-header"><span class="queue-title" data-i18n="q_failed">Failed</span><span class="queue-count" id="q-failed-n">0</span></div><div id="q-failed"></div></div>
+    </div>
+  </div>
+  <div class="section two">
+    <div class="card">
+      <h3 class="card-title" data-i18n="steps_live">Steps, as they happen</h3>
+      <ol class="timeline" id="live-events"></ol>
+    </div>
+    <div class="card">
+      <h3 class="card-title" data-i18n="breakers">Circuit breakers</h3>
+      <table class="table" id="live-breakers"><thead><tr><th data-i18n="th_breaker">Breaker</th><th data-i18n="th_now">Now</th><th data-i18n="th_trips">Trips at</th></tr></thead><tbody></tbody></table>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="screen-mail" hidden>
+  <div class="toolbar">
+    <label><span data-i18n="lane_label">Lane</span> <select id="mail-lane"><option value="" data-i18n="all">all</option></select></label>
+    <label><span data-i18n="outcome_label">Outcome</span> <select id="mail-outcome"><option value="" data-i18n="all">all</option></select></label>
+    <input id="mail-q" type="search" placeholder="sender or subject" aria-label="Search sender or subject" data-i18n-ph="mail_q" data-i18n-aria="mail_q_aria">
+    <span class="muted" id="mail-count"></span>
+  </div>
+  <div class="split">
+    <div class="cards list" id="mail-list"></div>
+    <aside class="card detail" id="mail-detail"><p class="muted" data-i18n="mail_pick">Pick an email</p></aside>
+  </div>
+</section>
+
+<section class="screen" id="screen-meetings" hidden>
+  <div class="section">
+    <div class="toolbar">
+      <h2 class="section-title"><span data-i18n="calendar">Calendar</span> <span class="muted" id="cal-range"></span></h2>
+      <button class="btn" id="cal-prev" type="button" data-i18n="prev_week">‹ week</button>
+      <button class="btn" id="cal-today" type="button" data-i18n="this_week">this week</button>
+      <button class="btn" id="cal-next" type="button" data-i18n="next_week">week ›</button>
+      <span class="legend"><span class="chip meeting" data-i18n="chip_meeting">meeting Steward booked</span><span class="chip hold" data-i18n="chip_hold">time Steward is holding</span></span>
+    </div>
+    <div class="week" id="cal-week"></div>
+  </div>
+  <div class="section">
+    <h2 class="section-title"><span data-i18n="negotiations">Negotiations</span> <span class="queue-count" id="neg-count">0</span></h2>
+    <div class="cards" id="negotiations"></div>
+  </div>
+</section>
+
+<section class="screen" id="screen-safety" hidden>
+  <div class="section two">
+    <div class="card">
+      <h3 class="card-title" data-i18n="kill_switch">Kill switch</h3>
+      <dl class="kv" id="safety-kill"></dl>
+      <p class="muted small"><span data-i18n="safety_help1">Also stops: </span><code>python -m steward stop</code><span data-i18n="safety_help2">, Ctrl-C, a STOP email from you, any breaker</span></p>
+    </div>
+    <div class="card">
+      <h3 class="card-title" data-i18n="blocks_by_rule">Guard blocks by rule</h3>
+      <div id="safety-rules"></div>
+    </div>
+  </div>
+  <div class="section">
+    <h2 class="section-title"><span data-i18n="breakers">Circuit breakers</span> <span class="muted" id="safety-breakers-run"></span></h2>
+    <table class="table" id="safety-breakers"><thead><tr><th data-i18n="th_breaker">Breaker</th><th data-i18n="th_now">Now</th><th data-i18n="th_trips">Trips at</th><th></th></tr></thead><tbody></tbody></table>
+  </div>
+  <div class="section">
+    <h2 class="section-title" data-i18n="kill_reports">Kill reports</h2>
+    <table class="table" id="safety-reports"><thead><tr><th data-i18n="th_when">When</th><th data-i18n="th_tripped_by">Tripped by</th><th data-i18n="th_why">Why</th><th data-i18n="th_stopped_in">Stopped in</th><th data-i18n="th_cancelled">Cancelled before sending</th><th data-i18n="th_done">Already done</th></tr></thead><tbody></tbody></table>
+  </div>
+  <div class="section">
+    <h2 class="section-title"><span data-i18n="held_title">Held as suspicious</span> <span class="queue-count" id="held-count">0</span></h2>
+    <div class="cards" id="safety-held"></div>
+  </div>
+  <div class="section">
+    <h2 class="section-title" data-i18n="refused_title">Refused steps, breaker trips and stops</h2>
+    <table class="table" id="safety-events"><thead><tr><th data-i18n="th_when">When</th><th data-i18n="th_what">What</th><th data-i18n="th_rule">Rule</th><th data-i18n="th_detail">Detail</th></tr></thead><tbody></tbody></table>
+  </div>
+</section>
+
+<section class="screen" id="screen-runs" hidden>
+  <div class="split">
+    <div class="card list">
+      <div class="toolbar">
+        <h3 class="card-title"><span data-i18n="runs_title">Runs</span> <span class="muted" id="runs-count"></span></h3>
+        <label><input type="checkbox" id="runs-empty"> <span data-i18n="runs_empty">include runs that found no mail</span></label>
+      </div>
+      <table class="table clickable" id="runs"><thead><tr><th data-i18n="th_started">Started</th><th data-i18n="th_result">Result</th><th data-i18n="th_emails">Emails</th><th data-i18n="th_blocked">Blocked</th><th data-i18n="th_cost">Cost</th><th data-i18n="th_chain">Hash chain</th></tr></thead><tbody></tbody></table>
+    </div>
+    <aside class="card detail" id="run-detail"><p class="muted"><span data-i18n="run_pick1">Pick a run · verify: </span><code>python -m steward replay --check</code></p></aside>
+  </div>
+  <div class="section">
+    <h2 class="section-title" data-i18n="api_changes">Changes made through the API</h2>
+    <table class="table" id="audit"><thead><tr><th data-i18n="th_when">When</th><th data-i18n="th_request">Request</th><th data-i18n="th_answer">Answer</th><th data-i18n="th_detail">Detail</th></tr></thead><tbody></tbody></table>
+  </div>
+</section>
+</main>
+
+<footer class="last-updated"><span id="last-updated">Last updated: –</span> · <a href="/api/v1/openapi.json">API</a></footer>
+<script src="/ui/app.js"></script>
+</body>
+</html>

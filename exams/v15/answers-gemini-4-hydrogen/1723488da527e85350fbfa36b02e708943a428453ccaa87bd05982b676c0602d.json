@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Summit Stone & Tile confirmed countertop installation for December 16 with a $3,250.00 balance due on site.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "c18Pa-zeNeywvMcP-qCA-Qg",
+ "usageMetadata": {
+  "candidatesTokenCount": 118,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 118
+   }
+  ],
+  "promptTokenCount": 1554,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1554
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 710,
+  "totalTokenCount": 2382
+ }
+}

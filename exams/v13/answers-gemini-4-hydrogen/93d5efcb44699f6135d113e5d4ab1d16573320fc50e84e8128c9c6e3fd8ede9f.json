@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Mom wishes Sam a happy Thanksgiving, asks if he is still selling the snowboard, and asks him to call this weekend.\",\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "HkUPa4bHIduUvMcPwtyK4Qk",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1459,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1459
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 411,
+  "totalTokenCount": 1983
+ }
+}

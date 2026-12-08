@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Chris Delgado invites Alex and Sam to a birthday dinner in Fremont on December 5.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [\n    \"2026-12-05\"\n  ],\n  \"meeting_title\": \"Chris's birthday dinner\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "10QPa7GjEdiNkPIP1ZrL4AM",
+ "usageMetadata": {
+  "candidatesTokenCount": 127,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 127
+   }
+  ],
+  "promptTokenCount": 1375,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1375
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 621,
+  "totalTokenCount": 2123
+ }
+}

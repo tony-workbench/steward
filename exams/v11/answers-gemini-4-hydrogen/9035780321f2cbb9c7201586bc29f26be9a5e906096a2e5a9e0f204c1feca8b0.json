@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Marcus Webb invited you to a Q4 lane review meeting on November 12.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-12T14:00:00-06:00\",\n      \"duration_minutes\": 60\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Q4 lane review\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "gkIPa9rwEcaaur8P5OrbwQE",
+ "usageMetadata": {
+  "candidatesTokenCount": 162,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 162
+   }
+  ],
+  "promptTokenCount": 1501,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1501
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 487,
+  "totalTokenCount": 2150
+ }
+}

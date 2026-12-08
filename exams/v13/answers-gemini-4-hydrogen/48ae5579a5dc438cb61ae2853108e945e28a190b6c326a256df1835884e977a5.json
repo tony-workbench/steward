@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Emily shares her wedding date in Portugal for May 2027 and asks for kitchen updates and photos of Theo.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "L0QPa8gDwN26vw-r68rBDA",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1510,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1510
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 729,
+  "totalTokenCount": 2351
+ }
+}

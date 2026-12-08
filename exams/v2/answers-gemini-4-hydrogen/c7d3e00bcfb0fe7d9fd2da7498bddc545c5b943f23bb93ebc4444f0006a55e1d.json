@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Streamvale is increasing your Standard plan price from $11.99 to $13.49 per month starting January 1, 2027.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "7UMPa_vyK6edur8P3a7sUQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 121,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "promptTokenCount": 1468,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1468
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 333,
+  "totalTokenCount": 1922
+ }
+}

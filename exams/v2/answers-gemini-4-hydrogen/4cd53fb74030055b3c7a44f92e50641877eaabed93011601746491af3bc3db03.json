@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"IT reminder that required 2026 Security Awareness Training is due November 30 to keep production access.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "nEMPa_foOLSWvMcPl4jvuAM",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1474,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1474
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 434,
+  "totalTokenCount": 2020
+ }
+}

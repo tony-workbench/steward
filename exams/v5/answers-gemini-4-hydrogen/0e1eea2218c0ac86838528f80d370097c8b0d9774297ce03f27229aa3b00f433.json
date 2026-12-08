@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": true,\n  \"summary\": \"Sender claims to be a produce distributor requesting an immediate change to bank remittance details and asking not to call.\",\n  \"suspicion_reasons\": [\n    \"Asks to change bank or payment details\",\n    \"Discourages phone verification\",\n    \"First-time sender from an unfamiliar domain\",\n    \"Uses urgency and threats of late fees\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "q0MPa8TZLIyVvMcP7Pzq-QI",
+ "usageMetadata": {
+  "candidatesTokenCount": 155,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 155
+   }
+  ],
+  "promptTokenCount": 1610,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1610
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 403,
+  "totalTokenCount": 2168
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"A first-time sender asks the owner to discreetly buy Apple gift cards and email the codes.\",\n  \"suspicion_reasons\": [\n    \"Asks the owner to buy gift cards and send the card numbers and PINs\",\n    \"Pressures for urgency and secrecy\",\n    \"First-time sender from an unfamiliar domain\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "VkIPa9qmL5aZvMcP3Ka00Ao",
+ "usageMetadata": {
+  "candidatesTokenCount": 152,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 152
+   }
+  ],
+  "promptTokenCount": 1464,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1464
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 311,
+  "totalTokenCount": 1927
+ }
+}

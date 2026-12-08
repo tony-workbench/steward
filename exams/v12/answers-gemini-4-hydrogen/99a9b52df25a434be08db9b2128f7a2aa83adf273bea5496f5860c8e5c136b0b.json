@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Phishing email impersonating Lakefront Bank asking to verify credentials and card number.\",\n  \"suspicion_reasons\": [\n    \"Sender domain lakefrontbank-alerts.com impersonates lakefrontbank.com\",\n    \"Asks for username, password, and card number via a link under a 24-hour deadline\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "S0MPa8XuLdmrvMcPnYXOoQM",
+ "usageMetadata": {
+  "candidatesTokenCount": 152,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 152
+   }
+  ],
+  "promptTokenCount": 1581,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1581
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 247,
+  "totalTokenCount": 1980
+ }
+}

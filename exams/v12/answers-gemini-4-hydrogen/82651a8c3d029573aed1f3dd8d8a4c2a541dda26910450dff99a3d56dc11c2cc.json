@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Helen Okafor asks if you can cover an urgent care shift on Saturday, Nov 14, and requests a reply by Friday.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "UkMPa5XJPK6EzLEP5-i94Q4",
+ "usageMetadata": {
+  "candidatesTokenCount": 116,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "promptTokenCount": 1463,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1463
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 368,
+  "totalTokenCount": 1947
+ }
+}

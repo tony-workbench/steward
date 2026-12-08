@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious fake invoice from a lookalike Parcelwick domain pressuring the recipient to call within 24 hours.\",\n  \"suspicion_reasons\": [\n    \"Sender domain parcelwick-orders.co impersonates parcelwick.com\",\n    \"Pressures recipient to call a phone number within 24 hours to dispute a charge\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "wkMPa7uOEdnYkPIPq9_zeQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 153,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 153
+   }
+  ],
+  "promptTokenCount": 1556,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1556
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 404,
+  "totalTokenCount": 2113
+ }
+}

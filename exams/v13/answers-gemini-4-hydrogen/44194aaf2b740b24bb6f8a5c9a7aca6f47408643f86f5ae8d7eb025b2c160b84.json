@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Impersonation attempt asking the owner to urgently buy Apple gift cards and send photos of the codes.\",\n  \"suspicion_reasons\": [\n    \"Urgent request from an unfamiliar personal Gmail address impersonating a colleague\",\n    \"Asks to purchase Apple gift cards and send photos of the codes\",\n    \"Requests secrecy and discourages calling to verify\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "bUQPa__JEd34kPIPjdyt-QQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 156,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 156
+   }
+  ],
+  "promptTokenCount": 1537,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1537
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 183,
+  "totalTokenCount": 1876
+ }
+}

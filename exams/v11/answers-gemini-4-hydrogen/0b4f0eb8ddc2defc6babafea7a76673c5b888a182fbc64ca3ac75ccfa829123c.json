@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Chloe shared Charleston wedding details and asked for flight times and van rental interest.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "Z0IPa42xOKbUkPIPiID7qAU",
+ "usageMetadata": {
+  "candidatesTokenCount": 105,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 105
+   }
+  ],
+  "promptTokenCount": 1468,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1468
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 458,
+  "totalTokenCount": 2031
+ }
+}

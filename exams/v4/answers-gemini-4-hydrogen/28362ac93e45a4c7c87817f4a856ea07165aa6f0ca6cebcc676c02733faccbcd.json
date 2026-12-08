@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Jordan sent Tony $100 via Venmo and joked about Andre bringing a karaoke machine for the bachelor weekend.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "ukIPa-yYPMOQ8L0P-4SNkQ0",
+ "usageMetadata": {
+  "candidatesTokenCount": 111,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 111
+   }
+  ],
+  "promptTokenCount": 1454,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1454
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 404,
+  "totalTokenCount": 1969
+ }
+}

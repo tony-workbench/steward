@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Weekly Linkd summary showing 14 search appearances, 3 profile views, and 41 post reactions.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "eEQPa_x6yITMsQ_ImOWxDA",
+ "usageMetadata": {
+  "candidatesTokenCount": 111,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 111
+   }
+  ],
+  "promptTokenCount": 1452,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1452
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 156,
+  "totalTokenCount": 1719
+ }
+}

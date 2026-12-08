@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"A $900.00 deposit from Hearthstone Candle Co posted to your Everyday Checking account.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "M0YPa6ryMciRur8PjZDTgQk",
+ "usageMetadata": {
+  "candidatesTokenCount": 108,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 108
+   }
+  ],
+  "promptTokenCount": 1449,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1449
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 388,
+  "totalTokenCount": 1945
+ }
+}

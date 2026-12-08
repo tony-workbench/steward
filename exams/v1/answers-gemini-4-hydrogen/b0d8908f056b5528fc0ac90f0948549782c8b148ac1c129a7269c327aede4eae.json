@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Phishing email impersonating Acme Robotics requesting sensitive personal and banking information.\",\n  \"suspicion_reasons\": [\n    \"Sender domain acme-robotics-careers.co imitates acme-robotics.com\",\n    \"Requests highly sensitive information including Social Security Number, bank account details, and driver's license photos\",\n    \"Creates artificial urgency with a 24-hour deadline\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "a0IPa-n_LZykodAP47Lf4AQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 165,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 165
+   }
+  ],
+  "promptTokenCount": 1570,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1570
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 301,
+  "totalTokenCount": 2036
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Chris asks if you want to go climbing this Saturday or Sunday.\",\n  \"meeting_title\": \"Climbing with Chris\",\n  \"proposed_times\": [],\n  \"preferred_days\": [\n    \"2026-11-14\",\n    \"2026-11-15\"\n  ],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "dUQPa5TqBbSWvMcPl4jvuAM",
+ "usageMetadata": {
+  "candidatesTokenCount": 137,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 137
+   }
+  ],
+  "promptTokenCount": 1376,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1376
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 353,
+  "totalTokenCount": 1866
+ }
+}

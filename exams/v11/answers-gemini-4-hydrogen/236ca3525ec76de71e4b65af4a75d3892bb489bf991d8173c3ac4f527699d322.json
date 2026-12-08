@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Professor Linda Cho shared midterm project guidelines and a November 15 deadline for Applied SQL for Analytics.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "XUIPa_LaOcG78L0PmK7-sAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 109,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 109
+   }
+  ],
+  "promptTokenCount": 1478,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1478
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 435,
+  "totalTokenCount": 2022
+ }
+}

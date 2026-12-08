@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Maya requested your review on pull request 142 for pinecrest/trailmate before cutting build 319.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "kkMPa7udG-6LkPIPlr7fyQM",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1511,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1511
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 463,
+  "totalTokenCount": 2087
+ }
+}

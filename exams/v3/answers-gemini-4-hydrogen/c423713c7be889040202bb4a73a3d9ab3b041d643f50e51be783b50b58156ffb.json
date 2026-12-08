@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Renata reminds Tony to sign and date her license form due tomorrow, and asks about the 25th.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "fEQPa_vbArXA8L0P3NTSqAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 111,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 111
+   }
+  ],
+  "promptTokenCount": 1402,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1402
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 394,
+  "totalTokenCount": 1907
+ }
+}

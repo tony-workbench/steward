@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Priya shared positive feedback from the exec readout and asked Morgan to review her edits on Monday.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "K0YPa79D45m6vw-slu-wDA",
+ "usageMetadata": {
+  "candidatesTokenCount": 108,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 108
+   }
+  ],
+  "promptTokenCount": 1467,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1467
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 595,
+  "totalTokenCount": 2170
+ }
+}

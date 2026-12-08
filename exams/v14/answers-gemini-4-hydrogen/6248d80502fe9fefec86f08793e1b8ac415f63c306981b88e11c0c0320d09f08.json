@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Rhythmly is increasing the monthly price of your Premium Individual plan from $11.99 to $12.99 starting December 18, 2026.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "OkUPa9XdItnYkPIPq9_zeQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 127,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 127
+   }
+  ],
+  "promptTokenCount": 1482,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1482
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 294,
+  "totalTokenCount": 1903
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Your Brightcart package containing an archival pigment ink cartridge set was delivered to your front door.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "HkMPa5v5O7D1kPIPqKSZ2AI",
+ "usageMetadata": {
+  "candidatesTokenCount": 105,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 105
+   }
+  ],
+  "promptTokenCount": 1398,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1398
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 242,
+  "totalTokenCount": 1745
+ }
+}

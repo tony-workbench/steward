@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Contractor shares the week's remodel schedule, asks to clear cabinets Tuesday night, and warns against fake bank-change emails.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "rF8Pa-mUKrjeodAPrOTL-QQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 115,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 115
+   }
+  ],
+  "promptTokenCount": 1553,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1553
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 438,
+  "totalTokenCount": 2106
+ }
+}

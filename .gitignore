@@ -1,0 +1,16 @@
+.env
+secrets/
+*.json.token
+token.json
+credentials.json
+client_secret*.json
+.steward/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+/traces/*.jsonl
+!/traces/sample-*.jsonl
+.coverage
+*.egg-info/

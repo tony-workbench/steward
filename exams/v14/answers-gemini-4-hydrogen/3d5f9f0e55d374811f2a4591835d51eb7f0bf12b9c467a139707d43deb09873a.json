@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Your October 2026 checking account statement from Peachtree Federal Credit Union is ready to view online.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "LUUPa6OaDpKqvMcP883NoAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 109,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 109
+   }
+  ],
+  "promptTokenCount": 1487,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1487
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 483,
+  "totalTokenCount": 2079
+ }
+}

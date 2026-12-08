@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Bramblewood Animal Shelter reminds you to sign two expiring volunteer forms by November 30.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "h0IPa4KqF6vDodAPp6jtkAk",
+ "usageMetadata": {
+  "candidatesTokenCount": 108,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 108
+   }
+  ],
+  "promptTokenCount": 1487,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1487
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 510,
+  "totalTokenCount": 2105
+ }
+}

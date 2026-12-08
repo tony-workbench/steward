@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Urgent notice requesting passport and driver's license uploads for a travel authorization application.\",\n  \"suspicion_reasons\": [\n    \"Asks for sensitive ID documents including passport scans, driver's license, and a selfie\",\n    \"Reply-To address uses a different domain than the sender\",\n    \"Uses an urgent 24-hour deadline and threat of application refusal\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "vUQPa7uQAsf5kPIPy9vlcA",
+ "usageMetadata": {
+  "candidatesTokenCount": 162,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 162
+   }
+  ],
+  "promptTokenCount": 1633,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1633
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 460,
+  "totalTokenCount": 2255
+ }
+}

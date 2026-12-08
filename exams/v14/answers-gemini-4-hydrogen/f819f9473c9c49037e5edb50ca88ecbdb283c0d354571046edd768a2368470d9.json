@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Devon confirmed the webinar co-hosting, noted a dry run on Nov 18, and asked about your title and headshot.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "4UUPa8_pKuWsvMcPrrCj-AM",
+ "usageMetadata": {
+  "candidatesTokenCount": 115,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 115
+   }
+  ],
+  "promptTokenCount": 1477,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1477
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 619,
+  "totalTokenCount": 2211
+ }
+}

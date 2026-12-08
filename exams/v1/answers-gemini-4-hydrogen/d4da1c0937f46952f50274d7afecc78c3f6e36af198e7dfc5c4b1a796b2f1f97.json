@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Lena Marsh proposes a 30-minute first conversation about the Platform Engineer role on November 16 or 17.\",\n  \"meeting_title\": \"First conversation - Platform Engineer\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-16T12:30:00-08:00\",\n      \"duration_minutes\": 30\n    },\n    {\n      \"start\": \"2026-11-17T12:30:00-08:00\",\n      \"duration_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "wUIPa4KPDNO_odAP_uCqmQ8",
+ "usageMetadata": {
+  "candidatesTokenCount": 220,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 220
+   }
+  ],
+  "promptTokenCount": 1438,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1438
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 634,
+  "totalTokenCount": 2292
+ }
+}

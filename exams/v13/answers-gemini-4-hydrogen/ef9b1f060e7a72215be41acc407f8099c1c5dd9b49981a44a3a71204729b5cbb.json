@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Jenna Ortiz confirmed Saturday at 10 for the Thule rack pickup and asked to have the hitch pin and keys taped to it.\",\n  \"meeting_title\": \"Thule rack pickup\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-07T10:00:00\",\n      \"length_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "ekQPa9H9LIOmkPIP0MqdmQ4",
+ "usageMetadata": {
+  "candidatesTokenCount": 167,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 167
+   }
+  ],
+  "promptTokenCount": 1449,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1449
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 409,
+  "totalTokenCount": 2025
+ }
+}

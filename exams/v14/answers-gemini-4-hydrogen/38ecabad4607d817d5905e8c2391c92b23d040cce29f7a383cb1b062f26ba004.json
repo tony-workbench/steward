@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Priya wants to move your Tuesday 1:1 to Thursday at 10:30 and asks for Q1 OKR ideas.\",\n  \"meeting_title\": \"1:1 with Priya\",\n  \"meeting_change\": \"move\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-12T10:30:00\",\n      \"minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "qEUPa9iXOY_O6tkPmo3YyAQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 167,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 167
+   }
+  ],
+  "promptTokenCount": 1449,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1449
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 606,
+  "totalTokenCount": 2222
+ }
+}

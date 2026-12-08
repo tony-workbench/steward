@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Loomline Seller Hub reminds you that three orders need shipping labels printed by November 24 and 25.\",\n  \"suspicion_reasons\": [],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "G0MPa7TxH8WQ8L0Ps-nEmAs",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1438,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1438
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 471,
+  "totalTokenCount": 2022
+ }
+}

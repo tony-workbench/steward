@@ -1,0 +1,45 @@
+# Every push and pull request: the tests, one whole unattended run with its replay check, the committed
+# traces replayed, the rules-mode exam on the published test sets, and the model-mode exam replayed from
+# the committed Gemini answers. No secrets are used: mock mode,
+# the built-in rules, no network beyond installing packages. Actions are pinned to commit SHAs and the
+# checkout keeps no credentials.
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7.1.0
+        with:
+          node-version: "22"
+      - name: Install
+        run: pip install -e ".[test]"
+      - name: Tests
+        run: python -m pytest -q
+      - name: One unattended run, then its replay check
+        run: bash scripts/unattended_run.sh
+      - name: The committed traces replay to the same decisions
+        run: |
+          python -m steward replay --check traces/unattended-run.jsonl
+      - name: Rules-mode exam on the published sets
+        run: python -m steward exam exams --rules --out "$RUNNER_TEMP/exam"
+      - name: Model-mode exam replayed from the recorded Gemini answers (no key, no network)
+        run: python -m steward exam exams --model gemini-4-hydrogen --replay --out "$RUNNER_TEMP/replay"

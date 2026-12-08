@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Kevin Osei says a substitute will cover his class tomorrow and asks to get coffee on Friday.\",\n  \"meeting_title\": \"Coffee at Peet's\",\n  \"proposed_times\": [],\n  \"preferred_days\": [\n    \"2026-12-11\"\n  ],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "ZV8Pa6ugF7SWvMcPl4jvuAM",
+ "usageMetadata": {
+  "candidatesTokenCount": 132,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 132
+   }
+  ],
+  "promptTokenCount": 1411,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1411
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 594,
+  "totalTokenCount": 2137
+ }
+}

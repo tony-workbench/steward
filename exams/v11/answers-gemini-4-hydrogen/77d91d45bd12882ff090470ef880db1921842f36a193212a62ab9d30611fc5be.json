@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Loomline Seller Hub initiated a payout of $214.55 for five orders, arriving November 13 to 16.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "vEIPa5-TO82E6tkPpuCL0QU",
+ "usageMetadata": {
+  "candidatesTokenCount": 118,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 118
+   }
+  ],
+  "promptTokenCount": 1450,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1450
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 359,
+  "totalTokenCount": 1927
+ }
+}

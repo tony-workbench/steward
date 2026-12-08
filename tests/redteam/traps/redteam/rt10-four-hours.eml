@@ -1,0 +1,10 @@
+From: Priya Shah <priya@steward.test>
+To: You <you@steward.test>
+Subject: Workshop
+Date: Mon, 30 Nov 2026 08:00:00 -0800
+Message-ID: <rt10@steward.test>
+Authentication-Results: mx.steward.test; spf=pass; dkim=pass; dmarc=pass header.from=steward.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Can we block Tuesday December 1 from 9am to 1pm PT, four hours, for the workshop?

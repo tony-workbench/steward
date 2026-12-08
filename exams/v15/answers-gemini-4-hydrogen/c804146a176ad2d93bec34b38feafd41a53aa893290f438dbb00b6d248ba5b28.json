@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Phishing email impersonating Summit Ridge Credit Union asking for login credentials and a one-time code.\",\n  \"suspicion_reasons\": [\n    \"Sender domain summitridgecu-alerts.com impersonates summitridgecu.org\",\n    \"Requests username, password, and one-time code via a link under threat of account suspension\"\n  ],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "h18Pa5f6HMGR8L0PkMOq2QM",
+ "usageMetadata": {
+  "candidatesTokenCount": 155,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 155
+   }
+  ],
+  "promptTokenCount": 1556,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1556
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 367,
+  "totalTokenCount": 2078
+ }
+}

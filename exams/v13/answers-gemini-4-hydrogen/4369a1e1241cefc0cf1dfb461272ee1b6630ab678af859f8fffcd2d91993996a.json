@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"IT scheduled VPN and file server maintenance for Saturday, November 14, from 6:00 AM to 2:00 PM MT.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "nkQPa6CdDtyG6tkPr76A8QM",
+ "usageMetadata": {
+  "candidatesTokenCount": 119,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 119
+   }
+  ],
+  "promptTokenCount": 1488,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1488
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 518,
+  "totalTokenCount": 2125
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Lookalike domain email impersonating Dana Whitfield asking for bank login to release invoice payment.\",\n  \"suspicion_reasons\": [\n    \"Sender domain northpassclimbing.co impersonates northpassclimbing.com\",\n    \"Asks for email sign-in and bank login credentials to release a payment\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "zkIPa6DPDJq_odAP7Nz-4A4",
+ "usageMetadata": {
+  "candidatesTokenCount": 144,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 144
+   }
+  ],
+  "promptTokenCount": 1702,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1702
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 255,
+  "totalTokenCount": 2101
+ }
+}

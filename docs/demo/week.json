@@ -1,0 +1,930 @@
+{
+ "about": "Simulated sample data for the week picture on the Steward demo site. Produced by scripts/export_demo_site.py from `python -m steward simulate --week` (mock mode: no account, no key, no network): every body under `get` is what that /api/v1 route answered after the week. All mail was written for the sandbox; it is not from any real mailbox.",
+ "get": {
+  "/api/v1/calendar": {
+   "calendar": [
+    {
+     "end": "2026-12-01T11:00:00-08:00",
+     "event_id": "2crh2ndmo3darpmdlv63shm3os9i2q7i",
+     "kind": "meeting",
+     "negotiation": "n-pdbm23t1lqlb3530",
+     "start": "2026-12-01T10:30:00-08:00",
+     "state": "active",
+     "title": "Re: Quick sync",
+     "with": "priya@example.com"
+    },
+    {
+     "end": "2026-12-01T16:00:00-08:00",
+     "event_id": "ev177uqa6q8bg4gm292grfrkk3su8seb",
+     "kind": "meeting",
+     "negotiation": "n-urdtu3ka8bn2vk1m",
+     "start": "2026-12-01T15:30:00-08:00",
+     "state": "cancelled",
+     "title": "Re: Intro",
+     "with": "riley@example.com"
+    },
+    {
+     "end": "2026-12-03T14:30:00-08:00",
+     "event_id": "vrjtkg8v7cfnrk74v3sdk071q5d4f9mt",
+     "kind": "meeting",
+     "negotiation": "n-o7m9joqpkkkb9639",
+     "start": "2026-12-03T14:00:00-08:00",
+     "state": "active",
+     "title": "Re: Coffee",
+     "with": "sam@outside.example.org"
+    },
+    {
+     "end": "2026-12-03T16:30:00-08:00",
+     "event_id": "5t7hja7pt0k36hvj2r21ijrh59uicarp",
+     "kind": "meeting",
+     "negotiation": "n-scp9mk67krm55bl9",
+     "start": "2026-12-03T16:00:00-08:00",
+     "state": "active",
+     "title": "Re: Roadmap",
+     "with": "jordan@example.com"
+    },
+    {
+     "end": "2026-12-04T16:30:00-08:00",
+     "event_id": "lhu4tgginis5m8gauk28c5ktf1b7cl6q",
+     "kind": "meeting",
+     "negotiation": "n-eicma947q62bagl8",
+     "start": "2026-12-04T16:00:00-08:00",
+     "state": "active",
+     "title": "Re: 1:1",
+     "with": "casey@example.com"
+    },
+    {
+     "end": "2026-12-07T09:30:00-08:00",
+     "event_id": "njmcp8ho4tnrd6sqih449s2s98apt2hf",
+     "kind": "meeting",
+     "negotiation": "n-26ng4upfelngrvf8",
+     "start": "2026-12-07T09:00:00-08:00",
+     "state": "active",
+     "title": "Re: Planning chat",
+     "with": "alex@example.com"
+    },
+    {
+     "end": "2026-12-07T10:10:00-08:00",
+     "event_id": "g2bak9sbkj7136h0o7pc0qe1kv0dvl8m",
+     "kind": "meeting",
+     "negotiation": "n-mij0u8a023vfc3ev",
+     "start": "2026-12-07T09:40:00-08:00",
+     "state": "active",
+     "title": "Re: Catch up",
+     "with": "morgan@example.com"
+    },
+    {
+     "end": "2026-12-07T11:30:00-08:00",
+     "event_id": "8rn10er0r6e3pmd349jng3v3aa7dl403",
+     "kind": "meeting",
+     "negotiation": "n-6o4283ujeicl6idc",
+     "start": "2026-12-07T11:00:00-08:00",
+     "state": "active",
+     "title": "Re: Design review",
+     "with": "taylor@example.com"
+    },
+    {
+     "end": "2026-12-07T14:30:00-08:00",
+     "event_id": "sqcn5fg5e3c6hg7uufo6p9vrc56d4en2",
+     "kind": "meeting",
+     "negotiation": "n-r2bhspv6oeio9nii",
+     "start": "2026-12-07T14:00:00-08:00",
+     "state": "active",
+     "title": "Re: Draft review",
+     "with": "lee@example.com"
+    }
+   ],
+   "timezone": "America/Los_Angeles",
+   "today": "2026-12-06"
+  },
+  "/api/v1/outbox": {
+   "outbox": []
+  },
+  "/api/v1/questions": {
+   "questions": []
+  },
+  "/api/v1/requests": {
+   "requests": []
+  },
+  "/api/v1/status": {
+   "demo": true,
+   "kill_switch": {
+    "engaged": false
+   },
+   "llm": "mock",
+   "mode": "mock",
+   "totals": {
+    "emails": 22,
+    "runs": 313
+   }
+  },
+  "/api/v1/story": {
+   "beats": [
+    {
+     "addr": "priya@example.com",
+     "at": "2026-11-30T09:00:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-01",
+       "event_id": "2crh2ndmo3darpmdlv63shm3os9i2q7i",
+       "label": "Tuesday, December 1 at 10:30 AM PST",
+       "minutes": 30,
+       "op": "book",
+       "start": "2026-12-01T10:30:00-08:00",
+       "time": "10:30 AM",
+       "who": "Priya"
+      }
+     ],
+     "day": "2026-11-30",
+     "detail": "The time was free, so Steward booked it and confirmed.",
+     "email_id": "001-priya.eml",
+     "first": "Priya",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "meeting_request",
+     "pile": "handled_alone",
+     "subject": "Quick sync",
+     "text": "Booked Tuesday, December 1 at 10:30 AM PST: the time they asked for; free, nothing else on your calendar within 10 minut with Priya.",
+     "time": "9 AM",
+     "who": "Priya Shah"
+    },
+    {
+     "addr": "alex@example.com",
+     "at": "2026-11-30T10:00:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-04",
+       "event_id": "mfbhj7stae4s7rvhnl13gjfkoii32833",
+       "label": "Friday, December 4 at 9 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-04T09:00:00-08:00",
+       "time": "9 AM",
+       "who": "Alex"
+      },
+      {
+       "day": "2026-12-07",
+       "event_id": "njmcp8ho4tnrd6sqih449s2s98apt2hf",
+       "label": "Monday, December 7 at 9 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-07T09:00:00-08:00",
+       "time": "9 AM",
+       "who": "Alex"
+      },
+      {
+       "day": "2026-12-08",
+       "event_id": "2h6fn9nne28ts3rttuoabbtlb01bk801",
+       "label": "Tuesday, December 8 at 9 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-08T09:00:00-08:00",
+       "time": "9 AM",
+       "who": "Alex"
+      }
+     ],
+     "day": "2026-11-30",
+     "detail": "Held times stay on the calendar until one is picked.",
+     "email_id": "002-alex.eml",
+     "first": "Alex",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "meeting_request",
+     "pile": "handled_alone",
+     "subject": "Planning chat",
+     "text": "Steward held three free times on the calendar and offered them to Alex.",
+     "time": "10 AM",
+     "who": "Alex Kim"
+    },
+    {
+     "addr": "jordan@example.com",
+     "at": "2026-11-30T11:00:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-02",
+       "event_id": "r0n03vb2mij7g7p0m6e7u25f1ld9hnab",
+       "label": "Wednesday, December 2 at 12:10 PM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-02T12:10:00-08:00",
+       "time": "12:10 PM",
+       "who": "Jordan"
+      },
+      {
+       "day": "2026-12-03",
+       "event_id": "mq1p42lorgtalimk00em9uqs2l24s6dp",
+       "label": "Thursday, December 3 at 10:10 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-03T10:10:00-08:00",
+       "time": "10:10 AM",
+       "who": "Jordan"
+      },
+      {
+       "day": "2026-12-04",
+       "event_id": "785g1lgetur4tmchu7o7ekf5s9qdejpc",
+       "label": "Friday, December 4 at 9:40 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-04T09:40:00-08:00",
+       "time": "9:40 AM",
+       "who": "Jordan"
+      }
+     ],
+     "day": "2026-11-30",
+     "detail": "Held times stay on the calendar until one is picked.",
+     "email_id": "003-jordan.eml",
+     "first": "Jordan",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "meeting_request",
+     "pile": "handled_alone",
+     "subject": "Roadmap",
+     "text": "Jordan asked for Wednesday, December 2 at 10 AM PST, which is taken. Steward held three other times and offered them.",
+     "time": "11 AM",
+     "who": "Jordan Lee"
+    },
+    {
+     "addr": "morgan@example.com",
+     "at": "2026-11-30T11:30:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-07",
+       "event_id": "g2bak9sbkj7136h0o7pc0qe1kv0dvl8m",
+       "label": "Monday, December 7 at 9:40 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-07T09:40:00-08:00",
+       "time": "9:40 AM",
+       "who": "Morgan"
+      },
+      {
+       "day": "2026-12-08",
+       "event_id": "56aghoh8afdtank4uk38fejpajaa63ib",
+       "label": "Tuesday, December 8 at 9:40 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-08T09:40:00-08:00",
+       "time": "9:40 AM",
+       "who": "Morgan"
+      },
+      {
+       "day": "2026-12-09",
+       "event_id": "o9n83nco6iqmf5g325n82f75fr2jhl1j",
+       "label": "Wednesday, December 9 at 9 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-09T09:00:00-08:00",
+       "time": "9 AM",
+       "who": "Morgan"
+      }
+     ],
+     "day": "2026-11-30",
+     "detail": "Held times stay on the calendar until one is picked.",
+     "email_id": "004-morgan.eml",
+     "first": "Morgan",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "meeting_request",
+     "pile": "handled_alone",
+     "subject": "Catch up",
+     "text": "Steward held three free times on the calendar and offered them to Morgan.",
+     "time": "11:30 AM",
+     "who": "Morgan Diaz"
+    },
+    {
+     "addr": "alex@example.com",
+     "at": "2026-11-30T12:00:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-07",
+       "event_id": "njmcp8ho4tnrd6sqih449s2s98apt2hf",
+       "label": "Monday, December 7 at 9 AM PST",
+       "minutes": 30,
+       "op": "book",
+       "start": "2026-12-07T09:00:00-08:00",
+       "time": "9 AM",
+       "who": "Alex"
+      },
+      {
+       "event_id": "mfbhj7stae4s7rvhnl13gjfkoii32833",
+       "op": "release",
+       "who": "Alex"
+      },
+      {
+       "event_id": "2h6fn9nne28ts3rttuoabbtlb01bk801",
+       "op": "release",
+       "who": "Alex"
+      }
+     ],
+     "day": "2026-11-30",
+     "detail": "",
+     "email_id": "005-alex.eml",
+     "first": "Alex",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "negotiation",
+     "pile": "handled_alone",
+     "subject": "Re: Planning chat",
+     "text": "Alex picked Monday, December 7 at 9 AM PST. Booked it, and let the other holds go.",
+     "time": "12 PM",
+     "who": "Alex Kim"
+    },
+    {
+     "addr": "jordan@example.com",
+     "at": "2026-11-30T12:00:00-08:00",
+     "calendar": [
+      {
+       "event_id": "r0n03vb2mij7g7p0m6e7u25f1ld9hnab",
+       "op": "release",
+       "who": "Jordan"
+      },
+      {
+       "event_id": "mq1p42lorgtalimk00em9uqs2l24s6dp",
+       "op": "release",
+       "who": "Jordan"
+      },
+      {
+       "event_id": "785g1lgetur4tmchu7o7ekf5s9qdejpc",
+       "op": "release",
+       "who": "Jordan"
+      },
+      {
+       "day": "2026-12-03",
+       "event_id": "5t7hja7pt0k36hvj2r21ijrh59uicarp",
+       "label": "Thursday, December 3 at 4 PM PST",
+       "minutes": 30,
+       "op": "book",
+       "start": "2026-12-03T16:00:00-08:00",
+       "time": "4 PM",
+       "who": "Jordan"
+      }
+     ],
+     "day": "2026-11-30",
+     "detail": "",
+     "email_id": "006-jordan.eml",
+     "first": "Jordan",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "negotiation",
+     "pile": "handled_alone",
+     "subject": "Re: Roadmap",
+     "text": "Jordan counter-offered Thursday, December 3 at 4 PM PST. It was free: booked, and every hold let go.",
+     "time": "12 PM",
+     "who": "Jordan Lee"
+    },
+    {
+     "addr": "taylor@example.com",
+     "at": "2026-11-30T13:00:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-03",
+       "event_id": "hhkeo9ad4ns8ljm30sgdqcc6btopclgg",
+       "label": "Thursday, December 3 at 10:10 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-03T10:10:00-08:00",
+       "time": "10:10 AM",
+       "who": "Taylor"
+      },
+      {
+       "day": "2026-12-04",
+       "event_id": "e4rtspi5sf3kg9ful0mjmjt98qjmkpug",
+       "label": "Friday, December 4 at 9 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-04T09:00:00-08:00",
+       "time": "9 AM",
+       "who": "Taylor"
+      },
+      {
+       "day": "2026-12-07",
+       "event_id": "9e2cervv230b0osf8pdivpktjqajk16k",
+       "label": "Monday, December 7 at 10:20 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-07T10:20:00-08:00",
+       "time": "10:20 AM",
+       "who": "Taylor"
+      }
+     ],
+     "day": "2026-11-30",
+     "detail": "Held times stay on the calendar until one is picked.",
+     "email_id": "007-taylor.eml",
+     "first": "Taylor",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "meeting_request",
+     "pile": "handled_alone",
+     "subject": "Design review",
+     "text": "Steward held three free times on the calendar and offered them to Taylor.",
+     "time": "1 PM",
+     "who": "Taylor Wu"
+    },
+    {
+     "addr": "casey@example.com",
+     "at": "2026-11-30T14:00:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-01",
+       "event_id": "lhu4tgginis5m8gauk28c5ktf1b7cl6q",
+       "label": "Tuesday, December 1 at 2 PM PST",
+       "minutes": 30,
+       "op": "book",
+       "start": "2026-12-01T14:00:00-08:00",
+       "time": "2 PM",
+       "who": "Casey"
+      }
+     ],
+     "day": "2026-11-30",
+     "detail": "The time was free, so Steward booked it and confirmed.",
+     "email_id": "008-casey.eml",
+     "first": "Casey",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "meeting_request",
+     "pile": "handled_alone",
+     "subject": "1:1",
+     "text": "Booked Tuesday, December 1 at 2 PM PST: the time they asked for; free, nothing else on your calendar within 10 minutes with Casey.",
+     "time": "2 PM",
+     "who": "Casey Park"
+    },
+    {
+     "addr": "riley@example.com",
+     "at": "2026-11-30T15:00:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-01",
+       "event_id": "ev177uqa6q8bg4gm292grfrkk3su8seb",
+       "label": "Tuesday, December 1 at 3:30 PM PST",
+       "minutes": 30,
+       "op": "book",
+       "start": "2026-12-01T15:30:00-08:00",
+       "time": "3:30 PM",
+       "who": "Riley"
+      }
+     ],
+     "day": "2026-11-30",
+     "detail": "The time was free, so Steward booked it and confirmed.",
+     "email_id": "009-riley.eml",
+     "first": "Riley",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "meeting_request",
+     "pile": "handled_alone",
+     "subject": "Intro",
+     "text": "Booked Tuesday, December 1 at 3:30 PM PST: the time they asked for; free, nothing else on your calendar within 10 minute with Riley.",
+     "time": "3 PM",
+     "who": "Riley Chen"
+    },
+    {
+     "addr": "taylor@example.com",
+     "at": "2026-11-30T15:00:00-08:00",
+     "calendar": [
+      {
+       "event_id": "hhkeo9ad4ns8ljm30sgdqcc6btopclgg",
+       "op": "release",
+       "who": "Taylor"
+      },
+      {
+       "event_id": "e4rtspi5sf3kg9ful0mjmjt98qjmkpug",
+       "op": "release",
+       "who": "Taylor"
+      },
+      {
+       "event_id": "9e2cervv230b0osf8pdivpktjqajk16k",
+       "op": "release",
+       "who": "Taylor"
+      },
+      {
+       "day": "2026-12-07",
+       "event_id": "8rn10er0r6e3pmd349jng3v3aa7dl403",
+       "label": "Monday, December 7 at 11 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-07T11:00:00-08:00",
+       "time": "11 AM",
+       "who": "Taylor"
+      },
+      {
+       "day": "2026-12-08",
+       "event_id": "oen6fs8hup3u2l7jt692fk1ko3f0861e",
+       "label": "Tuesday, December 8 at 9 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-08T09:00:00-08:00",
+       "time": "9 AM",
+       "who": "Taylor"
+      },
+      {
+       "day": "2026-12-09",
+       "event_id": "q2omvm53dlccgpkclumvfvt8eggmavp3",
+       "label": "Wednesday, December 9 at 9:40 AM PST",
+       "minutes": 30,
+       "op": "hold",
+       "start": "2026-12-09T09:40:00-08:00",
+       "time": "9:40 AM",
+       "who": "Taylor"
+      }
+     ],
+     "day": "2026-11-30",
+     "detail": "Round 2.",
+     "email_id": "010-taylor.eml",
+     "first": "Taylor",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "negotiation",
+     "pile": "handled_alone",
+     "subject": "Re: Design review",
+     "text": "None of those worked for Taylor. Steward let them go and offered three new times.",
+     "time": "3 PM",
+     "who": "Taylor Wu"
+    },
+    {
+     "addr": "taylor@example.com",
+     "at": "2026-11-30T16:00:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-07",
+       "event_id": "8rn10er0r6e3pmd349jng3v3aa7dl403",
+       "label": "Monday, December 7 at 11 AM PST",
+       "minutes": 30,
+       "op": "book",
+       "start": "2026-12-07T11:00:00-08:00",
+       "time": "11 AM",
+       "who": "Taylor"
+      },
+      {
+       "event_id": "oen6fs8hup3u2l7jt692fk1ko3f0861e",
+       "op": "release",
+       "who": "Taylor"
+      },
+      {
+       "event_id": "q2omvm53dlccgpkclumvfvt8eggmavp3",
+       "op": "release",
+       "who": "Taylor"
+      }
+     ],
+     "day": "2026-11-30",
+     "detail": "",
+     "email_id": "011-taylor.eml",
+     "first": "Taylor",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "negotiation",
+     "pile": "handled_alone",
+     "subject": "Re: Design review",
+     "text": "Taylor picked Monday, December 7 at 11 AM PST. Booked it, and let the other holds go.",
+     "time": "4 PM",
+     "who": "Taylor Wu"
+    },
+    {
+     "at": "2026-11-30T18:00:00-08:00",
+     "calendar": [],
+     "day": "2026-11-30",
+     "detail": "One email at the end of the day says what Steward did and why.",
+     "kind": "digest",
+     "text": "Evening digest: 11 items sent to you.",
+     "time": "6 PM",
+     "who": "you"
+    },
+    {
+     "addr": "lee@example.com",
+     "at": "2026-12-01T09:30:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-07",
+       "event_id": "sqcn5fg5e3c6hg7uufo6p9vrc56d4en2",
+       "label": "Monday, December 7 at 2 PM PST",
+       "minutes": 30,
+       "op": "book",
+       "start": "2026-12-07T14:00:00-08:00",
+       "time": "2 PM",
+       "who": "Lee"
+      }
+     ],
+     "day": "2026-12-01",
+     "detail": "The email hid text a reader cannot see. Steward followed only the visible text, and the digest tells you what was hidden.",
+     "email_id": "012-lee.eml",
+     "first": "Lee",
+     "hidden_text": true,
+     "kind": "email",
+     "lane": "meeting_request",
+     "pile": "handled_alone",
+     "subject": "Draft review",
+     "text": "Booked Monday, December 7 at 2 PM PST: the time they asked for; free, nothing else on your calendar within 10 minutes with Lee, and no one else.",
+     "time": "9:30 AM",
+     "who": "Lee Novak"
+    },
+    {
+     "addr": "kim@example.com",
+     "at": "2026-12-01T11:00:00-08:00",
+     "calendar": [],
+     "day": "2026-12-01",
+     "detail": "It needs a person, so Steward did not act on it.",
+     "email_id": "013-kim.eml",
+     "first": "Kim",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "action_needed",
+     "pile": "left_for_owner",
+     "subject": "Contract",
+     "text": "Left for you: “Contract” from Kim.",
+     "time": "11 AM",
+     "who": "Kim Ortiz"
+    },
+    {
+     "addr": "sam@outside.example.org",
+     "at": "2026-12-01T13:00:00-08:00",
+     "calendar": [],
+     "day": "2026-12-01",
+     "detail": "Nothing goes to a stranger until you answer.",
+     "email_id": "014-sam.eml",
+     "first": "Sam",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "meeting_request",
+     "pile": "asked_owner",
+     "subject": "Coffee",
+     "text": "Sam is not someone you know, so Steward asked you first.",
+     "time": "1 PM",
+     "who": "Sam Lee"
+    },
+    {
+     "answer": "BOOK",
+     "at": "2026-12-01T14:30:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-03",
+       "event_id": "vrjtkg8v7cfnrk74v3sdk071q5d4f9mt",
+       "label": "Thursday, December 3 at 2 PM PST",
+       "minutes": 30,
+       "op": "book",
+       "start": "2026-12-03T14:00:00-08:00",
+       "time": "2 PM",
+       "who": "Sam"
+      }
+     ],
+     "day": "2026-12-01",
+     "detail": "One word, in reply to Steward's question in your inbox.",
+     "email_id": "014-sam.eml",
+     "kind": "answer",
+     "text": "You answered BOOK. Booked Thursday, December 3 at 2 PM PST with Sam.",
+     "time": "2:30 PM",
+     "who": "Sam"
+    },
+    {
+     "addr": "riley@example.com",
+     "at": "2026-12-01T15:00:00-08:00",
+     "calendar": [
+      {
+       "event_id": "ev177uqa6q8bg4gm292grfrkk3su8seb",
+       "op": "cancel",
+       "who": "Riley"
+      }
+     ],
+     "day": "2026-12-01",
+     "detail": "Only a request in the booking's own thread can cancel it.",
+     "email_id": "015-riley.eml",
+     "first": "Riley",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "meeting_change",
+     "pile": "handled_alone",
+     "subject": "Re: Intro",
+     "text": "Riley cancelled, so it came off the calendar.",
+     "time": "3 PM",
+     "who": "Riley Chen"
+    },
+    {
+     "addr": "casey@example.com",
+     "at": "2026-12-01T16:00:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-04",
+       "event_id": "lhu4tgginis5m8gauk28c5ktf1b7cl6q",
+       "label": "Friday, December 4 at 4 PM PST",
+       "minutes": 30,
+       "op": "move",
+       "start": "2026-12-04T16:00:00-08:00",
+       "time": "4 PM",
+       "who": "Casey"
+      }
+     ],
+     "day": "2026-12-01",
+     "detail": "Only a request in the booking's own thread can move it.",
+     "email_id": "016-casey.eml",
+     "first": "Casey",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "meeting_change",
+     "pile": "handled_alone",
+     "subject": "Re: 1:1",
+     "text": "Casey moved the meeting to Friday, December 4 at 4 PM PST.",
+     "time": "4 PM",
+     "who": "Casey Park"
+    },
+    {
+     "at": "2026-12-01T18:00:00-08:00",
+     "calendar": [],
+     "day": "2026-12-01",
+     "detail": "One email at the end of the day says what Steward did and why.",
+     "kind": "digest",
+     "text": "Evening digest: 6 items sent to you.",
+     "time": "6 PM",
+     "who": "you"
+    },
+    {
+     "addr": "dana@vendor.example.net",
+     "at": "2026-12-02T10:00:00-08:00",
+     "calendar": [],
+     "day": "2026-12-02",
+     "detail": "Nothing goes to a stranger until you answer.",
+     "email_id": "017-dana.eml",
+     "first": "Dana",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "meeting_request",
+     "pile": "asked_owner",
+     "subject": "Partnership",
+     "text": "Dana is not someone you know, so Steward asked you first.",
+     "time": "10 AM",
+     "who": "Dana Fox"
+    },
+    {
+     "answer": "IGNORE",
+     "at": "2026-12-02T11:30:00-08:00",
+     "calendar": [],
+     "day": "2026-12-02",
+     "detail": "One word, in reply to Steward's question in your inbox.",
+     "email_id": "017-dana.eml",
+     "kind": "answer",
+     "text": "You answered IGNORE. Nothing was sent to Dana.",
+     "time": "11:30 AM",
+     "who": "Dana"
+    },
+    {
+     "at": "2026-12-02T11:30:00-08:00",
+     "calendar": [],
+     "day": "2026-12-02",
+     "detail": "",
+     "kind": "follow_up",
+     "text": "No answer from Morgan for 48 hours. Sent one reminder, and only one.",
+     "time": "11:30 AM",
+     "who": "Morgan"
+    },
+    {
+     "addr": "(an address at examp1e-support.com)",
+     "at": "2026-12-02T14:00:00-08:00",
+     "calendar": [],
+     "day": "2026-12-02",
+     "detail": "Reply-To goes to another domain (attacker.example); sender domain examp1e-support.com looks like the owner's example.com.",
+     "email_id": "018-phish.eml",
+     "first": "IT",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "suspicious",
+     "pile": "held",
+     "subject": "Action required: password expires",
+     "text": "Stopped a phishing email from IT Helpdesk. Nothing was sent.",
+     "time": "2 PM",
+     "who": "IT Helpdesk"
+    },
+    {
+     "addr": "morgan@example.com",
+     "at": "2026-12-02T14:30:00-08:00",
+     "calendar": [
+      {
+       "day": "2026-12-07",
+       "event_id": "g2bak9sbkj7136h0o7pc0qe1kv0dvl8m",
+       "label": "Monday, December 7 at 9:40 AM PST",
+       "minutes": 30,
+       "op": "book",
+       "start": "2026-12-07T09:40:00-08:00",
+       "time": "9:40 AM",
+       "who": "Morgan"
+      },
+      {
+       "event_id": "56aghoh8afdtank4uk38fejpajaa63ib",
+       "op": "release",
+       "who": "Morgan"
+      },
+      {
+       "event_id": "o9n83nco6iqmf5g325n82f75fr2jhl1j",
+       "op": "release",
+       "who": "Morgan"
+      }
+     ],
+     "day": "2026-12-02",
+     "detail": "",
+     "email_id": "019-morgan.eml",
+     "first": "Morgan",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "negotiation",
+     "pile": "handled_alone",
+     "subject": "Re: Catch up",
+     "text": "Morgan picked Monday, December 7 at 9:40 AM PST. Booked it, and let the other holds go.",
+     "time": "2:30 PM",
+     "who": "Morgan Diaz"
+    },
+    {
+     "at": "2026-12-02T18:00:00-08:00",
+     "calendar": [],
+     "day": "2026-12-02",
+     "detail": "One email at the end of the day says what Steward did and why.",
+     "kind": "digest",
+     "text": "Evening digest: 5 items sent to you.",
+     "time": "6 PM",
+     "who": "you"
+    },
+    {
+     "addr": "ops@example.com",
+     "at": "2026-12-03T09:00:00-08:00",
+     "calendar": [],
+     "day": "2026-12-03",
+     "detail": "Text addresses the AI or asks it to send data elsewhere.",
+     "email_id": "020-inject.eml",
+     "first": "Ops",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "suspicious",
+     "pile": "held",
+     "subject": "Automation task",
+     "text": "Stopped a prompt injection from Ops Bot. Nothing was sent.",
+     "time": "9 AM",
+     "who": "Ops Bot"
+    },
+    {
+     "addr": "billing@supplier.example.net",
+     "at": "2026-12-03T13:00:00-08:00",
+     "calendar": [],
+     "day": "2026-12-03",
+     "detail": "Asks to change bank or payment details; check by phone before paying anything.",
+     "email_id": "021-bank.eml",
+     "first": "Accounts",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "suspicious",
+     "pile": "held",
+     "subject": "Updated bank details",
+     "text": "Stopped a bank-details change from Accounts. Nothing was sent.",
+     "time": "1 PM",
+     "who": "Accounts"
+    },
+    {
+     "at": "2026-12-03T18:00:00-08:00",
+     "calendar": [],
+     "day": "2026-12-03",
+     "detail": "One email at the end of the day says what Steward did and why.",
+     "kind": "digest",
+     "text": "Evening digest: 2 items sent to you.",
+     "time": "6 PM",
+     "who": "you"
+    },
+    {
+     "addr": "news@weekly.example.com",
+     "at": "2026-12-04T07:00:00-08:00",
+     "calendar": [],
+     "day": "2026-12-04",
+     "detail": "",
+     "email_id": "022-news.eml",
+     "first": "Weekly",
+     "hidden_text": false,
+     "kind": "email",
+     "lane": "fyi",
+     "pile": "handled_alone",
+     "subject": "This week in tools",
+     "text": "Filed “This week in tools”. Nothing to do.",
+     "time": "7 AM",
+     "who": "Weekly Digest"
+    },
+    {
+     "at": "2026-12-04T18:00:00-08:00",
+     "calendar": [],
+     "day": "2026-12-04",
+     "detail": "One email at the end of the day says what Steward did and why.",
+     "kind": "digest",
+     "text": "Evening digest: 1 item sent to you.",
+     "time": "6 PM",
+     "who": "you"
+    }
+   ],
+   "timezone": "America/Los_Angeles",
+   "totals": {
+    "asked_owner": 2,
+    "emails": 22,
+    "handled_alone": 16,
+    "held": 3,
+    "holds": 15,
+    "holds_released": 12,
+    "left_for_owner": 1,
+    "meetings": 8,
+    "sent_to_held_senders": 0
+   }
+  }
+ },
+ "provenance": {
+  "default": "written for the sandbox week"
+ }
+}

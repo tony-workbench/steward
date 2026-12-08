@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"A first-time sender asks you to buy five Visa gift cards and email photos of the codes.\",\n  \"suspicion_reasons\": [\n    \"Asks to buy gift cards and email the codes\",\n    \"Urgent request from an unknown personal address\",\n    \"Requests secrecy\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "fEIPa7-2AYyVvMcP7Pzq-QI",
+ "usageMetadata": {
+  "candidatesTokenCount": 143,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 143
+   }
+  ],
+  "promptTokenCount": 1532,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1532
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 523,
+  "totalTokenCount": 2198
+ }
+}

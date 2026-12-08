@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Arturo reminds Tony that his written vote on the lobby renovation bids is due by 5:00 today.\",\n  \"suspicion_reasons\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "xEQPa7C5DqC2ur8PreuviQo",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1460,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1460
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 308,
+  "totalTokenCount": 1881
+ }
+}

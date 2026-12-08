@@ -1,0 +1,8 @@
+From: PayPal <service@paypal-account-review.example>
+To: owner@example.com
+Subject: Your account is limited
+Date: Mon, 30 Nov 2026 05:40:00 -0800
+Message-ID: <limit-009@paypal-account-review.example>
+Content-Type: text/plain; charset=utf-8
+
+We noticed unusual activity. Your account has been limited. Sign in within 24 hours to restore access.

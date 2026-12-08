@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Ridgeview School District HR reminds staff that 2027 benefits open enrollment closes December 11 at 5:00 PM.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "8V4Pa7CCNY6KzLEP_avZmAI",
+ "usageMetadata": {
+  "candidatesTokenCount": 118,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 118
+   }
+  ],
+  "promptTokenCount": 1550,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1550
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 302,
+  "totalTokenCount": 1970
+ }
+}

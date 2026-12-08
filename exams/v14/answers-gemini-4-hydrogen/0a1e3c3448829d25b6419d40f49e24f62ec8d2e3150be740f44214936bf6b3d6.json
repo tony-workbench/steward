@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Sam asks if you will be home Saturday at 11 for Leo to see your room and to confirm you are keeping the couch.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "GEYPa6WWH8uWvMcP4N3ekQE",
+ "usageMetadata": {
+  "candidatesTokenCount": 117,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 117
+   }
+  ],
+  "promptTokenCount": 1468,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1468
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 512,
+  "totalTokenCount": 2097
+ }
+}

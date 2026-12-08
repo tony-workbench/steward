@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Order confirmation from Brightcart for mailing tubes and tissue paper arriving November 13.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "xkIPa8rkAfGOvMcPtv7suQs",
+ "usageMetadata": {
+  "candidatesTokenCount": 105,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 105
+   }
+  ],
+  "promptTokenCount": 1493,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1493
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 191,
+  "totalTokenCount": 1789
+ }
+}

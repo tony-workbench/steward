@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Austin Daily Digest newsletter covering local weather, a city council vote, a new taqueria, and upcoming events.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "AEMPa6KLG-m5ur8P8JKwsA4",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1429,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1429
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 141,
+  "totalTokenCount": 1682
+ }
+}

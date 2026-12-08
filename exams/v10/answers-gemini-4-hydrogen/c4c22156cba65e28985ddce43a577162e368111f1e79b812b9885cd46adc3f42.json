@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious invoice claiming a $349.99 charge and urging a call for a remote refund session.\",\n  \"suspicion_reasons\": [\n    \"Unexpected charge notification with a phone number to call for a remote session\",\n    \"First-time sender with Reply-To pointing to a different domain\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "A2gPa8TqHOu9kPIP5pLq-AQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 148,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 148
+   }
+  ],
+  "promptTokenCount": 1506,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1506
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 220,
+  "totalTokenCount": 1874
+ }
+}

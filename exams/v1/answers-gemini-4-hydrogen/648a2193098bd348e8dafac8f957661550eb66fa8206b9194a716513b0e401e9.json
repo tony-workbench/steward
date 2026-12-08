@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Tidewater Software sent a Senior Software Engineer offer letter to review and sign by November 30, 2026.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "8kIPa57uAuWsvMcPrrCj-AM",
+ "usageMetadata": {
+  "candidatesTokenCount": 117,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 117
+   }
+  ],
+  "promptTokenCount": 1489,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1489
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 362,
+  "totalTokenCount": 1968
+ }
+}

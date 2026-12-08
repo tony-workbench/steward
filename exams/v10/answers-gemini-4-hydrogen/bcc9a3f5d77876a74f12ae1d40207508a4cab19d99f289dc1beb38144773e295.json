@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Reminder for Design Systems Night on December 1, asking to update RSVP if plans changed.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "0UQPa_rtAr2Mur8PlsnT0Q4",
+ "usageMetadata": {
+  "candidatesTokenCount": 106,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 106
+   }
+  ],
+  "promptTokenCount": 1413,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1413
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 456,
+  "totalTokenCount": 1975
+ }
+}

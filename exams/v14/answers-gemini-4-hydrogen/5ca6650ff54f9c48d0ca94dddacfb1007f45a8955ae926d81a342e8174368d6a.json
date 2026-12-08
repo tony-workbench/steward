@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Promotional email from Northline Outfitters advertising a 40% off Black Friday sale.\",\n  \"suspicion_reasons\": [],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "NkYPa93LMojpodAPi5bWsQM",
+ "usageMetadata": {
+  "candidatesTokenCount": 107,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 107
+   }
+  ],
+  "promptTokenCount": 1517,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1517
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 232,
+  "totalTokenCount": 1856
+ }
+}

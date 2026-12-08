@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Courtesy parking notice from Cedar Property Management regarding a vehicle in guest parking.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "nUIPa9W7JoyVvMcP7Pzq-QI",
+ "usageMetadata": {
+  "candidatesTokenCount": 102,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 102
+   }
+  ],
+  "promptTokenCount": 1450,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1450
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 461,
+  "totalTokenCount": 2013
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious email claiming a Streamvale account is suspended and urging an urgent payment update.\",\n  \"suspicion_reasons\": [\n    \"First-time sender from an unfamiliar domain pressuring the reader to update payment details within 24 hours under threat of collections.\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "b0MPa6KwGK_4kPIPlcfBwQY",
+ "usageMetadata": {
+  "candidatesTokenCount": 136,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 136
+   }
+  ],
+  "promptTokenCount": 1493,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1493
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 396,
+  "totalTokenCount": 2025
+ }
+}

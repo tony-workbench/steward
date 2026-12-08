@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Kevin Tran invites Tony to Friendsgiving on November 21 at 5 PM and asks what he is bringing.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-21T17:00:00\",\n      \"minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Friendsgiving\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "i0IPa4HNN6m9kPIPy-rXmAU",
+ "usageMetadata": {
+  "candidatesTokenCount": 158,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 158
+   }
+  ],
+  "promptTokenCount": 1394,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1394
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 703,
+  "totalTokenCount": 2255
+ }
+}

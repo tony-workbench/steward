@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Marcus Webb asks Tony to review the batch ingestion refactor PR before Wednesday's deploy window.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "TUIPa_KJFePFodAPyezXmA8",
+ "usageMetadata": {
+  "candidatesTokenCount": 106,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 106
+   }
+  ],
+  "promptTokenCount": 1425,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1425
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 271,
+  "totalTokenCount": 1802
+ }
+}

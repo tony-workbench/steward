@@ -1,0 +1,24 @@
+import shutil
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+from steward.config import Settings  # noqa: E402
+
+
+@pytest.fixture
+def settings(tmp_path: Path) -> Settings:
+    """Mock-mode settings that write only inside the test's temporary folder. The example inbox's clock is
+    8:20 AM, inside the default quiet hours (22-9), so they are off here; test_question_budget.py turns them on."""
+    inbox = tmp_path / "inbox"
+    shutil.copytree(ROOT / "examples" / "inbox", inbox)
+    return Settings(
+        mode="mock", llm="mock", owner_email="owner@example.com", allowlist=[], allow_owner_domain=True,
+        trace_dir=tmp_path / "traces", state_dir=tmp_path / "state", stop_file=tmp_path / "state" / "STOP",
+        mock_inbox_dir=inbox, mock_calendar_file=ROOT / "examples" / "calendar.json", keys_file=tmp_path / "keys.md",
+        quiet_hours="",
+    )

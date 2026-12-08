@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Crestline Health Plan requests Q4 provider directory attestation for Tidewater Motion Physical Therapy by November 30, 2026.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "PUQPa_OtNZCfur8PyMf0gQM",
+ "usageMetadata": {
+  "candidatesTokenCount": 119,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 119
+   }
+  ],
+  "promptTokenCount": 1571,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1571
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 382,
+  "totalTokenCount": 2072
+ }
+}

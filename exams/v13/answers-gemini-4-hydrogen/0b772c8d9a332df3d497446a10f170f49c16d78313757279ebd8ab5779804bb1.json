@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Emily shared wedding logistics for May 22, 2027, including hotel block details and rehearsal dinner plans.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "hEQPa8yXKsiEzLEPyJjlsQw",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1559,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1559
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 573,
+  "totalTokenCount": 2244
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Receipt from Fernwood Coffee for $12.53 paid by Visa.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "eEIPa-nrKJq_odAP7Nz-4A4",
+ "usageMetadata": {
+  "candidatesTokenCount": 103,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 103
+   }
+  ],
+  "promptTokenCount": 1432,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1432
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 456,
+  "totalTokenCount": 1991
+ }
+}

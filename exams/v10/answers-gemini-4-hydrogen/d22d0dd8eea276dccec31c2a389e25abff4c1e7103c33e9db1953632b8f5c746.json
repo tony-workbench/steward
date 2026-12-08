@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-10T14:00:00-08:00\",\n      \"length_minutes\": 45\n    },\n    {\n      \"start\": \"2026-11-11T10:30:00-08:00\",\n      \"length_minutes\": 45\n    },\n    {\n      \"start\": \"2026-11-12T16:00:00-08:00\",\n      \"length_minutes\": 45\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Interview with Tom Reyes at Northwind Labs\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": [],\n  \"summary\": \"Northwind Labs recruiter proposes three times for a 45-minute interview with Tom Reyes.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "IEQPa8PFJdDa6tkPhvTi2Qk",
+ "usageMetadata": {
+  "candidatesTokenCount": 264,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 264
+   }
+  ],
+  "promptTokenCount": 1447,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1447
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 524,
+  "totalTokenCount": 2235
+ }
+}

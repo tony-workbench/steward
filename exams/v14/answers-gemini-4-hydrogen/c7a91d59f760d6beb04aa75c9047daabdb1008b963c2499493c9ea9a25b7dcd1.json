@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Captain Ben shares Wednesday's game time, assigns Morgan scorebook duty, and asks for holiday tournament sign-ups by Nov 20.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "R0UPa-biFsikodAP9pTS2AE",
+ "usageMetadata": {
+  "candidatesTokenCount": 118,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 118
+   }
+  ],
+  "promptTokenCount": 1560,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1560
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 602,
+  "totalTokenCount": 2280
+ }
+}

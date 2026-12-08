@@ -1,0 +1,21 @@
+/* The week picture on the demo site: the app's own page (week.html) with everything but the "Your week"
+   screen put away. Loaded after app.css. */
+body { padding: 14px 16px 12px; min-height: 0; }
+.header, nav.tabs, dialog, .banner, .last-updated, main > .screen:not(#screen-week) { display: none !important; }
+/* What needs a server to write to: the sandbox's "Ring the bell", and the cards that answer a question. */
+#week-ring, #week-bell { display: none !important; }
+/* "Now" shows a live calendar; a static page has none, so the picture stays on the finished week. */
+#week-live { display: none !important; }
+.week-bar { margin-bottom: 6px; }
+
+/* On a phone the picture keeps a readable size and scrolls sideways; a finger pans it. */
+@media (max-width: 720px) {
+  body { padding: 10px; }
+  /* soft edges say the picture goes on past the screen */
+  .week-stage { overflow-x: auto; -webkit-mask-image: linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 28px), transparent); }
+  .wk { width: 1100px; touch-action: pan-x pan-y; }  /* one viewBox unit per pixel: cell names stay at 12px */
+  .week-bar input[type=range] { min-width: 90px; }
+  .week-caption { font-size: 14px; min-height: 40px; }
+  .week-stats { gap: 4px 16px; }
+  .week-stats .stat-n { font-size: 18px; }
+}

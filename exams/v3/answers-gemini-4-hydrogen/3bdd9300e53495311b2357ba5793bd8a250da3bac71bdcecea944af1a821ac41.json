@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Mike wishes Tony a happy Thanksgiving and says he is heading over around 1 with the pies and the girls.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "9EQPa8yFF-mcur8PrbCNsQg",
+ "usageMetadata": {
+  "candidatesTokenCount": 110,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 110
+   }
+  ],
+  "promptTokenCount": 1359,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1359
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 558,
+  "totalTokenCount": 2027
+ }
+}

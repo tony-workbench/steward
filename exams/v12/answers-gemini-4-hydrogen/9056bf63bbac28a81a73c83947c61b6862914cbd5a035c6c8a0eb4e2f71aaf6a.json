@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Carla Benitez invited you to a 7th grade science and homeroom conference for Arjun Natarajan on November 19.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-19T16:20:00-06:00\",\n      \"minutes\": 15\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Conference - Arjun Natarajan\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "n0MPa6bvLpvHodAPrvv0iQU",
+ "usageMetadata": {
+  "candidatesTokenCount": 172,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 172
+   }
+  ],
+  "promptTokenCount": 1557,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1557
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 286,
+  "totalTokenCount": 2015
+ }
+}

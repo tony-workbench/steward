@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Newsletter issue about pricing retainers for small software shops with net-60 payment terms.\",\n  \"suspicion_reasons\": [],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "y0MPa9rSH4Deur8P0a3JgAM",
+ "usageMetadata": {
+  "candidatesTokenCount": 105,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 105
+   }
+  ],
+  "promptTokenCount": 1487,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1487
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 177,
+  "totalTokenCount": 1769
+ }
+}

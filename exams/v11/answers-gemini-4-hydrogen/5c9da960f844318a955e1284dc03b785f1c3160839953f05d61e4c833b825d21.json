@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious email claiming to be from Meridian Paper & Frames requesting payment to new bank details.\",\n  \"suspicion_reasons\": [\n    \"Sender domain meridianpf-billing.example impersonates meridianpf.example\",\n    \"Reply-To address goes to a different domain (mail.example)\",\n    \"Requests payment to updated bank details with urgency and asks to reply only to this address\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "6kIPa9h_x_mQ8g_L2-Vw",
+ "usageMetadata": {
+  "candidatesTokenCount": 164,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 164
+   }
+  ],
+  "promptTokenCount": 1535,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1535
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 616,
+  "totalTokenCount": 2315
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Emerald City Dental needs to reschedule your Nov 18 cleaning and offers Nov 19 at 11:00 am or Nov 20 at 8:30 am.\",\n  \"meeting_title\": \"Dental cleaning appointment\",\n  \"meeting_change\": \"move\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-19T11:00:00\",\n      \"length_minutes\": 30\n    },\n    {\n      \"start\": \"2026-11-20T08:30:00\",\n      \"length_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "Y0QPa9rYN5rEodAP85mJgQ0",
+ "usageMetadata": {
+  "candidatesTokenCount": 219,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 219
+   }
+  ],
+  "promptTokenCount": 1438,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1438
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 448,
+  "totalTokenCount": 2105
+ }
+}

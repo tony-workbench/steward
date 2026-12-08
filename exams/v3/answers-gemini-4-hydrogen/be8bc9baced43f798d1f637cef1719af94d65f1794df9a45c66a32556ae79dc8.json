@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"First-time sender claiming to be a travel advisor requests passport and driver's license photos via an external reply-to address.\",\n  \"suspicion_reasons\": [\n    \"Reply-To address uses a different domain (orbitpost.net) than the sender's domain\",\n    \"First-time sender from an unfamiliar domain\",\n    \"Requests sensitive identity documents (passports and driver's licenses) with urgency\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "50QPa6yCIMG78L0PmK7-sAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 172,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 172
+   }
+  ],
+  "promptTokenCount": 1539,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1539
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 500,
+  "totalTokenCount": 2211
+ }
+}

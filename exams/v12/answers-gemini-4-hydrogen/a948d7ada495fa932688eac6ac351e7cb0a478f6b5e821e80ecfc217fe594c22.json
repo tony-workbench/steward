@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Sender claims to have sent an overpaid cashier's check and asks to Zelle the difference before it clears.\",\n  \"suspicion_reasons\": [\n    \"Classic overpayment check scam asking to send funds via Zelle or wire before the check clears\",\n    \"Reply-To goes to another domain (protonmail.com)\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "hkMPa8nBNL2Mur8PlsnT0Q4",
+ "usageMetadata": {
+  "candidatesTokenCount": 148,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 148
+   }
+  ],
+  "promptTokenCount": 1515,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1515
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 489,
+  "totalTokenCount": 2152
+ }
+}

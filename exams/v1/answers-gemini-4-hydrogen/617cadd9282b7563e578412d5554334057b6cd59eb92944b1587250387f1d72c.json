@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Phishing attempt impersonating Brightline Labs IT Service Desk, urging password validation on a lookalike domain.\",\n  \"suspicion_reasons\": [\n    \"Impersonates Brightline Labs using a lookalike domain (brightlinelabs-support.com)\",\n    \"Asks to validate current password under urgent threat of account lockout\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "lkIPa6yPGqOqvMcPtLHOwQg",
+ "usageMetadata": {
+  "candidatesTokenCount": 152,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 152
+   }
+  ],
+  "promptTokenCount": 1545,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1545
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 507,
+  "totalTokenCount": 2204
+ }
+}

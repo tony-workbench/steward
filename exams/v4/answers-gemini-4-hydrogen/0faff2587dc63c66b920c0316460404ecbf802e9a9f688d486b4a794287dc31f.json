@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious delivery notice from an unknown sender requesting a redelivery fee.\",\n  \"suspicion_reasons\": [\n    \"SPF failed\",\n    \"Asks for a fee to redeliver a package from an unknown sender\"\n  ],\n  \"meeting_title\": \"\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "8EIPa9PSA8OQ8L0P-4SNkQ0",
+ "usageMetadata": {
+  "candidatesTokenCount": 129,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 129
+   }
+  ],
+  "promptTokenCount": 1492,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1492
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 195,
+  "totalTokenCount": 1816
+ }
+}

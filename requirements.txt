@@ -1,0 +1,2 @@
+# Same as `pip install -e ".[test]"`: the package, its dependencies (pyproject.toml) and pytest.
+-e .[test]

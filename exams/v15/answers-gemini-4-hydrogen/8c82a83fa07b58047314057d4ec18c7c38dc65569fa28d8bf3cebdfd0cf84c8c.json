@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Assistant Coach Erin Walsh emailed Team 4417 families about qualifier day snacks, lunch sign-ups, and what kids should bring.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "LV8Pa969L8G78L0PmK7-sAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 117,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 117
+   }
+  ],
+  "promptTokenCount": 1554,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1554
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 480,
+  "totalTokenCount": 2151
+ }
+}

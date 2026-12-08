@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Keisha Grant is interested in the CR-V, asks about accidents and service records, and wants to meet Saturday morning.\",\n  \"meeting_title\": \"CR-V viewing\",\n  \"proposed_times\": [],\n  \"preferred_days\": [\n    \"2026-11-07\"\n  ],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "REMPa7bQBseIzLEPravdOA",
+ "usageMetadata": {
+  "candidatesTokenCount": 136,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 136
+   }
+  ],
+  "promptTokenCount": 1422,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1422
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 503,
+  "totalTokenCount": 2061
+ }
+}

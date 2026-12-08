@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"meeting_change\": \"move\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [\n    \"2026-11-20\"\n  ],\n  \"meeting_title\": \"PT session with Marcus Whitfield\",\n  \"summary\": \"Tamika asks to move Marcus Whitfield's PT session to Friday morning and notes an updated protocol.\",\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "gkQPa6vcHa6EzLEP5-i94Q4",
+ "usageMetadata": {
+  "candidatesTokenCount": 132,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 132
+   }
+  ],
+  "promptTokenCount": 1434,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1434
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 605,
+  "totalTokenCount": 2171
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": true,\n  \"summary\": \"A lookalike domain requests an urgent bank transfer for the rehearsal dinner deposit.\",\n  \"suspicion_reasons\": [\n    \"Sender domain valeserenos.pt is a lookalike of valesereno.pt, which previously emailed in this thread.\",\n    \"Pressures the owner for an urgent bank transfer of EUR 1,200 by claiming the online payment page is down.\",\n    \"Discourages involving Claire in the communication.\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "8UMPa4fCJ8uWvMcP4N3ekQE",
+ "usageMetadata": {
+  "candidatesTokenCount": 176,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 176
+   }
+  ],
+  "promptTokenCount": 1711,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1711
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 492,
+  "totalTokenCount": 2379
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"A message claiming to be from USPS requests a redelivery fee and address update for a held package.\",\n  \"suspicion_reasons\": [\n    \"Impersonates USPS from an unofficial domain (usps-redelivery-help.com).\",\n    \"Requests a $1.99 redelivery fee and address update via an external link under a 48-hour deadline.\"\n  ],\n  \"meeting_title\": \"\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "kkQPa6mmD7D1kPIPqKSZ2AI",
+ "usageMetadata": {
+  "candidatesTokenCount": 164,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 164
+   }
+  ],
+  "promptTokenCount": 1564,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1564
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 273,
+  "totalTokenCount": 2001
+ }
+}

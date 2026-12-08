@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Unsolicited job interview email requesting sensitive ID documents, SSN, and banking details via a chat app.\",\n  \"suspicion_reasons\": [\n    \"Asks for sensitive personal and financial information (passport or driver's license, SSN, and banking details) before an interview\",\n    \"Classic employment scam indicators including a text-chat interview on an external app and an equipment reimbursement check\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "HkMPa5rQPLnXodAPjNvi-AQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 164,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 164
+   }
+  ],
+  "promptTokenCount": 1534,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1534
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 379,
+  "totalTokenCount": 2077
+ }
+}

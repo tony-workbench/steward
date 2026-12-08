@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Reminder to confirm or cancel your December 9 medical appointment with Dr. Ingrid Halvorsen and fast beforehand.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "AEQPa6CoCq2cur8P2LiowQw",
+ "usageMetadata": {
+  "candidatesTokenCount": 111,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 111
+   }
+  ],
+  "promptTokenCount": 1484,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1484
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 346,
+  "totalTokenCount": 1941
+ }
+}

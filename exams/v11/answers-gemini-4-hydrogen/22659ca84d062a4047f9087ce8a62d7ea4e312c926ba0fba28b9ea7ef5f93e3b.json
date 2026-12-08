@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Gloria Mendez asks Jordan to set up a Google Sheets tracking sheet for the Thanksgiving box drive by Wednesday.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "7kIPa9euC6m9kPIPy-rXmAU",
+ "usageMetadata": {
+  "candidatesTokenCount": 110,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 110
+   }
+  ],
+  "promptTokenCount": 1418,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1418
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 297,
+  "totalTokenCount": 1825
+ }
+}

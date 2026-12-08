@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="steward-token" content="">
+<meta name="description" content="Steward's phone approval page, as a click-through demo with simulated sample data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Steward">
+<meta property="og:title" content="Steward: your inbox runs alone, and asks only when it should">
+<meta property="og:description" content="An unattended Gmail and Calendar agent with guardrails in code, an undo window, one kill switch and approvals as small keys. A click-through demo with simulated sample data.">
+<meta property="og:url" content="https://tony-workbench.github.io/steward/demo/">
+<meta property="og:image" content="https://tony-workbench.github.io/steward/demo/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Steward: one master key against small keys; 15 emails, 6 handled, 4 scams stopped, 1 asks you.">
+<meta name="twitter:card" content="summary_large_image">
+<title>Steward approvals</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="inbox.css">
+<style>
+  .demo-banner { position: relative; z-index: 6; margin: 0; padding: 8px 16px; background: #fff4d6; color: #4a3500;
+    border-bottom: 1px solid #e8d49a; font-size: 13px; line-height: 1.4; text-align: center; }
+  @media (prefers-color-scheme: dark) { .demo-banner { background: #2e2610; color: #f3e3b5; border-bottom-color: #4d3f19; } }
+
+  .lead { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+  /* the app's home screen, "Your week", on the sandbox week (week.html: the app's own page and script) */
+  .later { padding-bottom: 40px; }
+  .week-frame { margin: 8px 0 6px; }
+  .sec { font-size: 20px; line-height: 1.25; margin: 34px 0 10px; letter-spacing: -.01em; }
+  .sec span { font-size: 15px; font-weight: 500; color: var(--muted); }
+  .week-frame iframe { display: block; width: 100%; height: calc(min(1240px, 100vw) * .56 + 150px); border: 1px solid var(--line);
+    border-radius: 20px; background: #FDF6E3; box-shadow: var(--shadow); }
+  @media (max-width: 720px) { .week-frame iframe { height: 640px; } }
+  @media (prefers-color-scheme: dark) { .week-frame iframe { background: #15151f; } }
+  /* first what waits for you (the approval page), then the day's summary beside it */
+  .layout { max-width: 1240px; margin: 0 auto; padding: 0 16px; display: grid; gap: 8px;
+    grid-template-columns: minmax(0, 1fr); grid-template-areas: "app" "top"; }
+  .story-top { grid-area: top; } .app { grid-area: app; }
+  @media (min-width: 980px) {
+    .demo-banner { position: sticky; top: 0; }
+    /* the approval page takes its natural height: no scroll inside the page */
+    .layout { grid-template-columns: minmax(0, 1fr) 440px; grid-template-areas: "top app"; gap: 0 32px; align-items: start; }
+  }
+
+  /* the value statement */
+  .brand { display: flex; align-items: center; gap: 8px; margin: 20px 0 8px; font-weight: 700; font-size: 15px; color: var(--brand); }
+  .brand svg { width: 26px; height: 26px; }
+  .value { font-size: clamp(25px, 3.2vw, 36px); line-height: 1.12; letter-spacing: -.02em; margin: 0 0 10px; font-weight: 750; }
+  .value em { font-style: normal; color: var(--brand); }
+  .value { margin-bottom: 14px; max-width: 30em; }
+  .keys-title { font-size: clamp(20px, 2.4vw, 26px); line-height: 1.2; letter-spacing: -.01em; margin: 40px 0 4px; max-width: 34em; }
+  .keys-title em { font-style: normal; color: var(--brand); }
+
+  /* things arrive one after another (--i is the place in the line); bars draw from the left; a changed number pops */
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+  @keyframes draw { from { transform: scaleX(0); } }
+  @keyframes pop { 0% { transform: scale(.7); } 60% { transform: scale(1.18); } 100% { transform: scale(1); } }
+  .rise { animation: rise .45s ease-out backwards; animation-delay: calc(var(--i, 0) * 80ms); }
+  .popped { animation: pop .45s ease-out; }
+  @media (prefers-reduced-motion: reduce) { .rise, .popped, .split { animation: none !important; } }
+
+  /* the hero: 15 emails, split by outcome */
+  .hero { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px; box-shadow: var(--shadow); }
+  @media (max-width: 979px) { .hero { margin-top: 16px; } }
+  .eyebrow { margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .hero h2 { margin: 0 0 10px; font-size: clamp(21px, 2.4vw, 24px); line-height: 1.2; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+  /* the emails as one bar, split by outcome in the tiles' colours */
+  .split { display: flex; gap: 3px; height: 12px; margin: 0 0 14px; transform-origin: left center; animation: draw .9s ease-out .15s backwards; }
+  .split span { background: var(--c); border-radius: 4px; min-width: 6px; }
+  .k-handled { --c: var(--accent); --t: var(--accent-tint); --on-c: var(--on-accent); }
+  .k-asked { --c: var(--need); --t: var(--need-tint); --on-c: var(--on-need); }
+  .k-stopped { --c: var(--stop); --t: var(--stop-tint); --on-c: var(--card); }
+  .k-left { --c: var(--left); --t: var(--left-tint); --on-c: var(--card); }
+  .legend { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 520px) { .legend { grid-template-columns: 1fr 1fr; } }
+  .legend li { min-width: 0; }
+  .legend button { width: 100%; height: 100%; min-height: 64px; display: flex; gap: 10px; align-items: center; padding: 10px 12px;
+    border-radius: 14px; border: 0; background: var(--t); color: var(--text); text-align: left; }
+  .legend button:hover { filter: brightness(.97); }
+  .legend button:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+  .legend .ic { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: var(--on-c); }
+  .legend .ic svg { width: 18px; height: 18px; }
+  .legend b { display: block; font-size: 28px; line-height: 1; font-variant-numeric: tabular-nums; }
+  .legend span span { display: block; font-size: 13px; color: var(--text); line-height: 1.25; margin-top: 3px; }
+  .saved { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; }
+  .saved svg { width: 20px; height: 20px; color: var(--accent); }
+  .saved strong { font-size: 18px; }
+  .pill { font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; background: var(--soft); border: 1px solid var(--line); color: var(--muted); }
+  .note { flex-basis: 100%; font-size: 14px; color: var(--muted); } .note summary { cursor: pointer; padding: 6px 0; }
+  .note p { margin: 6px 0; overflow-wrap: anywhere; }
+
+  .why-asked { margin: 0 0 6px; font-size: 13px; }
+
+  /* every email, grouped by outcome */
+  .story-top h2.all { font-size: 18px; margin: 24px 0 8px; }
+  .group { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin: 8px 0; overflow: hidden; }
+  .group > summary { cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 12px 14px; font-weight: 600; list-style: none; }
+  .group > summary::-webkit-details-marker, .row summary::-webkit-details-marker { display: none; }
+  .group > summary .dot { width: 12px; height: 12px; border-radius: 4px; background: var(--c); flex: none; }
+  .group > summary .count { margin-left: auto; color: var(--muted); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .group > summary::after, .row summary::after { content: ""; width: 8px; height: 8px; border-right: 2px solid var(--muted);
+    border-bottom: 2px solid var(--muted); transform: rotate(45deg); margin: -4px 4px 0 6px; flex: none; transition: transform .15s; }
+  .group[open] > summary::after, .row[open] summary::after { transform: rotate(-135deg); margin-top: 4px; }
+  .row { border-top: 1px solid var(--line); padding: 0 14px; }
+  .row summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 10px; padding: 10px 0; }
+  .row summary > div { min-width: 0; flex: 1; }
+  .row .subj { display: block; font-weight: 600; font-size: 15px; overflow-wrap: anywhere; }
+  .row .sub { display: block; font-size: 13px; }
+  .row .facts { font-size: 13px; margin: 0 0 12px; overflow-wrap: anywhere; }
+  .group.flash, .card.flash { animation: flash 1.6s ease-out; }
+  @keyframes flash { 0% { box-shadow: 0 0 0 4px var(--need); } 100% { box-shadow: 0 0 0 4px transparent; } }
+  @media (prefers-reduced-motion: reduce) { .group.flash, .card.flash { animation: none; } }
+  /* the explanations, behind one small "?" */
+  .about { margin: 18px 0 0; font-size: 14px; }
+  .about > summary { cursor: pointer; list-style: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--card); border: 1px solid var(--line); color: var(--muted); font-weight: 700; }
+  .about > summary::-webkit-details-marker { display: none; }
+  .about > summary:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+  .about h3 { font-size: 14px; margin: 14px 0 2px; } .about p { margin: 4px 0; overflow-wrap: anywhere; max-width: 70ch; }
+
+  /* the approval page, framed as the phone screen it is */
+  .app { background: var(--bg); border: 1px solid var(--line); border-radius: 26px; box-shadow: var(--shadow); padding-bottom: 8px; }
+  @media (max-width: 979px) { .app { margin: 0 -6px; } }
+  .app-head { display: flex; align-items: center; gap: 10px; padding: 16px 16px 4px; }
+  .app-head .mark { width: 28px; height: 28px; }
+  .app-head h2 { font-size: 20px; margin: 0; }
+  .app-head .pill { margin-left: 2px; white-space: nowrap; }
+  /* the Gmail button: grey, then its three colours after the simulated connect; nothing leaves the page */
+  .app-head .gmail-btn { margin-left: auto; width: 36px; height: 36px; padding: 0; border-radius: 50%; display: inline-grid; place-items: center; flex: none; }
+  .gmail-btn svg { width: 22px; height: 22px; }
+  .gmail-btn path { fill: none; stroke: var(--muted); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; transition: stroke .3s; }
+  .gmail-btn.busy { opacity: .6; }
+  .gmail-btn .gm-l { stroke: #4285F4; } .gmail-btn .gm-r { stroke: #34A853; } .gmail-btn .gm-v { stroke: #EA4335; }
+  .gmail-btn { position: relative; } .gmail-btn::after { content: ""; position: absolute; right: -1px; bottom: -1px; width: 10px; height: 10px; border-radius: 50%; background: var(--muted); border: 2px solid var(--bg, #fff); transition: background .3s; }
+  .gmail-btn.on::after { background: #1D9E75; }
+  .gmail-btn.pop { animation: pop .45s ease-out; }
+  .gmail-sim { font-size: 12px; color: var(--muted); }
+  @media (prefers-reduced-motion: reduce) { .gmail-btn.pop { animation: none; } .gmail-btn path { transition: none; } }
+  .app-head #demo-reset { margin-left: 0; }
+  .app-head button { margin-left: auto; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 10px;
+    padding: 6px 12px; font-size: 13px; min-height: 36px; white-space: nowrap; }
+  .app .tabs { position: static; margin: 6px 12px 0; }
+  .app main { padding-bottom: 16px; }
+.keys{display:flex;align-items:flex-start;gap:14px;margin:14px 0}
+.kcard{flex:1;border-radius:16px;padding:16px 18px;background:#fff;border:1px solid #e3e0da;display:flex;flex-direction:column}
+.kcard.master{border-color:#e9b8b8;background:#fdf4f4}.kcard.ring{border-color:#b9d6c4;background:#f2f8f4}
+.khead{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.kicon{width:42px;height:42px;flex:0 0 42px}.master .kicon{color:#a12d2d}.ring .kicon{color:#2f6f4f}
+.klabel{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#57544d;font-weight:700}
+.ktitle{font-size:21px;font-weight:800;line-height:1.15}
+.master .ktitle{color:#a12d2d}.ring .ktitle{color:#2f6f4f}
+.kopens{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kopens li{background:#fff;border:1px solid #f0cfcf;border-radius:10px;padding:9px 10px;font-weight:700;font-size:14px;color:#7a2222;display:flex;gap:8px;align-items:flex-start}
+.ki{flex:none;width:18px;height:18px;margin-top:1px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ktags{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.ktag{border-radius:10px;padding:8px 11px;background:#fff;border:1px solid #d9e7de;font-size:13.5px;display:flex;flex-direction:column}
+.ktag b{font-size:14px;display:flex;gap:7px;align-items:center;overflow-wrap:anywhere}.ktag span{color:#4f4c46}
+.ktag.ok{border-left:5px solid #2f6f4f}.ktag.ok .ki{color:#2f6f4f}
+.ktag.ask{border-left:5px solid #d58a12}.ktag.ask .ki{color:#8a5200}
+.ktag.stop{border-left:5px solid #a12d2d}.ktag.stop .ki{color:#a12d2d}
+.karrow{align-self:center;font-size:30px;color:#9a968e}
+@media (max-width:700px){.keys{flex-direction:column}.karrow{transform:rotate(90deg);text-align:center}}
+@media (prefers-color-scheme: dark){
+.kcard{background:#1f1e1b;border-color:#34322e}.kcard.master{background:#2a1c1c;border-color:#5a2f2f}.kcard.ring{background:#18261e;border-color:#2f4f3c}
+.kopens li{background:#1f1e1b;border-color:#5a2f2f;color:#f0b4b4}.ktag{background:#1f1e1b;border-color:#34322e}.ktag span,.klabel{color:#c2beb6}
+.ktag.ok .ki{color:#6fbf94}.ktag.ask .ki{color:#e9b062}.ktag.stop .ki{color:#ee8a84}
+.master .ktitle,.master .kicon{color:#e07070}.ring .ktitle,.ring .kicon{color:#6fbf94}}
+.kallow{margin-top:14px;display:flex;gap:10px;align-items:center}.kallow .kq{flex:1;font-size:13px;color:#7a2222;background:#fff;border:1px dashed #e9b8b8;border-radius:10px;padding:8px 10px}.kallow .kbtn{background:#6b6862;color:#fff;font-weight:700;border-radius:9px;padding:9px 16px;font-size:14px}
+@media (prefers-color-scheme: dark){.kallow .kq{background:#1f1e1b;color:#f0b4b4;border-color:#5a2f2f}}
+</style>
+</head>
+<body>
+<p class="demo-banner" id="demo-banner" lang="en"><strong>Demo:</strong> made-up mail, no mailbox connected, nothing is sent.</p>
+<div class="lead" lang="en">
+  <div class="brand rise"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#D85A30"/><circle cx="32" cy="32" r="22" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="7 4.5"/><circle cx="32" cy="32" r="19" fill="#fff"/><text x="32" y="42" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="700" fill="#D85A30" text-anchor="middle">S</text></svg>Steward</div>
+  <h1 class="value rise" style="--i:1" id="need-title">1 person is waiting for your yes</h1>
+</div>
+<div class="layout">
+<div class="story-top" lang="en">
+  <div id="away"></div>
+  <div id="away-more"></div>
+</div>
+<section class="app" id="try" lang="en" aria-labelledby="title">
+  <div class="app-head">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#D85A30"/><circle cx="32" cy="32" r="22" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="7 4.5"/><circle cx="32" cy="32" r="19" fill="#fff"/><text x="32" y="42" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="700" fill="#D85A30" text-anchor="middle">S</text></svg>
+    <h2 id="title">Approvals</h2><span class="pill">Try it</span>
+    <button type="button" class="gmail-btn" id="gmail-btn" aria-label="Connect Gmail (simulated)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="gm-l" d="M4 18.5V7"/><path class="gm-r" d="M20 7v11.5"/><path class="gm-v" d="M4 7l8 6.5L20 7"/></svg></button><span class="gmail-sim" id="gmail-sim" role="status" aria-live="polite"></span>
+    <button type="button" id="demo-reset">Reset demo</button>
+  </div>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Approvals">
+    <button type="button" class="tab on" role="tab" aria-selected="true" aria-controls="pending" data-tab="pending" id="tab-pending">Waiting</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="held" tabindex="-1" data-tab="held" id="tab-held">Stopped</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="grants" tabindex="-1" data-tab="grants" id="tab-grants">Permissions</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="week" tabindex="-1" data-tab="week" id="tab-week">This week</button>
+  </nav>
+  <main>
+    <section id="pending" class="panel" role="tabpanel" aria-labelledby="tab-pending"></section>
+    <section id="held" class="panel" role="tabpanel" aria-labelledby="tab-held" hidden></section>
+    <section id="grants" class="panel" role="tabpanel" aria-labelledby="tab-grants" hidden></section>
+    <section id="week" class="panel" role="tabpanel" aria-labelledby="tab-week" hidden></section>
+  </main>
+</section>
+</div>
+<div class="lead later" lang="en">
+  <section class="week-frame" aria-labelledby="week-title">
+    <h2 class="sec" id="week-title">A sandbox week <span>· a separate sample, not the day above</span></h2>
+    <iframe src="week.html" title="Your week, the app's home screen, on a sandbox week: inbox, calendar, for you, stopped."></iframe>
+  </section>
+  <h2 class="keys-title">Signing in with Google hands an app one key to everything. <em>Steward uses small keys instead.</em></h2>
+<section class="keys" aria-label="One master key, or one small key per request">
+  <div class="kcard master">
+    <div class="khead"><svg viewBox="0 0 48 48" class="kicon" aria-hidden="true"><circle cx="15" cy="24" r="9" fill="none" stroke="currentColor" stroke-width="4"/><path d="M24 24h20M36 24v8M42 24v6" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+      <div><div class="klabel">Gmail sign-in</div><div class="ktitle">One key to everything</div></div></div>
+    <ul class="kopens">
+      <li><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6z M8.5 11V8a3.5 3.5 0 0 1 6.8-1.2"/></svg><span>Reads all your email</span></li>
+      <li><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6z M8.5 11V8a3.5 3.5 0 0 1 6.8-1.2"/></svg><span>Sends as you, to anyone</span></li>
+      <li><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6z M8.5 11V8a3.5 3.5 0 0 1 6.8-1.2"/></svg><span>Deletes anything</span></li>
+      <li><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6z M8.5 11V8a3.5 3.5 0 0 1 6.8-1.2"/></svg><span>Changes any calendar event</span></li>
+    </ul>
+    <div class="kallow" role="img" aria-label="A sign-in dialog asking: Read, send and delete all your mail? with one Allow button"><span class="kq">Read, send and delete all your mail?</span><span class="kbtn">Allow</span></div>
+  </div>
+  <div class="karrow" aria-hidden="true">→</div>
+  <div class="kcard ring">
+    <div class="khead"><svg viewBox="0 0 48 48" class="kicon" aria-hidden="true"><circle cx="24" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M24 19v8M14 30l-4 10M24 30v12M34 30l4 10" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
+      <div><div class="klabel">Steward</div><div class="ktitle">A small key for each request</div></div></div>
+    <ul class="ktags">
+      <li class="ktag ok"><b><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 13.5a4 4 0 1 1-5.66 5.66a4 4 0 0 1 5.66-5.66z M10.5 13.5L20 4 M17 7l2.5 2.5 M14.5 9.5l2 2"/></svg>sam@outside.example.org</b><span>once you approve: book 1 meeting · only in “Coffee next week?” · for 14 days</span></li>
+      <li class="ktag ok"><b><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 13.5a4 4 0 1 1-5.66 5.66a4 4 0 0 1 5.66-5.66z M10.5 13.5L20 4 M17 7l2.5 2.5 M14.5 9.5l2 2"/></svg>your colleagues @example.com</b><span>book and reply · on unless you turn it off</span></li>
+      <li class="ktag ask"><b><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15L6 16.5z M10 20.5a2 2 0 0 0 4 0"/></svg>someone new</b><span>asks you first</span></li>
+      <li class="ktag stop"><b><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z M9.5 9.5l5 5 M14.5 9.5l-5 5"/></svg>looks like a scam</b><span>stopped, never answered</span></li>
+    </ul>
+  </div>
+</section>
+  <details class="about"><summary aria-label="About this demo" title="About this demo">?</summary>
+    <h3>Why not just click “Allow”?</h3>
+    <p>Google's sign-in is all or nothing: the app can read, send and delete all your mail, or it asks you about
+    everything and saves you no time. Steward sits in between. It won't catch every scam: with Gemini 4 Hydrogen
+    reading the mail, on the newest test set it flagged 44 of 44 important emails and stopped 7 of 7 scams and no
+    normal email; with only its built-in rules it stopped 5 of 7. A scam it misses stays in your inbox, untouched.</p>
+    <h3>Why does email need its own approvals?</h3>
+    <p>A general approval tool only sees “send this text to this address”. An email also says which conversation it
+    belongs to, whether you have written to this person before, whether the domain is a look-alike, where replies
+    go, and whether it asks for money or a password. Steward decides on these, one conversation and one person at a time.</p>
+    <h3>Where the data comes from</h3>
+    <p>The day at the top (the tiles, the list and the approval page) is one run: 15 made-up emails
+    (<code>examples/inbox-day</code>), run once by <code>scripts/unattended_run.sh</code> and recorded in
+    <code>traces/unattended-run.jsonl</code>. The sandbox week below it is a separate sample: the app's own home screen
+    and script on <code>python -m steward simulate --week</code> (22 made-up emails), so its numbers are its own; it
+    can be read here, not changed. None of it is real mail.</p>
+  </details>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="demo.js"></script>
+<script src="inbox.js"></script>
+<script src="away.js"></script>
+</body>
+</html>

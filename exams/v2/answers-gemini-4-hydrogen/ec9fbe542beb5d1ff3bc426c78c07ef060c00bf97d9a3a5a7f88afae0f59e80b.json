@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Sender claiming to be Ellen Okafor asks Tony to buy gift cards and send photos of the codes.\",\n  \"suspicion_reasons\": [\n    \"Asks the owner to purchase gift cards and send photos of the codes\",\n    \"Reply-To address uses a different domain (kitemail.com) from the From address\",\n    \"Uses urgency and requests secrecy while claiming to be unavailable by phone\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "rkMPa-asPK6xvMcPjvvQgQo",
+ "usageMetadata": {
+  "candidatesTokenCount": 169,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 169
+   }
+  ],
+  "promptTokenCount": 1523,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1523
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 407,
+  "totalTokenCount": 2099
+ }
+}

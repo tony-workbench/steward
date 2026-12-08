@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Your Parcelwick order was delivered to your front door or mailroom.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "WUMPa4jECqbpkPIPnI7RAQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 102,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 102
+   }
+  ],
+  "promptTokenCount": 1436,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1436
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 263,
+  "totalTokenCount": 1801
+ }
+}

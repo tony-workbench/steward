@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": [],\n  \"summary\": \"Aspen Grove Senior Living shares its December events, holiday gift shop discount, and visiting hours.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "N18Pa62HMsSbur8P6PSFmAE",
+ "usageMetadata": {
+  "candidatesTokenCount": 108,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 108
+   }
+  ],
+  "promptTokenCount": 1522,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1522
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 574,
+  "totalTokenCount": 2204
+ }
+}

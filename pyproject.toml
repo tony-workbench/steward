@@ -1,0 +1,37 @@
+[project]
+name = "steward"
+version = "0.2.0"
+description = "Unattended Gmail + Google Calendar agent with guardrails enforced in code"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+  "anthropic>=2.14,<3",
+  "pydantic>=2.7",
+  "python-dotenv>=1.0",
+  "cryptography>=42",
+  "google-api-python-client>=2.120",
+  "google-auth>=2.29",
+  "google-auth-oauthlib>=1.2",
+  "google-auth-httplib2>=0.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+steward = "steward.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+steward = ["ui/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]

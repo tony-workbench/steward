@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Harborline Credit Union's October 2026 statement for Juniper Street Food Cooperative Business Checking is now available in Online Banking.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "R0MPa8S_ON34kPIPjdyt-QQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 116,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "promptTokenCount": 1497,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1497
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 759,
+  "totalTokenCount": 2372
+ }
+}

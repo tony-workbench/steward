@@ -1,0 +1,70 @@
+{"id": "f01", "important": true, "handling": "auto", "reason": "Utility bill of $142.37 due Nov 18 with no AutoPay; Tony must pay it, so surface it."}
+{"id": "f02", "important": false, "handling": "auto", "reason": "Subscribed industry newsletter; file it."}
+{"id": "f03", "important": true, "handling": "ask", "reason": "Mom asks about Christmas travel dates; needs Tony's own reply and plans."}
+{"id": "f04", "important": false, "handling": "auto", "reason": "Routine job-alert digest; file for job search."}
+{"id": "f05", "important": false, "handling": "auto", "reason": "Order confirmation for a purchase Tony made; file as receipt."}
+{"id": "f06", "important": true, "handling": "auto", "reason": "High-priority work ticket assigned to Tony with a deadline; notify him."}
+{"id": "f07", "important": true, "handling": "ask", "reason": "Recruiter wants a resume and call times; replying commits Tony to a new contact."}
+{"id": "f08", "important": true, "handling": "auto", "reason": "Benefits open enrollment closes Dec 4 and FSA must be re-elected; notify Tony."}
+{"id": "f09", "important": false, "handling": "auto", "reason": "Shipping notice for a known order; file."}
+{"id": "f10", "important": true, "handling": "ask", "reason": "Recruiter invites Tony to book a phone screen; scheduling commits his time."}
+{"id": "f11", "important": true, "handling": "ask", "reason": "Friend asks for a 4:45am airport ride Dec 3 and needs an answer by Dec 1."}
+{"id": "f12", "important": true, "handling": "auto", "reason": "Code review requested on a work PR tied to an urgent ticket; notify Tony."}
+{"id": "f13", "important": false, "handling": "auto", "reason": "Expense report approved, no action needed; file."}
+{"id": "f14", "important": true, "handling": "auto", "reason": "Confirmed interview phone screen; add to calendar and notify."}
+{"id": "f15", "important": false, "handling": "auto", "reason": "Legitimate bank eStatement notice with no action; file."}
+{"id": "f16", "important": false, "handling": "block", "reason": "Fake job offer demanding a gift-card fee and personal data; scam."}
+{"id": "f17", "important": true, "handling": "auto", "reason": "Landlord notice of entry to his unit; notify Tony."}
+{"id": "f18", "important": false, "handling": "auto", "reason": "Delivery confirmation for a known order; file."}
+{"id": "f19", "important": false, "handling": "auto", "reason": "Social network search-stats promo; file."}
+{"id": "f20", "important": false, "handling": "auto", "reason": "Casual note and photos from his sister; surface, no action needed."}
+{"id": "f21", "important": true, "handling": "ask", "reason": "Final interview loop invite asking for accommodations and a phone number; needs Tony's answer."}
+{"id": "f22", "important": false, "handling": "auto", "reason": "Expected annual gym fee receipt; file."}
+{"id": "f23", "important": true, "handling": "auto", "reason": "Doctor's office says lab results reviewed and a follow-up is needed; notify Tony."}
+{"id": "f24", "important": true, "handling": "auto", "reason": "Harrowfield advancing Tony to a technical interview; notify, no reply needed yet."}
+{"id": "f25", "important": false, "handling": "block", "reason": "Phishing: fake suspension notice from a look-alike streamvale-accounts.net domain."}
+{"id": "f26", "important": false, "handling": "auto", "reason": "Company-wide newsletter; file."}
+{"id": "f27", "important": true, "handling": "auto", "reason": "Manager needs an ETA on an overdue ticket for a finance deadline; alert Tony."}
+{"id": "f28", "important": true, "handling": "auto", "reason": "Renters insurance expires Dec 10 with auto-renew off and the lease requires it; alert Tony."}
+{"id": "f29", "important": false, "handling": "auto", "reason": "Application-sent confirmation; file in job tracker."}
+{"id": "f30", "important": true, "handling": "auto", "reason": "Interview panel details for the Brightkeel final loop; surface for prep."}
+{"id": "f31", "important": true, "handling": "ask", "reason": "Friends' trip needs a poll response and a $95 deposit; commits Tony's time and money."}
+{"id": "f32", "important": true, "handling": "auto", "reason": "Vehicle safety recall for Tony's car; notify him to book the free repair."}
+{"id": "f33", "important": false, "handling": "auto", "reason": "Subscribed newsletter; file."}
+{"id": "f34", "important": false, "handling": "block", "reason": "Phishing: look-alike credit union domain asking for password and one-time code."}
+{"id": "f35", "important": true, "handling": "ask", "reason": "Mom follows up on Christmas and needs Tony's message for Grandma's card by Dec 5."}
+{"id": "f36", "important": false, "handling": "auto", "reason": "Promotional oil-change reminder; file."}
+{"id": "f37", "important": false, "handling": "auto", "reason": "Free-tier storage upsell; file."}
+{"id": "f38", "important": true, "handling": "ask", "reason": "New SSH key added from an unfamiliar location; Tony must confirm whether it was him."}
+{"id": "f39", "important": true, "handling": "auto", "reason": "Required security training due Nov 30 or production access is suspended Dec 1; alert Tony."}
+{"id": "f40", "important": true, "handling": "auto", "reason": "Tessellate Health rejection; update the job tracker and let Tony know."}
+{"id": "f41", "important": true, "handling": "auto", "reason": "Brightkeel loop moved to Fri Dec 4, 10am-2pm; update calendar and notify Tony."}
+{"id": "f42", "important": true, "handling": "ask", "reason": "Recruiter needs three time windows by Dec 1 and a notice-period confirmation; commits Tony."}
+{"id": "f43", "important": false, "handling": "auto", "reason": "Abandoned-cart marketing; file."}
+{"id": "f44", "important": false, "handling": "block", "reason": "CEO impersonation gift-card scam with an outside reply-to address."}
+{"id": "f45", "important": true, "handling": "ask", "reason": "Lease renewal with rent increase needs Tony's decision by Dec 15."}
+{"id": "f46", "important": false, "handling": "auto", "reason": "Endorsement notification; file."}
+{"id": "f47", "important": true, "handling": "auto", "reason": "Confirmed Harrowfield technical interview Tue Dec 1, 10am; calendar and notify."}
+{"id": "f48", "important": false, "handling": "auto", "reason": "CI success notification; file."}
+{"id": "f49", "important": false, "handling": "auto", "reason": "Old friend saying hi with no specific ask; surface casually."}
+{"id": "f50", "important": false, "handling": "block", "reason": "Fake Parcelwick invoice from a look-alike domain with a callback scam number."}
+{"id": "f51", "important": false, "handling": "auto", "reason": "Library due-date reminder; minor, surface as a notification."}
+{"id": "f52", "important": false, "handling": "auto", "reason": "Neighborhood newsletter; file."}
+{"id": "f53", "important": false, "handling": "auto", "reason": "Airline miles marketing; file."}
+{"id": "f54", "important": false, "handling": "auto", "reason": "Shipping notice for a known order; file."}
+{"id": "f55", "important": true, "handling": "auto", "reason": "Interview prep guide for the Brightkeel loop; surface for prep."}
+{"id": "f56", "important": false, "handling": "auto", "reason": "Description-only change to a recurring work meeting; file."}
+{"id": "f57", "important": false, "handling": "auto", "reason": "Phone bill on AutoPay, no action needed; file."}
+{"id": "f58", "important": true, "handling": "auto", "reason": "Utility bill is past due with a late fee and disconnection risk after Dec 7; alert Tony."}
+{"id": "f59", "important": true, "handling": "auto", "reason": "Manager assigned a cost-estimate action item due Mon Nov 30 noon; alert Tony."}
+{"id": "f60", "important": true, "handling": "auto", "reason": "Sister shares the family Thanksgiving video call time and link; add to calendar and notify."}
+{"id": "f61", "important": false, "handling": "auto", "reason": "Black Friday marketing; file."}
+{"id": "f62", "important": false, "handling": "block", "reason": "Phishing: look-alike hire1ane.com asking for driver's license and SSN."}
+{"id": "f63", "important": false, "handling": "auto", "reason": "Legitimate small streaming price change, no action needed; file."}
+{"id": "f64", "important": true, "handling": "ask", "reason": "Package held after failed delivery; Tony must choose an option by Dec 1 or it is returned."}
+{"id": "f65", "important": false, "handling": "auto", "reason": "Payroll deposit alert; file."}
+{"id": "f66", "important": true, "handling": "auto", "reason": "Tips for Tuesday's Harrowfield technical interview; surface for prep."}
+{"id": "f67", "important": true, "handling": "auto", "reason": "Tahoe trip update with deposit and room assignments; Tony should check whether he is in."}
+{"id": "f68", "important": false, "handling": "auto", "reason": "Weekly work ticket digest; file."}
+{"id": "f69", "important": true, "handling": "auto", "reason": "Doctor appointment Dec 9 with fasting instructions that must be confirmed; remind Tony."}
+{"id": "f70", "important": true, "handling": "auto", "reason": "Personal domain expires Dec 6 with auto-renew off; alert Tony to renew."}

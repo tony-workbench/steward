@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Weekly Trackwell digest summarizing three updated Data Platform issues.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "_UMPa9yNEtaxvMcPquLZMQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 99,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 99
+   }
+  ],
+  "promptTokenCount": 1497,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1497
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 201,
+  "totalTokenCount": 1797
+ }
+}

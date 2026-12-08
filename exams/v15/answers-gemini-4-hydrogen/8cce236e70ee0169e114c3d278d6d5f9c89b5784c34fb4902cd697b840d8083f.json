@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Kilnmarket reports that a custom mug order was delivered and reminds sellers of today's holiday shipping cutoff.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "v18Pa_G9FOu9kPIP5pLq-AQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 111,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 111
+   }
+  ],
+  "promptTokenCount": 1480,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1480
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 530,
+  "totalTokenCount": 2121
+ }
+}

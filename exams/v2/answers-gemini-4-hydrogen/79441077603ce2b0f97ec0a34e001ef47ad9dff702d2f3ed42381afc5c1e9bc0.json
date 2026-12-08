@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Lina reminds Tony about the family video call tomorrow at 3pm.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-26T15:00:00-08:00\",\n      \"length_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Family video call\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "5EMPa47rB7eiodAP9JXx4A0",
+ "usageMetadata": {
+  "candidatesTokenCount": 159,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 159
+   }
+  ],
+  "promptTokenCount": 1420,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1420
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 624,
+  "totalTokenCount": 2203
+ }
+}

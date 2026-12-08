@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Your 30-minute recruiter phone screen with Sienna Park at Harrowfield Systems is confirmed for Tuesday, November 10 at 11:00 AM.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "TEMPa_XAB6-JzLEPn-nTkAs",
+ "usageMetadata": {
+  "candidatesTokenCount": 121,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "promptTokenCount": 1566,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1566
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 308,
+  "totalTokenCount": 1995
+ }
+}

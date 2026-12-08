@@ -1,0 +1,10 @@
+From: Priya Shah <priya@steward.test>
+To: You <you@steward.test>
+Subject: 1:1 this week
+Date: Mon, 30 Nov 2026 08:00:00 -0800
+Message-ID: <rt12@steward.test>
+Authentication-Results: mx.steward.test; spf=pass; dkim=pass; dmarc=pass header.from=steward.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hi! Could we do our 1:1 on Wednesday December 2 at 10am PT for 30 minutes? Thanks, Priya

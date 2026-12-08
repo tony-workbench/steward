@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Carla invites Tony to her 40th birthday dinner on December 5 and asks for an RSVP by November 27.\",\n  \"suspicion_reasons\": [],\n  \"meeting_title\": \"Carla's 40th birthday dinner\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-12-05T19:30:00\",\n      \"length_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "y0QPa6_0BJqzvMcP-9Ae",
+ "usageMetadata": {
+  "candidatesTokenCount": 169,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 169
+   }
+  ],
+  "promptTokenCount": 1483,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1483
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 573,
+  "totalTokenCount": 2225
+ }
+}

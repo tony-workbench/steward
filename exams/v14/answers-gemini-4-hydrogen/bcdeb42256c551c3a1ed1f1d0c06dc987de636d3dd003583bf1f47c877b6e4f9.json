@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"summary\": \"Meridian Card alert for a $214.67 purchase at Skylane Airlines ATL.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "XUUPa-zqO6_4kPIPlcfBwQY",
+ "usageMetadata": {
+  "candidatesTokenCount": 108,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 108
+   }
+  ],
+  "promptTokenCount": 1479,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1479
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 294,
+  "totalTokenCount": 1881
+ }
+}

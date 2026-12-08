@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Update on the 2027 Rocky Mountain Half course change, volunteer call, training tip, and gift certificates.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "cF8Pa9KaO-u9kPIP5pLq-AQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1465,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1465
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 364,
+  "totalTokenCount": 1941
+ }
+}

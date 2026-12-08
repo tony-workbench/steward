@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Hannah Brooks placed her custom mug order and provided the glaze and initial specifications.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "bV8Pa9zKHIqSvMcPusKF8Aw",
+ "usageMetadata": {
+  "candidatesTokenCount": 104,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 104
+   }
+  ],
+  "promptTokenCount": 1448,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1448
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 402,
+  "totalTokenCount": 1954
+ }
+}

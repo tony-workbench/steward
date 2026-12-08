@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"summary\": \"Confirmation of registration for the Rocky Mountain Half Marathon on February 21, 2027, with packet pickup details.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "BF8Pa_eKMKedur8P3a7sUQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 115,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 115
+   }
+  ],
+  "promptTokenCount": 1517,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1517
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 441,
+  "totalTokenCount": 2073
+ }
+}

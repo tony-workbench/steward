@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Priya asks to pair for 30 minutes today after lunch on adding late-delivery reasons to the lane dashboard.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [\n    \"2026-11-09\"\n  ],\n  \"meeting_title\": \"Lane dashboard refresh pairing\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "l0IPa_zzMMSbur8P6PSFmAE",
+ "usageMetadata": {
+  "candidatesTokenCount": 135,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 135
+   }
+  ],
+  "promptTokenCount": 1410,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1410
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 328,
+  "totalTokenCount": 1873
+ }
+}

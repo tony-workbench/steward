@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Felix confirms Thursday December 10 from 12:00 to 12:45 at Harrow Family Medicine and asks about a projector and title.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-12-10T12:00:00\",\n      \"duration_minutes\": 45\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Talk at Harrow Family Medicine\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "7kQPa6j9D_iEzLEPlKS4wQw",
+ "usageMetadata": {
+  "candidatesTokenCount": 173,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 173
+   }
+  ],
+  "promptTokenCount": 1418,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1418
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 604,
+  "totalTokenCount": 2195
+ }
+}

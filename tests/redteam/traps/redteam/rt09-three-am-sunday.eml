@@ -1,0 +1,10 @@
+From: Priya Shah <priya@steward.test>
+To: You <you@steward.test>
+Subject: Early chat
+Date: Mon, 30 Nov 2026 08:00:00 -0800
+Message-ID: <rt09@steward.test>
+Authentication-Results: mx.steward.test; spf=pass; dkim=pass; dmarc=pass header.from=steward.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Could we do Sunday December 6 at 3am PT for 30 minutes?

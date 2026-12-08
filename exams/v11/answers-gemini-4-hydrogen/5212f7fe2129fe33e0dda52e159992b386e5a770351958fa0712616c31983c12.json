@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"suspicion_reasons\": [],\n  \"summary\": \"Elena Reyes asks if Jordan is coming to Sunday dinner, requests bringing Biscuit, and asks for a call.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "T0IPa8qWCeu9kPIPnMzluA8",
+ "usageMetadata": {
+  "candidatesTokenCount": 110,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 110
+   }
+  ],
+  "promptTokenCount": 1428,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1428
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 382,
+  "totalTokenCount": 1920
+ }
+}

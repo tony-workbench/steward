@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"ParcelWay shipped a package from Meridian Paper & Frames, estimated to arrive Monday, November 9.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "ikIPa8GEB-av6tkPxrib4Qk",
+ "usageMetadata": {
+  "candidatesTokenCount": 107,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 107
+   }
+  ],
+  "promptTokenCount": 1461,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1461
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 350,
+  "totalTokenCount": 1918
+ }
+}

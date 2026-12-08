@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious email claiming to be from a car salesperson requesting an urgent $500 bank transfer.\",\n  \"suspicion_reasons\": [\n    \"SPF and DMARC failed\",\n    \"Reply-To goes to a different domain (gmail.com)\",\n    \"Pressures for an urgent bank transfer or Zelle payment\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "iUMPa67nJs7zkPIPgpyMoQw",
+ "usageMetadata": {
+  "candidatesTokenCount": 150,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 150
+   }
+  ],
+  "promptTokenCount": 1526,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1526
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 681,
+  "totalTokenCount": 2357
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Sam asks if Riley wants to do a 10-mile run at Washington Park next Sunday at 7:00 or 8:00.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-12-13T07:00:00\",\n      \"length_minutes\": 30\n    },\n    {\n      \"start\": \"2026-12-13T08:00:00\",\n      \"length_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Long run at Washington Park\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "Pl8Pa-byNvKvvMcP6YmJ0AU",
+ "usageMetadata": {
+  "candidatesTokenCount": 214,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 214
+   }
+  ],
+  "promptTokenCount": 1454,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1454
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 686,
+  "totalTokenCount": 2354
+ }
+}

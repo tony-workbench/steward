@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Keisha confirms meeting at 11 today and asks for the exact address.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"picked_option\": null,\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "gUMPa_P4EIyVvMcPl_3q-QI",
+ "usageMetadata": {
+  "candidatesTokenCount": 106,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 106
+   }
+  ],
+  "promptTokenCount": 1388,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1388
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 400,
+  "totalTokenCount": 1894
+ }
+}

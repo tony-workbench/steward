@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"A weekly running newsletter covering easy run pacing, winter gear, strength routines, and a reader story.\",\n  \"suspicion_reasons\": [],\n  \"meeting_title\": \"\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "qV8Pa86vHNO_odAP_uCqmQ8",
+ "usageMetadata": {
+  "candidatesTokenCount": 107,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 107
+   }
+  ],
+  "promptTokenCount": 1486,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1486
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 172,
+  "totalTokenCount": 1765
+ }
+}

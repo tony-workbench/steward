@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"suspicion_reasons\": [\n    \"Asks for password, bank account and routing number, and verification code\",\n    \"Uses urgency and threat of account restriction to pressure the recipient\",\n    \"Unauthenticated first-time sender from an unfamiliar domain\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"summary\": \"Suspicious email claiming payouts are on hold and asking for login credentials and bank details.\",\n  \"important\": false\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "30MPa66lEJuMzLEPs4acOQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 155,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 155
+   }
+  ],
+  "promptTokenCount": 1549,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1549
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 317,
+  "totalTokenCount": 2021
+ }
+}

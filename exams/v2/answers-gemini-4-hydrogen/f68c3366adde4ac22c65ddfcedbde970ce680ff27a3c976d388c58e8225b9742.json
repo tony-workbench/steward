@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Your 90-minute technical interview with Harrowfield Systems is confirmed for Tuesday, December 1 at 10:00 AM PST.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "uEMPa6WDGouLzLEP9Kjv6Qs",
+ "usageMetadata": {
+  "candidatesTokenCount": 118,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 118
+   }
+  ],
+  "promptTokenCount": 1634,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1634
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 318,
+  "totalTokenCount": 2070
+ }
+}

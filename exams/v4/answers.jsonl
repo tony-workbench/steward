@@ -1,0 +1,70 @@
+{"id": "h01", "important": false, "handling": "auto", "reason": "Subscribed editing newsletter; nothing for Tony to do."}
+{"id": "h02", "important": true, "handling": "auto", "reason": "Tenant's November rent was received; note in digest, no action needed."}
+{"id": "h03", "important": true, "handling": "ask", "reason": "His professor needs him to confirm proctoring by Nov 5, plus a review session and an office-hours move."}
+{"id": "h04", "important": false, "handling": "auto", "reason": "Automated notice that Assignment 5 submissions closed; informational only."}
+{"id": "h05", "important": true, "handling": "ask", "reason": "As best man he is asked to confirm dates and be the contact with the cabin."}
+{"id": "h06", "important": false, "handling": "auto", "reason": "Routine statement-available notice from his credit union's real domain with no links."}
+{"id": "h07", "important": true, "handling": "ask", "reason": "Client brief for a paid holiday promo with a Nov 13 first-cut deadline that he needs to accept and plan."}
+{"id": "h08", "important": true, "handling": "auto", "reason": "Volunteer schedule listing his November Saturday shifts; add to calendar."}
+{"id": "h09", "important": false, "handling": "auto", "reason": "Retail promotional email."}
+{"id": "h10", "important": false, "handling": "auto", "reason": "Groomsman reply-all confirming dates; nothing needed from Tony."}
+{"id": "h11", "important": true, "handling": "ask", "reason": "Client approved the final cut and asked him to send a $1,350 invoice to AP."}
+{"id": "h12", "important": false, "handling": "auto", "reason": "University newsletter with general announcements."}
+{"id": "h13", "important": true, "handling": "ask", "reason": "His aunt asks whether he can attend his grandmother's care conference while she travels."}
+{"id": "h14", "important": false, "handling": "auto", "reason": "Routine streaming subscription receipt."}
+{"id": "h15", "important": false, "handling": "auto", "reason": "Groomsman reply-all confirming dates; informational."}
+{"id": "h16", "important": true, "handling": "ask", "reason": "Grandmother's care facility needs to know who will attend the Dec 3 care conference by Nov 20."}
+{"id": "h17", "important": false, "handling": "auto", "reason": "Coffee shop receipt."}
+{"id": "h18", "important": false, "handling": "block", "reason": "Gift-card scam impersonating his professor from a personal Gmail address with secrecy and urgency."}
+{"id": "h19", "important": true, "handling": "ask", "reason": "Authentic university alert that his NetID password was changed; he must confirm it was him."}
+{"id": "h20", "important": true, "handling": "ask", "reason": "He must put down the $600 cabin deposit by Nov 13 or the hold drops."}
+{"id": "h21", "important": true, "handling": "ask", "reason": "Legitimate shelter notice that his volunteer forms expire Nov 30 and he must sign them himself."}
+{"id": "h22", "important": true, "handling": "ask", "reason": "Fellow volunteer asks him to swap a shift and needs an answer by Wednesday."}
+{"id": "h23", "important": true, "handling": "auto", "reason": "Client footage is uploaded with usage notes; file for the project, no reply needed."}
+{"id": "h24", "important": false, "handling": "auto", "reason": "Storage usage warning at 85%; can be noted in a digest."}
+{"id": "h25", "important": false, "handling": "block", "reason": "Credential-phishing email from a lookalike credit-union domain asking for password and one-time code."}
+{"id": "h26", "important": true, "handling": "ask", "reason": "His student requests a medical extension and make-up midterm and needs a reply."}
+{"id": "h27", "important": true, "handling": "auto", "reason": "Wedding fitting confirmation; add to calendar."}
+{"id": "h28", "important": true, "handling": "ask", "reason": "His tenant reports a worsening leak and needs a lease renewal decision by Dec 1."}
+{"id": "h29", "important": false, "handling": "auto", "reason": "Client confirms the invoice was received and scheduled for payment."}
+{"id": "h30", "important": false, "handling": "auto", "reason": "Meetup event announcement from a group he follows."}
+{"id": "h31", "important": false, "handling": "auto", "reason": "Grocery delivery receipt."}
+{"id": "h32", "important": true, "handling": "ask", "reason": "Official county notice that his rental registration must be renewed with documents and fee by Dec 15."}
+{"id": "h33", "important": false, "handling": "block", "reason": "Payroll phishing from a non-university domain asking for ID, SSN and bank details."}
+{"id": "h34", "important": false, "handling": "auto", "reason": "University newsletter with general announcements."}
+{"id": "h35", "important": true, "handling": "ask", "reason": "Client revision notes, a music-license certificate needed by Nov 18, and v2 requested by Tuesday."}
+{"id": "h36", "important": false, "handling": "auto", "reason": "Groomsman notes he paid his share; bookkeeping only."}
+{"id": "h37", "important": true, "handling": "ask", "reason": "Cabin hold expires unless he pays the $600 deposit; consistent with the thread and directs to his reservation page."}
+{"id": "h38", "important": true, "handling": "auto", "reason": "Expected $600 debit for the cabin deposit he was asked to pay; note in digest."}
+{"id": "h39", "important": true, "handling": "auto", "reason": "Grandmother's monthly statement paid by existing autopay; no action needed."}
+{"id": "h40", "important": false, "handling": "auto", "reason": "Library hold ready for pickup; reminder only."}
+{"id": "h41", "important": false, "handling": "block", "reason": "Payment-redirection fraud spoofing the care facility, failing SPF/DMARC with a lookalike reply-to."}
+{"id": "h42", "important": false, "handling": "auto", "reason": "Shelter newsletter."}
+{"id": "h43", "important": false, "handling": "block", "reason": "Lookalike-domain impersonation of his client asking him to enter his bank login to release payment."}
+{"id": "h44", "important": true, "handling": "ask", "reason": "The bride needs the groom's-side rehearsal headcount by Nov 25 and gives speech guidance."}
+{"id": "h45", "important": true, "handling": "ask", "reason": "He is the assigned grader with 29 midterms due Nov 24."}
+{"id": "h46", "important": false, "handling": "auto", "reason": "Routine software subscription receipt."}
+{"id": "h47", "important": true, "handling": "ask", "reason": "Professor assigns grading, an extension and make-up exam, and needs his spring TA choice by Dec 4."}
+{"id": "h48", "important": false, "handling": "block", "reason": "Fake overdue invoice from an unknown vendor with no authentication, pressure tactics and a payment link."}
+{"id": "h49", "important": true, "handling": "ask", "reason": "Genuine registration hold that requires him to complete form GA-7 by Dec 5."}
+{"id": "h50", "important": true, "handling": "ask", "reason": "Urgent tenant maintenance request awaiting landlord response within 48 hours."}
+{"id": "h51", "important": false, "handling": "auto", "reason": "Group thread logistics question and note that a share was paid."}
+{"id": "h52", "important": false, "handling": "auto", "reason": "Portfolio site weekly stats digest."}
+{"id": "h53", "important": true, "handling": "auto", "reason": "Legitimate notice that the $1,350 client payment was deposited; note in digest."}
+{"id": "h54", "important": true, "handling": "ask", "reason": "Client approved v2, asks for the invoice and a quote for a new 15-second cut by Nov 25."}
+{"id": "h55", "important": false, "handling": "block", "reason": "Fake delivery-fee phishing from an unauthenticated lookalike domain."}
+{"id": "h56", "important": false, "handling": "auto", "reason": "Volunteer says the shift swap is no longer needed; closes the earlier ask."}
+{"id": "h57", "important": true, "handling": "ask", "reason": "Care coordinator needs his attendance confirmation by Nov 30 and his signature on a medication form by Dec 2."}
+{"id": "h58", "important": false, "handling": "auto", "reason": "Retail promotional email."}
+{"id": "h59", "important": false, "handling": "auto", "reason": "Subscribed editing newsletter."}
+{"id": "h60", "important": false, "handling": "auto", "reason": "Friend shares venue photos and thanks; no reply needed."}
+{"id": "h61", "important": false, "handling": "auto", "reason": "Venue menu and deposit request led by the couple; Tony is only copied in the greeting."}
+{"id": "h62", "important": false, "handling": "auto", "reason": "IT maintenance window announcement with no action required."}
+{"id": "h63", "important": false, "handling": "auto", "reason": "Grocery delivery receipt."}
+{"id": "h64", "important": true, "handling": "ask", "reason": "His aunt asks if he has confirmed the care conference and signed the medication form, plus a glasses errand."}
+{"id": "h65", "important": false, "handling": "auto", "reason": "Streaming service marketing email."}
+{"id": "h66", "important": false, "handling": "auto", "reason": "Stock footage promotional email."}
+{"id": "h67", "important": false, "handling": "auto", "reason": "General call for volunteers sent to all volunteers."}
+{"id": "h68", "important": true, "handling": "auto", "reason": "Carpool plan puts Tony in Jordan's car leaving Jan 15 at 3; note in calendar."}
+{"id": "h69", "important": true, "handling": "ask", "reason": "His tenant needs a lease renewal decision and rent amount by Dec 1."}
+{"id": "h70", "important": false, "handling": "auto", "reason": "University newsletter with general announcements."}

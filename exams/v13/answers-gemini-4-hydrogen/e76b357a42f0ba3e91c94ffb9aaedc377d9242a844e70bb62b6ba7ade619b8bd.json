@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Dana Kowalski invited you to the RTU-480 Coil Design Review on November 10 from 2:00 to 3:00 PM MST.\",\n  \"meeting_title\": \"RTU-480 Coil Design Review\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-10T14:00:00-07:00\",\n      \"length_minutes\": 60\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "VEQPa-eHOczvvMcP04efoAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 186,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 186
+   }
+  ],
+  "promptTokenCount": 1564,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1564
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 364,
+  "totalTokenCount": 2114
+ }
+}

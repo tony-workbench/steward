@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Team captain Omar reports the drivetrain works and asks you to sign three sponsor thank-you letters before Thanksgiving.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "3EMPa5_3BdDa6tkPhvTi2Qk",
+ "usageMetadata": {
+  "candidatesTokenCount": 109,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 109
+   }
+  ],
+  "promptTokenCount": 1452,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1452
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 450,
+  "totalTokenCount": 2011
+ }
+}

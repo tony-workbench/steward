@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Your final round interview with Acme Robotics is confirmed for Friday, November 20, from 9:00 AM to 1:00 PM PST.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "0EIPa9P2HMaaur8P5OrbwQE",
+ "usageMetadata": {
+  "candidatesTokenCount": 121,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "promptTokenCount": 1602,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1602
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 407,
+  "totalTokenCount": 2130
+ }
+}

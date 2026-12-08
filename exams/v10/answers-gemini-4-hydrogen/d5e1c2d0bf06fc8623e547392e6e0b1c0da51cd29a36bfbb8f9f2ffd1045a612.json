@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Priya Raman asks for a 30-minute meeting this Wednesday or Thursday afternoon to discuss the Q1 design roadmap.\",\n  \"meeting_title\": \"Q1 design roadmap sync\",\n  \"proposed_times\": [],\n  \"preferred_days\": [\n    \"2026-11-04\",\n    \"2026-11-05\"\n  ],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "DEQPa5bGKcikodAP9pTS2AE",
+ "usageMetadata": {
+  "candidatesTokenCount": 151,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 151
+   }
+  ],
+  "promptTokenCount": 1420,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1420
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 547,
+  "totalTokenCount": 2118
+ }
+}

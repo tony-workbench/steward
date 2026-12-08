@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Lauren Patel invited you to a Science Dept Meeting on Tuesday, December 8 from 3:30 to 4:30 PM.\",\n  \"meeting_title\": \"Science Dept Meeting - finals & lab inventory\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-12-08T15:30:00-07:00\",\n      \"duration_minutes\": 60\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "EF8Pa-WWKcKdkPIP4eniwAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 178,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 178
+   }
+  ],
+  "promptTokenCount": 1552,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1552
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 424,
+  "totalTokenCount": 2154
+ }
+}
