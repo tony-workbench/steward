@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Weekly graduate division newsletter covering travel grants, study spaces, winter social, TA evaluations, and Spring 2027 registration.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "G0MPa_-8Ie-IzLEPwe_eiAo",
+ "usageMetadata": {
+  "candidatesTokenCount": 115,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 115
+   }
+  ],
+  "promptTokenCount": 1462,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1462
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 113,
+  "totalTokenCount": 1690
+ }
+}

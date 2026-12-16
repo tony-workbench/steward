@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": true,\n  \"summary\": \"An email from a lookalike domain asks to redirect a $1,200 milestone payment to a new bank account.\",\n  \"suspicion_reasons\": [\n    \"Sender uses a lookalike domain (kess1erdev.io) impersonating kesslerdev.io.\",\n    \"Requests redirecting a $1,200 payment to a different bank account.\"\n  ],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "s0QPa6bzEPiG6tkPpdPJ6AE",
+ "usageMetadata": {
+  "candidatesTokenCount": 161,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 161
+   }
+  ],
+  "promptTokenCount": 1493,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1493
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 342,
+  "totalTokenCount": 1996
+ }
+}

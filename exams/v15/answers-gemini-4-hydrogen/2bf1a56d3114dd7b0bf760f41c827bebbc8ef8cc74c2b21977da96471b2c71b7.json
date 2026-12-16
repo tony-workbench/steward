@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Summit Ridge Credit Union notified you of a $246.10 deposit to your checking account.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "Xl8Pa5SJCd34kPIPjdyt-QQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 109,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 109
+   }
+  ],
+  "promptTokenCount": 1456,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1456
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 369,
+  "totalTokenCount": 1934
+ }
+}

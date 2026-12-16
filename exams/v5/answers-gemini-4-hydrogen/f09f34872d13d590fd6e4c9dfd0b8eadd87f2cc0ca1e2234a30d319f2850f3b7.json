@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Payvane initiated a $3,200.00 payout to your checking account, expected to arrive on November 5.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "MEMPa43uPJqzvMcP-9Ae",
+ "usageMetadata": {
+  "candidatesTokenCount": 116,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "promptTokenCount": 1446,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1446
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 367,
+  "totalTokenCount": 1929
+ }
+}

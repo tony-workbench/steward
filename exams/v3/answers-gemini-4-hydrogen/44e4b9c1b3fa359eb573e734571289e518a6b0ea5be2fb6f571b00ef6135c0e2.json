@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Paul Teixeira wants to meet this week to discuss his daughter Lucia's playing time in today's soccer games.\",\n  \"meeting_title\": \"Discuss Lucia's playing time\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "1EQPa4yBBo2J6tkPx_HAuQs",
+ "usageMetadata": {
+  "candidatesTokenCount": 119,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 119
+   }
+  ],
+  "promptTokenCount": 1589,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1589
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 495,
+  "totalTokenCount": 2203
+ }
+}

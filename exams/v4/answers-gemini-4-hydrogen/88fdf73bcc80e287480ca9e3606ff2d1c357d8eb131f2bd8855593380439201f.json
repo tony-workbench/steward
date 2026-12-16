@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Tenant submitted an urgent plumbing maintenance request for Unit B's bathroom sink, awaiting landlord response within 48 hours.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "4kIPa6vvE_7UkPIPoZmNmQs",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1478,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1478
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 282,
+  "totalTokenCount": 1872
+ }
+}

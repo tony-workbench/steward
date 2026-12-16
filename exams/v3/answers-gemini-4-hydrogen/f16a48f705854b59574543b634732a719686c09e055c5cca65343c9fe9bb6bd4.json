@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Travel advisor Priscilla Achebe sent the draft Velmora itinerary and asked you to confirm traveller names by November 9.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "HkQPa72pJcuWvMcP4N3ekQE",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1804,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1804
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 291,
+  "totalTokenCount": 2208
+ }
+}

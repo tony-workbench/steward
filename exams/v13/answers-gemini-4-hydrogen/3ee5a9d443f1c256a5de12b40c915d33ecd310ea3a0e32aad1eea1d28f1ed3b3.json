@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Assistant coach Brian Novak asks Sam to confirm the final third jersey count by Friday for the Littleton tournament.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "sUQPa5K5F8OQ8L0P-4SNkQ0",
+ "usageMetadata": {
+  "candidatesTokenCount": 111,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 111
+   }
+  ],
+  "promptTokenCount": 1523,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1523
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 319,
+  "totalTokenCount": 1953
+ }
+}

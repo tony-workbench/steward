@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Mom asks for Thursday's flight arrival time, travel plans, and whether Sam has any food allergies for Thanksgiving.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "g0QPa8joKJ7zkPIPucG_0Qw",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1383,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1383
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 313,
+  "totalTokenCount": 1809
+ }
+}

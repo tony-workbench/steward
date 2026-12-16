@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Tamika confirmed Marcus Whitfield's evaluation and requested a progress note after four weeks of therapy.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "OkQPa4CxH4uLzLEP9Kjv6Qs",
+ "usageMetadata": {
+  "candidatesTokenCount": 109,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 109
+   }
+  ],
+  "promptTokenCount": 1453,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1453
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 391,
+  "totalTokenCount": 1953
+ }
+}

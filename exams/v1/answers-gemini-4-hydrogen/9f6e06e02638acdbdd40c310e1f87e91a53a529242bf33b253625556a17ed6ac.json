@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Priya Raman confirmed an interview call for Thursday, November 5 at 4:00 PM PT.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-05T16:00:00-08:00\",\n      \"length_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Backend Engineer, Platform interview\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "WkIPa9q2GKaNvMcP3vPOoA8",
+ "usageMetadata": {
+  "candidatesTokenCount": 168,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 168
+   }
+  ],
+  "promptTokenCount": 1402,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1402
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 563,
+  "totalTokenCount": 2133
+ }
+}

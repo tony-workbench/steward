@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Alicia Gomez offers to extend Tony's Tidewater Software job offer deadline to December 3 if he replies to confirm.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "IkMPa-vDIb2JzLEPk4bZqQ0",
+ "usageMetadata": {
+  "candidatesTokenCount": 114,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 114
+   }
+  ],
+  "promptTokenCount": 1457,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1457
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 405,
+  "totalTokenCount": 1976
+ }
+}

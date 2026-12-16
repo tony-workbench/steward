@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Chloe shared bridal shower details, requested $85 by November 15, and asked Morgan to design the welcome sign and menu cards.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "e0UPa7L7NrKeodAPn6fQ2Qs",
+ "usageMetadata": {
+  "candidatesTokenCount": 117,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 117
+   }
+  ],
+  "promptTokenCount": 1542,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1542
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 165,
+  "totalTokenCount": 1824
+ }
+}

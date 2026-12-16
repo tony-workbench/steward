@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Gwen Haldane summarizes three lobby renovation bids to review before the November 10 board meeting.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "GUQPa565Hb2Mur8PlsnT0Q4",
+ "usageMetadata": {
+  "candidatesTokenCount": 110,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 110
+   }
+  ],
+  "promptTokenCount": 1614,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1614
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 584,
+  "totalTokenCount": 2308
+ }
+}

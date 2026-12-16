@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Gloria Mendez asks if you can swap your Saturday 9-12 volunteer shift to the sorting line.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "hkIPa5nsB4yxvMcP0YDBwAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 110,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 110
+   }
+  ],
+  "promptTokenCount": 1434,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1434
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 553,
+  "totalTokenCount": 2097
+ }
+}

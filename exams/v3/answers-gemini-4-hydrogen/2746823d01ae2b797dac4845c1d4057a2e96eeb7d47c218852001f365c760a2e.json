@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Saturday's 8:00 AM games on Rowan Park Field 2 have been moved to 9:15 AM on Fields 6 and 7.\",\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "wUQPa-X6BdmrvMcPnYXOoQM",
+ "usageMetadata": {
+  "candidatesTokenCount": 122,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 122
+   }
+  ],
+  "promptTokenCount": 1466,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1466
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 349,
+  "totalTokenCount": 1937
+ }
+}

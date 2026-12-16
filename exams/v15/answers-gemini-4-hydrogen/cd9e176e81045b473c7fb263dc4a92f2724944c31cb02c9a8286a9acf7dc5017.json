@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Pixly sent a summary of 14 new social media notifications, including likes, a comment, and new followers.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "Q18Pa47xD62cur8P2LiowQw",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1451,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1451
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 250,
+  "totalTokenCount": 1814
+ }
+}

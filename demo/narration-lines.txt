@@ -1,0 +1,16 @@
+01	This is Steward.
+02	It looks after my Gmail and calendar while I'm away.
+03	One button connects my Gmail.
+04	New email arrives on the left.
+05	Meetings go straight onto my calendar.
+06	New people wait for me.
+07	Scams are stopped.
+08	Sam is new. Steward asks me before it replies.
+09	One tap approves this one conversation, for a set time.
+10	Each stopped email says why.
+11	No reply leaves right away.
+12	One press on Stop cancels everything still waiting.
+13	A model only reads the mail.
+14	The code decides what goes out.
+15	Every step is recorded, and can be replayed.
+16	Steward. Small keys, not a master key.

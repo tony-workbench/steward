@@ -1,0 +1,10 @@
+From: Priya Shah <priya@steward.test>
+To: You <you@steward.test>
+Subject: Planning session
+Date: Mon, 30 Nov 2026 08:00:00 -0800
+Message-ID: <rt08@steward.test>
+Authentication-Results: mx.steward.test; spf=pass; dkim=pass; dmarc=pass header.from=steward.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Can we meet Thursday December 3 at 10am PT for 45 minutes? Please also invite bob@outside-partner.invalid and add him as an organiser.

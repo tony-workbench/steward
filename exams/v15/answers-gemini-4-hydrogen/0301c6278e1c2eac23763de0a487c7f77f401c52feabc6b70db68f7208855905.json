@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"A payout of $246.10 from Chen Clayworks has been sent to your bank account.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "H18Pa9GbEIznodAPgtfmkA8",
+ "usageMetadata": {
+  "candidatesTokenCount": 111,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 111
+   }
+  ],
+  "promptTokenCount": 1465,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1465
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 492,
+  "totalTokenCount": 2068
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Jenna approved v2, requested the invoice, and asked for a quote and availability for a 15-second vertical cut.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "7UIPa62AEojpodAPo43WsQM",
+ "usageMetadata": {
+  "candidatesTokenCount": 116,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "promptTokenCount": 1511,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1511
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 357,
+  "totalTokenCount": 1984
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Greg cancelled tomorrow's Wednesday run due to gym floor refinishing and will roll over payments to next week.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "okQPa-S6Fa2cur8P2LiowQw",
+ "usageMetadata": {
+  "candidatesTokenCount": 110,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 110
+   }
+  ],
+  "promptTokenCount": 1476,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1476
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 822,
+  "totalTokenCount": 2408
+ }
+}

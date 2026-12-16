@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Front Range Youth Hockey posted the Squirt schedule and asks coaches to report conflicts by November 13 and verify compliance.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "LEQPa5TbFoC_odAPzvex8Qo",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1492,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1492
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 240,
+  "totalTokenCount": 1845
+ }
+}

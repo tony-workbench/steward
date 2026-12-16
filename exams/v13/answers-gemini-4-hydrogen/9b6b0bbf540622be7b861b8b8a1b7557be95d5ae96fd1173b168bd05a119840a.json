@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-12-01T07:30:00\",\n      \"duration_minutes\": 45\n    },\n    {\n      \"start\": \"2026-12-01T16:30:00\",\n      \"duration_minutes\": 45\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Punch list walkthrough\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": [],\n  \"summary\": \"Mike Ferraro wants to schedule a 45-minute punch list walkthrough on December 1 at 7:30 a.m. or 4:30 p.m.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "EkUPa7PdAde-odAPjNKF-A8",
+ "usageMetadata": {
+  "candidatesTokenCount": 219,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 219
+   }
+  ],
+  "promptTokenCount": 1508,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1508
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 465,
+  "totalTokenCount": 2192
+ }
+}

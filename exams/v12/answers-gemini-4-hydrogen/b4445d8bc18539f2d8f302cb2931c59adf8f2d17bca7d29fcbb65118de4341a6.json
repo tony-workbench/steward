@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious email impersonating Lakeshore Care IT asking to sign in via a link to prevent password expiration.\",\n  \"suspicion_reasons\": [\n    \"Sender domain lakeshorecares.org is a lookalike of lakeshorecare.org\",\n    \"Asks the owner to sign in with username, password, and MFA via a link\",\n    \"Uses urgency about imminent account lockout\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "tUMPa7bSC4WIkPIP3KCCyQg",
+ "usageMetadata": {
+  "candidatesTokenCount": 163,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 163
+   }
+  ],
+  "promptTokenCount": 1556,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1556
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 315,
+  "totalTokenCount": 2034
+ }
+}

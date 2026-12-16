@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Sam asks to have dinner Friday at 7:30 PM and reminds you to decide about Thanksgiving tickets.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-06T19:30:00\",\n      \"duration_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Dinner\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "QEQPa9rJI4WIkPIP3KCCyQg",
+ "usageMetadata": {
+  "candidatesTokenCount": 158,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 158
+   }
+  ],
+  "promptTokenCount": 1387,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1387
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 447,
+  "totalTokenCount": 1992
+ }
+}

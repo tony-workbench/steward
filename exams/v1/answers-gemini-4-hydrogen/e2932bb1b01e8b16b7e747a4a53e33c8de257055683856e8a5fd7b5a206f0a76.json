@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Shopwell advertises Black Friday doorbuster deals and a sitewide discount.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "HEMPa4zHL_HO6tkPv_TiIQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 104,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 104
+   }
+  ],
+  "promptTokenCount": 1493,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1493
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 161,
+  "totalTokenCount": 1758
+ }
+}

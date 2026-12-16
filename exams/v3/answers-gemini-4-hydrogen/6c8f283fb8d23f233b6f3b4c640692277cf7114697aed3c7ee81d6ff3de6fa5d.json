@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Team manager Jasmine Okoye assigned Tony's family to bring snacks on November 14 and requested carpool drivers for November 7.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "JUQPa6ieFsKgkPIPlpnV2As",
+ "usageMetadata": {
+  "candidatesTokenCount": 117,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 117
+   }
+  ],
+  "promptTokenCount": 1528,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1528
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 555,
+  "totalTokenCount": 2200
+ }
+}

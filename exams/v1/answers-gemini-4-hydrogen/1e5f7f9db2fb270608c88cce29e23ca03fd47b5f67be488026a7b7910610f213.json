@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Northwind declined your application for the Software Engineer, Data Platform role.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "oEIPa62sM4XP6tkPoKCbYQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 103,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 103
+   }
+  ],
+  "promptTokenCount": 1421,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1421
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 210,
+  "totalTokenCount": 1734
+ }
+}

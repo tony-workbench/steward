@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Parcelwick is offering early access to Black Friday deals with discounts on electronics and furniture.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "6EMPa6O5F7OQvMcPlODv0Qg",
+ "usageMetadata": {
+  "candidatesTokenCount": 106,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 106
+   }
+  ],
+  "promptTokenCount": 1456,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1456
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 123,
+  "totalTokenCount": 1685
+ }
+}

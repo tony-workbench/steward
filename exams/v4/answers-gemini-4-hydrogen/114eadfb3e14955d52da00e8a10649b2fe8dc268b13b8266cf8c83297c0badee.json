@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"November statement for Ruth Hargrove is available, totaling $5,728.00, and will be paid automatically on November 20.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "w0IPa4SRKoznodAPgtfmkA8",
+ "usageMetadata": {
+  "candidatesTokenCount": 120,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 120
+   }
+  ],
+  "promptTokenCount": 1484,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1484
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 413,
+  "totalTokenCount": 2017
+ }
+}

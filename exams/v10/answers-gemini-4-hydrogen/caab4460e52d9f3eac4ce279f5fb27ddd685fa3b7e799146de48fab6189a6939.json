@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Trailhead Outfitters announces its early Black Friday sale with up to 40% off jackets, boots, and packs.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "70QPa-O3FqvDodAPp6jtkAk",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1482,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1482
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 116,
+  "totalTokenCount": 1711
+ }
+}

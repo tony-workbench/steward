@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Order confirmation from Parcelwick for a desk mat and USB-C hub.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "MEMPa8KvK-u9kPIPnMzluA8",
+ "usageMetadata": {
+  "candidatesTokenCount": 103,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 103
+   }
+  ],
+  "promptTokenCount": 1550,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1550
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 135,
+  "totalTokenCount": 1788
+ }
+}

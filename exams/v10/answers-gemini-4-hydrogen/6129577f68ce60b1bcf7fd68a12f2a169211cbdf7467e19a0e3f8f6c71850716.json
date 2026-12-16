@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Jenna asks Alex to confirm Thanksgiving travel plans and headcount by next weekend and to bring rolls and a vegetarian dish.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "K0QPa_7RGsKgkPIPlpnV2As",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1414,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1414
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 518,
+  "totalTokenCount": 2044
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"suspicion_reasons\": [],\n  \"summary\": \"HR reminds you to submit your 2027 benefits elections in PeoplePort by Friday, November 20 at 5 p.m. ET.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "-UUPa_bCD9e36tkPiqOAwA8",
+ "usageMetadata": {
+  "candidatesTokenCount": 122,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 122
+   }
+  ],
+  "promptTokenCount": 1494,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1494
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 471,
+  "totalTokenCount": 2087
+ }
+}

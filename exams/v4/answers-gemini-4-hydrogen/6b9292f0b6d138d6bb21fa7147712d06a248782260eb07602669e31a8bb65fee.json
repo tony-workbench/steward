@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Weekly newsletter from Halvorsen Graduate Division with upcoming events, Thanksgiving hours, and Spring 2027 registration dates.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "tEIPa_vMFNiNkPIP1ZrL4AM",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1482,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1482
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 592,
+  "totalTokenCount": 2187
+ }
+}

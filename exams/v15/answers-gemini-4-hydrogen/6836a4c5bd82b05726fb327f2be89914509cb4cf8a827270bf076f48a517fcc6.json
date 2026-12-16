@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Marco confirmed the brushed brass hardware order and noted the electrician moved to Monday, December 7.\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "CF8Pa-mfCMPAodAPjYWa0Ac",
+ "usageMetadata": {
+  "candidatesTokenCount": 108,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 108
+   }
+  ],
+  "promptTokenCount": 1491,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1491
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 278,
+  "totalTokenCount": 1877
+ }
+}

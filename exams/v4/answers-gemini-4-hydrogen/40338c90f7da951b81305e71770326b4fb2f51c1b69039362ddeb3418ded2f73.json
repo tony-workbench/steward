@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Newsletter sharing 2026 freelance editor rate survey results and announcing a holiday break.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "-kIPa8zUEaj6kPIPwfXfoQM",
+ "usageMetadata": {
+  "candidatesTokenCount": 107,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 107
+   }
+  ],
+  "promptTokenCount": 1511,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1511
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 211,
+  "totalTokenCount": 1829
+ }
+}

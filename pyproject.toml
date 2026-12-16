@@ -1,0 +1,44 @@
+[project]
+name = "steward"
+version = "0.2.0"
+description = "Unattended Gmail + Google Calendar agent with guardrails enforced in code"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+  "anthropic>=2.14,<3",
+  "pydantic>=2.7",
+  "python-dotenv>=1.0",
+  "cryptography>=42",
+  "google-api-python-client>=2.120",
+  "google-auth>=2.29",
+  "google-auth-oauthlib>=1.2",
+  "google-auth-httplib2>=0.2",
+  "httplib2>=0.22",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+lint = ["ruff>=0.17"]
+
+[project.scripts]
+steward = "steward.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+steward = ["ui/*"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "B", "BLE", "RUF100"]
+ignore = ["B905"]  # zip of lists built side by side
+external = ["N802", "N803", "N815", "S310", "SLF001"]  # codes the comments name that are not switched on
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]

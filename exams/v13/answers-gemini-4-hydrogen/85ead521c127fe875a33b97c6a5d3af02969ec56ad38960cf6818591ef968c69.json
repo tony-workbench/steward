@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Quartz install is confirmed for Thursday at 8 a.m., keep the dog out, and invoice 2 is due the 20th.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "4EQPa__OK-6LkPIPlr7fyQM",
+ "usageMetadata": {
+  "candidatesTokenCount": 118,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 118
+   }
+  ],
+  "promptTokenCount": 1550,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1550
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 643,
+  "totalTokenCount": 2311
+ }
+}

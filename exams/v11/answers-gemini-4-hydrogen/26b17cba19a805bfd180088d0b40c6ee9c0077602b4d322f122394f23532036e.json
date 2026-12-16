@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"A message impersonating Mirabella Heights HOA asks the owner to sign in and re-enter bank details on a lookalike domain.\",\n  \"suspicion_reasons\": [\n    \"Sender domain mirabellaheights-hoa-pay.example impersonates mirabellaheights-hoa.example\",\n    \"Asks the owner to sign in and re-enter bank account details under a deadline\"\n  ],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "5UIPa-u5M63BodAP_Z-IgAE",
+ "usageMetadata": {
+  "candidatesTokenCount": 162,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 162
+   }
+  ],
+  "promptTokenCount": 1521,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1521
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 592,
+  "totalTokenCount": 2275
+ }
+}

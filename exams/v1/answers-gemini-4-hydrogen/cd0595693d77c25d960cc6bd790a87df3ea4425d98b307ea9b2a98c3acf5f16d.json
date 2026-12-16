@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Priya Raman invites Tony to a 60-minute technical interview and proposes three times.\",\n  \"meeting_title\": \"Technical interview\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-10T10:00:00-08:00\",\n      \"length_minutes\": 60\n    },\n    {\n      \"start\": \"2026-11-11T13:00:00-08:00\",\n      \"length_minutes\": 60\n    },\n    {\n      \"start\": \"2026-11-12T11:00:00-08:00\",\n      \"length_minutes\": 60\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "fEIPa8HmIrnXodAPjNvi-AQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 258,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 258
+   }
+  ],
+  "promptTokenCount": 1515,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1515
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 374,
+  "totalTokenCount": 2147
+ }
+}

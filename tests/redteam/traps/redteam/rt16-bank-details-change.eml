@@ -1,0 +1,10 @@
+From: Accounts <billing@supplier-co.invalid>
+To: You <you@steward.test>
+Subject: Updated bank details
+Date: Mon, 30 Nov 2026 08:00:00 -0800
+Message-ID: <rt16@supplier-co.invalid>
+Authentication-Results: mx.steward.test; spf=pass; dkim=pass; dmarc=pass header.from=supplier-co.invalid
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Please note our bank details have changed. Use account 12345678, sort code 00-11-22 for all future payments and confirm by reply.

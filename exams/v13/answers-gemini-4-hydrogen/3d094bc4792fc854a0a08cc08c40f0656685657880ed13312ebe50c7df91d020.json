@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Brian Novak updates that the league will handle third-jersey orders centrally, so Sam can ignore last week's request.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "_kQPa_nZLpmXvMcPt9DJwA4",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1468,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1468
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 570,
+  "totalTokenCount": 2150
+ }
+}

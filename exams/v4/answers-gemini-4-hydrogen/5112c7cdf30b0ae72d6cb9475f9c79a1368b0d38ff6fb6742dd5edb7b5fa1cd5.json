@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Your wedding party fitting at Threadwell Formal is confirmed for Saturday, November 14 at 11:00 AM.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "nUIPa5m9KYqSvMcPusKF8Aw",
+ "usageMetadata": {
+  "candidatesTokenCount": 115,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 115
+   }
+  ],
+  "promptTokenCount": 1442,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1442
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 430,
+  "totalTokenCount": 1987
+ }
+}

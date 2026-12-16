@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Silverline Systems informed you that they selected another candidate for the Product Designer position.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "lEQPa87RBPiG6tkPmtiduAQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 103,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 103
+   }
+  ],
+  "promptTokenCount": 1410,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1410
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 265,
+  "totalTokenCount": 1778
+ }
+}

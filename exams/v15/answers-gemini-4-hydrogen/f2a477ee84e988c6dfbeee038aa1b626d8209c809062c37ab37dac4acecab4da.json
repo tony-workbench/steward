@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Maria Lopez invited you to a parent conference for Nathan Pierce on December 14 at 3:45 PM.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-12-14T15:45:00-07:00\",\n      \"length_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Parent conference - Nathan Pierce\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "kV8Pa57ZF6edur8P3a7sUQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 170,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 170
+   }
+  ],
+  "promptTokenCount": 1534,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1534
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 370,
+  "totalTokenCount": 2074
+ }
+}

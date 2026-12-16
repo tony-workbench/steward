@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Contractor Dan Reyes sent a week 1 remodel recap and requested a $4,860 cabinet deposit by November 9.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "I0MPa_PNOJP5kPIPgIvRwAU",
+ "usageMetadata": {
+  "candidatesTokenCount": 115,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 115
+   }
+  ],
+  "promptTokenCount": 1720,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1720
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 434,
+  "totalTokenCount": 2269
+ }
+}

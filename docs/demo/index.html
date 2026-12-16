@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)">
+<meta name="steward-token" content="">
+<meta name="description" content="Steward's phone approval page, to click through, with simulated sample data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Steward">
+<meta property="og:title" content="Steward: your inbox runs alone, and asks only when it should">
+<meta property="og:description" content="An unattended Gmail and Calendar agent with guardrails in code, an undo window, one kill switch and approvals as small keys. Click through it with simulated sample data.">
+<meta property="og:url" content="https://tony-workbench.github.io/steward/demo/">
+<meta property="og:image" content="https://tony-workbench.github.io/steward/demo/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Steward: one master key against small keys; 15 emails, 6 handled, 4 scams stopped, 1 asks you.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tony-workbench.github.io/steward/demo/">
+<title>Steward approvals</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="inbox.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<p class="demo-banner" id="demo-banner" lang="en"><strong>Sample mail.</strong> No mailbox connected, nothing is sent.</p>
+<div class="lead" lang="en">
+  <div class="brand rise"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#D85A30"/><circle cx="32" cy="32" r="22" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="7 4.5"/><circle cx="32" cy="32" r="19" fill="#fff"/><text x="32" y="42" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="700" fill="#D85A30" text-anchor="middle">S</text></svg>Steward</div>
+  <h1 class="value rise" id="need-title">1 person is waiting for your yes</h1>
+</div>
+<div class="layout">
+<div class="story-top" lang="en">
+  <div id="away"></div>
+  <div id="away-more"></div>
+</div>
+<div class="app" id="try" role="group" lang="en" aria-labelledby="title">
+  <div class="app-head">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#D85A30"/><circle cx="32" cy="32" r="22" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="7 4.5"/><circle cx="32" cy="32" r="19" fill="#fff"/><text x="32" y="42" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="700" fill="#D85A30" text-anchor="middle">S</text></svg>
+    <h2 id="title">Approvals</h2><span class="pill">Try it</span>
+    <button type="button" class="gmail-btn" id="gmail-btn" aria-label="Connect Gmail (simulated)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="gm-l" d="M4 18.5V7"/><path class="gm-r" d="M20 7v11.5"/><path class="gm-v" d="M4 7l8 6.5L20 7"/></svg></button><span class="gmail-sim" id="gmail-sim" role="status" aria-live="polite"></span>
+    <button type="button" id="demo-reset">Start over</button>
+  </div>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Approvals">
+    <button type="button" class="tab on" role="tab" aria-selected="true" aria-controls="pending" data-tab="pending" id="tab-pending">Waiting</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="held" tabindex="-1" data-tab="held" id="tab-held">Stopped</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="grants" tabindex="-1" data-tab="grants" id="tab-grants">Permissions</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="week" tabindex="-1" data-tab="week" id="tab-week">This week</button>
+  </nav>
+  <main>
+    <section id="pending" class="panel" role="tabpanel" aria-labelledby="tab-pending"></section>
+    <section id="held" class="panel" role="tabpanel" aria-labelledby="tab-held" hidden></section>
+    <section id="grants" class="panel" role="tabpanel" aria-labelledby="tab-grants" hidden></section>
+    <section id="week" class="panel" role="tabpanel" aria-labelledby="tab-week" hidden></section>
+  </main>
+</div>
+</div>
+<div class="lead later" lang="en">
+  <section class="week-frame" aria-labelledby="week-title">
+    <h2 class="sec" id="week-title">A sandbox week <span>· a separate sample, not the day above</span></h2>
+    <iframe src="week.html" title="Your week, the app's home screen, on a sandbox week: inbox, calendar, for you, stopped."></iframe>
+  </section>
+  <h2 class="keys-title">Signing in with Google hands an app one key to everything. <em>Steward uses small keys instead.</em></h2>
+<section class="keys" aria-label="One master key, or one small key per request">
+  <div class="kcard master">
+    <div class="khead"><svg viewBox="0 0 48 48" class="kicon" aria-hidden="true"><circle cx="15" cy="24" r="9" fill="none" stroke="currentColor" stroke-width="4"/><path d="M24 24h20M36 24v8M42 24v6" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+      <div><div class="klabel">Gmail sign-in</div><div class="ktitle">One key to everything</div></div></div>
+    <ul class="kopens">
+      <li><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6z M8.5 11V8a3.5 3.5 0 0 1 6.8-1.2"/></svg><span>Reads all your email</span></li>
+      <li><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6z M8.5 11V8a3.5 3.5 0 0 1 6.8-1.2"/></svg><span>Sends as you, to anyone</span></li>
+      <li><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6z M8.5 11V8a3.5 3.5 0 0 1 6.8-1.2"/></svg><span>Deletes anything</span></li>
+      <li><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6z M8.5 11V8a3.5 3.5 0 0 1 6.8-1.2"/></svg><span>Changes any calendar event</span></li>
+    </ul>
+    <div class="kallow" role="img" aria-label="A sign-in dialog asking: Read, send and delete all your mail? with one Allow button"><span class="kq">Read, send and delete all your mail?</span><span class="kbtn">Allow</span></div>
+  </div>
+  <div class="karrow" aria-hidden="true">→</div>
+  <div class="kcard ring">
+    <div class="khead"><svg viewBox="0 0 48 48" class="kicon" aria-hidden="true"><circle cx="24" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M24 19v8M14 30l-4 10M24 30v12M34 30l4 10" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
+      <div><div class="klabel">Steward</div><div class="ktitle">A small key for each request</div></div></div>
+    <ul class="ktags">
+      <li class="ktag ok"><b><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 13.5a4 4 0 1 1-5.66 5.66a4 4 0 0 1 5.66-5.66z M10.5 13.5L20 4 M17 7l2.5 2.5 M14.5 9.5l2 2"/></svg>sam@outside.example.org</b><span>once you approve: book 1 meeting · only in “Coffee next week?” · for 14 days</span></li>
+      <li class="ktag ok"><b><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 13.5a4 4 0 1 1-5.66 5.66a4 4 0 0 1 5.66-5.66z M10.5 13.5L20 4 M17 7l2.5 2.5 M14.5 9.5l2 2"/></svg>your colleagues @example.com</b><span>book and reply · on unless you turn it off</span></li>
+      <li class="ktag ask"><b><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15L6 16.5z M10 20.5a2 2 0 0 0 4 0"/></svg>someone new</b><span>asks you first</span></li>
+      <li class="ktag stop"><b><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z M9.5 9.5l5 5 M14.5 9.5l-5 5"/></svg>looks like a scam</b><span>stopped, never answered</span></li>
+    </ul>
+  </div>
+</section>
+  <details class="about"><summary aria-label="About this page" title="About this page">?</summary>
+    <h3>Why not just click “Allow”?</h3>
+    <p>Google's sign-in is all or nothing: the app can read, send and delete all your mail, or it asks you about
+    everything and saves you no time. Steward sits in between. It won't catch every scam: with Gemini 4 Hydrogen
+    reading the mail, on the newest test set it flagged 44 of 44 important emails and stopped 7 of 7 scams and no
+    normal email; with only its built-in rules it stopped 5 of 7. A scam it misses stays in your inbox, untouched.</p>
+    <h3>Why does email need its own approvals?</h3>
+    <p>A general approval tool only sees “send this text to this address”. An email also says which conversation it
+    belongs to, whether you have written to this person before, whether the domain is a look-alike, where replies
+    go, and whether it asks for money or a password. Steward decides on these, one conversation and one person at a time.</p>
+    <h3>Where the data comes from</h3>
+    <p>The day at the top (the tiles, the list and the approval page) is one run: 15 made-up emails
+    (<code>examples/inbox-day</code>), run once by <code>scripts/unattended_run.sh</code> and recorded in
+    <code>traces/unattended-run.jsonl</code>. The sandbox week below it is a separate sample: the app's own home screen
+    and script on <code>python -m steward simulate --week</code> (22 made-up emails), so its numbers are its own; it
+    can be read here, not changed. None of it is real mail.</p>
+  </details>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="demo.js"></script>
+<script src="inbox.js"></script>
+<script src="away.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Wednesday's game moved to 9:00 p.m. on court 4, with Morgan still on scorebook, and Ben asks about holiday tournament sign-ups.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "nUUPa6WSPMar8L0P36rD8Qw",
+ "usageMetadata": {
+  "candidatesTokenCount": 126,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 126
+   }
+  ],
+  "promptTokenCount": 1465,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1465
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 644,
+  "totalTokenCount": 2235
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Cascadia Credit Union reports a failed $412.30 autopay and requests payment by November 16 to avoid a late fee.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "eEQPa4i1KbKeodAPn6fQ2Qs",
+ "usageMetadata": {
+  "candidatesTokenCount": 118,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 118
+   }
+  ],
+  "promptTokenCount": 1435,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1435
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 445,
+  "totalTokenCount": 1998
+ }
+}

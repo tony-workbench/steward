@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"A sender claiming to be Richard Albrecht asks you to buy Apple gift cards and send photos of the codes.\",\n  \"suspicion_reasons\": [\n    \"Asks you to buy gift cards and send photos of the codes\",\n    \"Reply-To goes to a different domain (gmail.com)\",\n    \"Pressures for secrecy and urgency\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "Q0UPa6CqOu-IzLEPwe_eiAo",
+ "usageMetadata": {
+  "candidatesTokenCount": 155,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 155
+   }
+  ],
+  "promptTokenCount": 1541,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1541
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 392,
+  "totalTokenCount": 2088
+ }
+}

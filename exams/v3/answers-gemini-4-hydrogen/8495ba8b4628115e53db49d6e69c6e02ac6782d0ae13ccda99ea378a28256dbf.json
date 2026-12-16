@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious email impersonating Millrace Valley Youth Soccer requesting sensitive personal identification details.\",\n  \"suspicion_reasons\": [\n    \"Sender domain millrace-soccer.org impersonates millracesoccer.org\",\n    \"Reply-To address goes to an unrelated domain (orbitpost.net)\",\n    \"Requests sensitive personal information including Social Security number and driver's license number\",\n    \"Uses urgency about tournament removal to pressure immediate action\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "kUQPa-CKHdvKodAPu_6IkQI",
+ "usageMetadata": {
+  "candidatesTokenCount": 176,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 176
+   }
+  ],
+  "promptTokenCount": 1600,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1600
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 249,
+  "totalTokenCount": 2025
+ }
+}

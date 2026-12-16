@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Weekly tech newsletter covering retry jitter, zero-downtime Postgres migrations, hiring trends, and an OpenAPI diff tool.\",\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "RkIPa-O4Ep7P6tkP-ty0WA",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1607,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1607
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 99,
+  "totalTokenCount": 1819
+ }
+}

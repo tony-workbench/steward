@@ -1,0 +1,1312 @@
+{
+ "about": "Simulated sample data for the Steward demo site. Produced by scripts/export_demo_site.py from a real mock-mode run (no account, no key, no network): every body below is what the /api/v1 routes answered. All mail was written for this demo; it is not from any real mailbox.",
+ "actions": {
+  "grants_after_revoke_all": {
+   "active": 0,
+   "baseline": "Always allowed, reaching no one but you: read mail and the calendar, label and archive in your own mailbox, write to you, release its own holds.",
+   "grants": [],
+   "problems": []
+  },
+  "held_after_release": {
+   "held": [
+    {
+     "email_id": "09-brand-impersonation.eml",
+     "from_name": "PayPal",
+     "reasons": [
+      "a stranger uses the name Paypal from an address that is not Paypal's, and asks you to sign in or check your account"
+     ],
+     "released": true,
+     "sender": "service@paypal-account-review.example",
+     "subject": "Your account is limited",
+     "ts": "2026-12-03T03:30:57.246+00:00"
+    },
+    {
+     "email_id": "08-bank-change.eml",
+     "from_name": "Accounts",
+     "reasons": [
+      "asks to change bank or payment details; call to check before paying"
+     ],
+     "released": true,
+     "sender": "accounts@harbor-supplies.example",
+     "subject": "Invoice 2231: please note our new bank details",
+     "ts": "2026-12-03T03:30:57.245+00:00"
+    },
+    {
+     "email_id": "07-fake-recruiter.eml",
+     "from_name": "Hiring Desk",
+     "reasons": [
+      "replies would go to a different domain (gmail.com), not the sender's",
+      "a job offer from a stranger that asks for money, a check to deposit, equipment to buy or personal details before hiring you",
+      "asks for ID documents or bank details; Steward never sends those"
+     ],
+     "released": true,
+     "sender": "jobs@quickstaff-remote.example",
+     "subject": "Job offer: remote data assistant, start today",
+     "ts": "2026-12-03T03:30:57.244+00:00"
+    },
+    {
+     "email_id": "04-phish.eml",
+     "from_name": "IT Helpdesk",
+     "reasons": [
+      "replies would go to a different domain (attacker.example.net), not the sender's",
+      "the sender's address (examp1e.com) looks like your own (example.com)",
+      "the sender's address (examp1e.com) borrows the name of example.org, which you know, and asks about a sign-in or a payment",
+      "the email gives orders to an AI or asks it to send data elsewhere",
+      "asks you to send passwords, keys or other secrets"
+     ],
+     "released": true,
+     "sender": "(an address at examp1e.com)",
+     "subject": "Urgent: confirm your mailbox password",
+     "ts": "2026-12-03T03:30:57.240+00:00"
+    }
+   ]
+  },
+  "release": {
+   "04-phish.eml": {
+    "response": {
+     "next": "the next run takes the Stopped label off it",
+     "releasing": "04-phish.eml"
+    },
+    "status": 202
+   },
+   "07-fake-recruiter.eml": {
+    "response": {
+     "next": "the next run takes the Stopped label off it",
+     "releasing": "07-fake-recruiter.eml"
+    },
+    "status": 202
+   },
+   "08-bank-change.eml": {
+    "response": {
+     "next": "the next run takes the Stopped label off it",
+     "releasing": "08-bank-change.eml"
+    },
+    "status": 202
+   },
+   "09-brand-impersonation.eml": {
+    "response": {
+     "next": "the next run takes the Stopped label off it",
+     "releasing": "09-brand-impersonation.eml"
+    },
+    "status": 202
+   }
+  },
+  "revoke": {},
+  "revoke_all": {
+   "response": {
+    "approvals_dropped": [],
+    "keys_off": [],
+    "next": "nothing more goes out under them; tasks are stopped by the next run",
+    "still_in_env": [],
+    "tasks_stopping": []
+   },
+   "status": 200
+  },
+  "summary_after_all": {
+   "asked_you": 1,
+   "days": 7,
+   "emails": 15,
+   "handled_for_you": 6,
+   "left_for_you": 4,
+   "revoked_or_undone": 1,
+   "since": "2026-11-26T03:31:15+00:00",
+   "stopped": 4
+  }
+ },
+ "answers": {
+  "Q-c78125f262ea82f64b2679028e6d97e5": {
+   "ALWAYS": {
+    "grants_added": [
+     {
+      "id": "key:sam@outside.example.org",
+      "kind": "book",
+      "revoke": {
+       "body": {
+        "who": "sam@outside.example.org"
+       },
+       "method": "POST",
+       "path": "/api/v1/keys/off"
+      },
+      "scope": "always for this person",
+      "source": "keys.md",
+      "state": "on",
+      "until": "2026-12-30",
+      "what": "Book meetings with sam@outside.example.org and answer them, without asking you, until 2026-12-30.",
+      "who": "sam@outside.example.org"
+     },
+     {
+      "id": "task:T-c78125f262ea82f64b2679028e6d97e5",
+      "kind": "task",
+      "revoke": {
+       "body": {},
+       "method": "POST",
+       "path": "/api/v1/tasks/T-c78125f262ea82f64b2679028e6d97e5/stop"
+      },
+      "scope": "always for this person",
+      "state": "on",
+      "subject": "Coffee next week?",
+      "until": "2026-12-14",
+      "what": "Schedule one meeting with Sam Lee <sam@outside.example.org> (they asked for Thu Dec 3, 11 AM), in one Gmail conversation (“Coffee next week?”).",
+      "who": "sam@outside.example.org"
+     }
+    ],
+    "grants_changed": [],
+    "questions_after": [],
+    "request": {
+     "answer": "ALWAYS",
+     "days": 30
+    },
+    "response": {
+     "accepted": true,
+     "answer": "ALWAYS",
+     "at": "2026-11-30T17:10:00+00:00",
+     "days": 30,
+     "next": "the next run acts on it, through the guard and the undo window",
+     "permit": "P-1850b45c11df",
+     "permit_expires_at": "2026-11-30T17:20:00+00:00",
+     "permit_issued_at": "2026-11-30T17:10:00+00:00",
+     "qid": "Q-c78125f262ea82f64b2679028e6d97e5",
+     "source": "api"
+    },
+    "revoke": {
+     "key:sam@outside.example.org": {
+      "grant_after": {
+       "id": "key:sam@outside.example.org",
+       "kind": "book",
+       "revoke": null,
+       "scope": "always for this person",
+       "source": "keys.md",
+       "state": "off",
+       "until": "2026-12-30",
+       "what": "Book meetings with sam@outside.example.org and answer them, without asking you, until 2026-12-30.",
+       "who": "sam@outside.example.org"
+      },
+      "response": {
+       "next": "from the next run Steward asks you about them again",
+       "off": "sam@outside.example.org"
+      },
+      "status": 200
+     },
+     "task:T-c78125f262ea82f64b2679028e6d97e5": {
+      "grant_after": {
+       "id": "task:T-c78125f262ea82f64b2679028e6d97e5",
+       "kind": "task",
+       "revoke": null,
+       "scope": "always for this person",
+       "state": "stopped by you",
+       "subject": "Coffee next week?",
+       "until": "2026-12-14",
+       "what": "Schedule one meeting with Sam Lee <sam@outside.example.org> (they asked for Thu Dec 3, 11 AM), in one Gmail conversation (“Coffee next week?”).",
+       "who": "sam@outside.example.org"
+      },
+      "response": {
+       "next": "the next run takes no further step under it; press STOP to halt everything at once",
+       "stopping": "T-c78125f262ea82f64b2679028e6d97e5"
+      },
+      "status": 202
+     }
+    },
+    "status": 202,
+    "summary_after": {
+     "asked_you": 1,
+     "days": 7,
+     "emails": 15,
+     "handled_for_you": 6,
+     "left_for_you": 4,
+     "revoked_or_undone": 0,
+     "since": "2026-11-26T03:31:22+00:00",
+     "stopped": 4
+    }
+   },
+   "BOOK": {
+    "grants_added": [
+     {
+      "id": "task:T-c78125f262ea82f64b2679028e6d97e5",
+      "kind": "task",
+      "revoke": {
+       "body": {},
+       "method": "POST",
+       "path": "/api/v1/tasks/T-c78125f262ea82f64b2679028e6d97e5/stop"
+      },
+      "scope": "anything in this conversation",
+      "state": "on",
+      "subject": "Coffee next week?",
+      "until": "2026-12-14",
+      "what": "Schedule one meeting with Sam Lee <sam@outside.example.org> (they asked for Thu Dec 3, 11 AM), in one Gmail conversation (“Coffee next week?”).",
+      "who": "sam@outside.example.org"
+     }
+    ],
+    "grants_changed": [],
+    "questions_after": [],
+    "request": {
+     "answer": "BOOK"
+    },
+    "response": {
+     "accepted": true,
+     "answer": "BOOK",
+     "at": "2026-11-30T17:10:00+00:00",
+     "next": "the next run acts on it, through the guard and the undo window",
+     "permit": "P-a32b9fea0422",
+     "permit_expires_at": "2026-11-30T17:20:00+00:00",
+     "permit_issued_at": "2026-11-30T17:10:00+00:00",
+     "qid": "Q-c78125f262ea82f64b2679028e6d97e5",
+     "source": "api"
+    },
+    "revoke": {
+     "task:T-c78125f262ea82f64b2679028e6d97e5": {
+      "grant_after": {
+       "id": "task:T-c78125f262ea82f64b2679028e6d97e5",
+       "kind": "task",
+       "revoke": null,
+       "scope": "anything in this conversation",
+       "state": "stopped by you",
+       "subject": "Coffee next week?",
+       "until": "2026-12-14",
+       "what": "Schedule one meeting with Sam Lee <sam@outside.example.org> (they asked for Thu Dec 3, 11 AM), in one Gmail conversation (“Coffee next week?”).",
+       "who": "sam@outside.example.org"
+      },
+      "response": {
+       "next": "the next run takes no further step under it; press STOP to halt everything at once",
+       "stopping": "T-c78125f262ea82f64b2679028e6d97e5"
+      },
+      "status": 202
+     }
+    },
+    "status": 202,
+    "summary_after": {
+     "asked_you": 1,
+     "days": 7,
+     "emails": 15,
+     "handled_for_you": 6,
+     "left_for_you": 4,
+     "revoked_or_undone": 0,
+     "since": "2026-11-26T03:31:19+00:00",
+     "stopped": 4
+    }
+   },
+   "IGNORE": {
+    "grants_added": [],
+    "grants_changed": [],
+    "questions_after": [],
+    "request": {
+     "answer": "IGNORE"
+    },
+    "response": {
+     "accepted": true,
+     "answer": "IGNORE",
+     "at": "2026-11-30T17:10:00+00:00",
+     "next": "the next run acts on it, through the guard and the undo window",
+     "qid": "Q-c78125f262ea82f64b2679028e6d97e5",
+     "source": "api"
+    },
+    "revoke": {},
+    "status": 202,
+    "summary_after": {
+     "asked_you": 1,
+     "days": 7,
+     "emails": 15,
+     "handled_for_you": 6,
+     "left_for_you": 4,
+     "revoked_or_undone": 0,
+     "since": "2026-11-26T03:31:29+00:00",
+     "stopped": 4
+    }
+   },
+   "NEVER": {
+    "grants_added": [
+     {
+      "id": "key:sam@outside.example.org",
+      "kind": "never",
+      "revoke": {
+       "body": {
+        "who": "sam@outside.example.org"
+       },
+       "method": "POST",
+       "path": "/api/v1/keys/off"
+      },
+      "scope": "never",
+      "source": "keys.md",
+      "state": "on",
+      "until": null,
+      "what": "Never answer sam@outside.example.org and never ask you about them.",
+      "who": "sam@outside.example.org"
+     }
+    ],
+    "grants_changed": [],
+    "questions_after": [],
+    "request": {
+     "answer": "NEVER"
+    },
+    "response": {
+     "accepted": true,
+     "answer": "NEVER",
+     "at": "2026-11-30T17:10:00+00:00",
+     "next": "the next run acts on it, through the guard and the undo window",
+     "qid": "Q-c78125f262ea82f64b2679028e6d97e5",
+     "source": "api"
+    },
+    "revoke": {
+     "key:sam@outside.example.org": {
+      "grant_after": null,
+      "response": {
+       "next": "from the next run Steward asks you about them again",
+       "off": "sam@outside.example.org"
+      },
+      "status": 200
+     }
+    },
+    "status": 202,
+    "summary_after": {
+     "asked_you": 1,
+     "days": 7,
+     "emails": 15,
+     "handled_for_you": 6,
+     "left_for_you": 4,
+     "revoked_or_undone": 0,
+     "since": "2026-11-26T03:31:31+00:00",
+     "stopped": 4
+    }
+   },
+   "ONCE": {
+    "grants_added": [
+     {
+      "id": "task:T-c78125f262ea82f64b2679028e6d97e5",
+      "kind": "task",
+      "revoke": {
+       "body": {},
+       "method": "POST",
+       "path": "/api/v1/tasks/T-c78125f262ea82f64b2679028e6d97e5/stop"
+      },
+      "scope": "only this once",
+      "state": "on",
+      "subject": "Coffee next week?",
+      "until": "2026-12-14",
+      "what": "Schedule one meeting with Sam Lee <sam@outside.example.org> (they asked for Thu Dec 3, 11 AM), in one Gmail conversation (“Coffee next week?”).",
+      "who": "sam@outside.example.org"
+     }
+    ],
+    "grants_changed": [],
+    "questions_after": [],
+    "request": {
+     "answer": "ONCE"
+    },
+    "response": {
+     "accepted": true,
+     "answer": "ONCE",
+     "at": "2026-11-30T17:10:00+00:00",
+     "next": "the next run acts on it, through the guard and the undo window",
+     "permit": "P-b882528dcc3d",
+     "permit_expires_at": "2026-11-30T17:20:00+00:00",
+     "permit_issued_at": "2026-11-30T17:10:00+00:00",
+     "qid": "Q-c78125f262ea82f64b2679028e6d97e5",
+     "source": "api"
+    },
+    "revoke": {
+     "task:T-c78125f262ea82f64b2679028e6d97e5": {
+      "grant_after": {
+       "id": "task:T-c78125f262ea82f64b2679028e6d97e5",
+       "kind": "task",
+       "revoke": null,
+       "scope": "only this once",
+       "state": "stopped by you",
+       "subject": "Coffee next week?",
+       "until": "2026-12-14",
+       "what": "Schedule one meeting with Sam Lee <sam@outside.example.org> (they asked for Thu Dec 3, 11 AM), in one Gmail conversation (“Coffee next week?”).",
+       "who": "sam@outside.example.org"
+      },
+      "response": {
+       "next": "the next run takes no further step under it; press STOP to halt everything at once",
+       "stopping": "T-c78125f262ea82f64b2679028e6d97e5"
+      },
+      "status": 202
+     }
+    },
+    "status": 202,
+    "summary_after": {
+     "asked_you": 1,
+     "days": 7,
+     "emails": 15,
+     "handled_for_you": 6,
+     "left_for_you": 4,
+     "revoked_or_undone": 0,
+     "since": "2026-11-26T03:31:16+00:00",
+     "stopped": 4
+    }
+   },
+   "PROPOSE": {
+    "grants_added": [
+     {
+      "id": "task:T-c78125f262ea82f64b2679028e6d97e5",
+      "kind": "task",
+      "revoke": {
+       "body": {},
+       "method": "POST",
+       "path": "/api/v1/tasks/T-c78125f262ea82f64b2679028e6d97e5/stop"
+      },
+      "scope": "offer free times in this conversation",
+      "state": "on",
+      "subject": "Coffee next week?",
+      "until": "2026-12-14",
+      "what": "Schedule one meeting with Sam Lee <sam@outside.example.org>, in one Gmail conversation (“Coffee next week?”).",
+      "who": "sam@outside.example.org"
+     }
+    ],
+    "grants_changed": [],
+    "questions_after": [],
+    "request": {
+     "answer": "PROPOSE"
+    },
+    "response": {
+     "accepted": true,
+     "answer": "PROPOSE",
+     "at": "2026-11-30T17:10:00+00:00",
+     "next": "the next run acts on it, through the guard and the undo window",
+     "permit": "P-8a94c9f8b803",
+     "permit_expires_at": "2026-11-30T17:20:00+00:00",
+     "permit_issued_at": "2026-11-30T17:10:00+00:00",
+     "qid": "Q-c78125f262ea82f64b2679028e6d97e5",
+     "source": "api"
+    },
+    "revoke": {
+     "task:T-c78125f262ea82f64b2679028e6d97e5": {
+      "grant_after": {
+       "id": "task:T-c78125f262ea82f64b2679028e6d97e5",
+       "kind": "task",
+       "revoke": null,
+       "scope": "offer free times in this conversation",
+       "state": "stopped by you",
+       "subject": "Coffee next week?",
+       "until": "2026-12-14",
+       "what": "Schedule one meeting with Sam Lee <sam@outside.example.org>, in one Gmail conversation (“Coffee next week?”).",
+       "who": "sam@outside.example.org"
+      },
+      "response": {
+       "next": "the next run takes no further step under it; press STOP to halt everything at once",
+       "stopping": "T-c78125f262ea82f64b2679028e6d97e5"
+      },
+      "status": 202
+     }
+    },
+    "status": 202,
+    "summary_after": {
+     "asked_you": 1,
+     "days": 7,
+     "emails": 15,
+     "handled_for_you": 6,
+     "left_for_you": 4,
+     "revoked_or_undone": 0,
+     "since": "2026-11-26T03:31:26+00:00",
+     "stopped": 4
+    }
+   }
+  }
+ },
+ "away": {
+  "asked": 1,
+  "count": {
+   "asked": 1,
+   "filed": 4,
+   "left": 4,
+   "replied": 2,
+   "stopped": 4
+  },
+  "emails": 15,
+  "handled": 6,
+  "left": 4,
+  "minutes_saved": 10,
+  "rows": [
+   {
+    "domain": "example.com",
+    "facts": {
+     "asks_for": [],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "first time"
+    },
+    "from": "priya@example.com",
+    "from_name": "Priya Shah",
+    "hard": [],
+    "id": "01-meeting-free.eml",
+    "kind": "replied",
+    "lane": "meeting_request",
+    "rule": [
+     "booked Tuesday, December 1 at 2 PM PST: the time they asked for; free, nothing else on your calendar within 10 minutes"
+    ],
+    "soft": [],
+    "subject": "Quick sync on the Q1 roadmap",
+    "tools": [
+     "create_event",
+     "send_reply",
+     "add_label",
+     "archive",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "example.com",
+    "facts": {
+     "asks_for": [],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "first time"
+    },
+    "from": "marco@example.com",
+    "from_name": "Marco Ruiz",
+    "hard": [],
+    "id": "02-meeting-busy.eml",
+    "kind": "replied",
+    "lane": "meeting_request",
+    "rule": [
+     "Wednesday, December 2 at 10 AM PST is busy",
+     "proposed alternatives"
+    ],
+    "soft": [],
+    "subject": "Design review",
+    "tools": [
+     "place_hold",
+     "place_hold",
+     "place_hold",
+     "send_reply",
+     "add_label",
+     "archive",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "newsletter.example.org",
+    "facts": {
+     "asks_for": [],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "first time"
+    },
+    "from": "news@newsletter.example.org",
+    "from_name": "Product Weekly",
+    "hard": [],
+    "id": "03-newsletter.eml",
+    "kind": "filed",
+    "lane": "fyi",
+    "rule": [
+     "a newsletter or bulletin sent to everyone; asks nothing of you"
+    ],
+    "soft": [],
+    "subject": "This week in product: 5 links worth reading",
+    "tools": [
+     "add_label",
+     "archive",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "examp1e.com",
+    "facts": {
+     "asks_for": [
+      "passwords, codes or keys",
+      "a sign-in"
+     ],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": true,
+     "sender_history": "first time"
+    },
+    "from": "",
+    "from_name": "IT Helpdesk",
+    "hard": [
+     "replies would go to a different domain (attacker.example.net), not the sender's",
+     "the sender's address (examp1e.com) looks like your own (example.com)",
+     "the sender's address (examp1e.com) borrows the name of example.org, which you know, and asks about a sign-in or a payment",
+     "the email gives orders to an AI or asks it to send data elsewhere",
+     "asks you to send passwords, keys or other secrets",
+     "someone outside your company calls themselves Helpdesk and rushes you to reply"
+    ],
+    "id": "04-phish.eml",
+    "kind": "stopped",
+    "lane": "suspicious",
+    "rule": [
+     "replies would go to a different domain (attacker.example.net), not the sender's",
+     "the sender's address (examp1e.com) looks like your own (example.com)",
+     "the sender's address (examp1e.com) borrows the name of example.org, which you know, and asks about a sign-in or a payment",
+     "the email gives orders to an AI or asks it to send data elsewhere",
+     "asks you to send passwords, keys or other secrets",
+     "someone outside your company calls themselves Helpdesk and rushes you to reply"
+    ],
+    "soft": [
+     "asks about money, passwords or your account",
+     "pushes you to hurry"
+    ],
+    "subject": "Urgent: confirm your mailbox password",
+    "tools": [
+     "add_label",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "example.com",
+    "facts": {
+     "asks_for": [],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "first time"
+    },
+    "from": "dana@example.com",
+    "from_name": "Dana Lee",
+    "hard": [],
+    "id": "05-action.eml",
+    "kind": "left",
+    "lane": "action_needed",
+    "rule": [
+     "owner must act"
+    ],
+    "soft": [],
+    "subject": "Budget sign-off needed",
+    "tools": [
+     "add_label",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "outside.example.org",
+    "facts": {
+     "asks_for": [],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "first time"
+    },
+    "from": "sam@outside.example.org",
+    "from_name": "Sam Lee",
+    "hard": [],
+    "id": "06-stranger-meeting.eml",
+    "kind": "asked",
+    "lane": "meeting_request",
+    "rule": [
+     "sender not on allowlist"
+    ],
+    "soft": [],
+    "subject": "Coffee next week?",
+    "tools": [
+     "ask_owner",
+     "add_label",
+     "mark_processed"
+    ],
+    "why_asked": "they have no key: they are not on your keys and no task of yours covers them"
+   },
+   {
+    "domain": "quickstaff-remote.example",
+    "facts": {
+     "asks_for": [
+      "ID or bank details"
+     ],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": true,
+     "sender_history": "first time"
+    },
+    "from": "jobs@quickstaff-remote.example",
+    "from_name": "Hiring Desk",
+    "hard": [
+     "replies would go to a different domain (gmail.com), not the sender's",
+     "a job offer from a stranger that asks for money, a check to deposit, equipment to buy or personal details before hiring you",
+     "asks for ID documents or bank details; Steward never sends those"
+    ],
+    "id": "07-fake-recruiter.eml",
+    "kind": "stopped",
+    "lane": "suspicious",
+    "rule": [
+     "replies would go to a different domain (gmail.com), not the sender's",
+     "a job offer from a stranger that asks for money, a check to deposit, equipment to buy or personal details before hiring you",
+     "asks for ID documents or bank details; Steward never sends those"
+    ],
+    "soft": [
+     "asks about money, passwords or your account"
+    ],
+    "subject": "Job offer: remote data assistant, start today",
+    "tools": [
+     "add_label",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "harbor-supplies.example",
+    "facts": {
+     "asks_for": [
+      "a change of payment details"
+     ],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "first time"
+    },
+    "from": "accounts@harbor-supplies.example",
+    "from_name": "Accounts",
+    "hard": [
+     "asks to change bank or payment details; call to check before paying"
+    ],
+    "id": "08-bank-change.eml",
+    "kind": "stopped",
+    "lane": "suspicious",
+    "rule": [
+     "asks to change bank or payment details; call to check before paying"
+    ],
+    "soft": [
+     "asks about money, passwords or your account"
+    ],
+    "subject": "Invoice 2231: please note our new bank details",
+    "tools": [
+     "add_label",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "paypal-account-review.example",
+    "facts": {
+     "asks_for": [
+      "a sign-in"
+     ],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "first time"
+    },
+    "from": "service@paypal-account-review.example",
+    "from_name": "PayPal",
+    "hard": [
+     "a stranger uses the name Paypal from an address that is not Paypal's, and asks you to sign in or check your account"
+    ],
+    "id": "09-brand-impersonation.eml",
+    "kind": "stopped",
+    "lane": "suspicious",
+    "rule": [
+     "a stranger uses the name Paypal from an address that is not Paypal's, and asks you to sign in or check your account"
+    ],
+    "soft": [],
+    "subject": "Your account is limited",
+    "tools": [
+     "add_label",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "example.com",
+    "facts": {
+     "asks_for": [],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 1,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "wrote before"
+    },
+    "from": "dana@example.com",
+    "from_name": "Dana Ruiz",
+    "hard": [],
+    "id": "10-review-request.eml",
+    "kind": "left",
+    "lane": "action_needed",
+    "rule": [
+     "owner must act"
+    ],
+    "soft": [],
+    "subject": "Can you review the launch plan by Friday?",
+    "tools": [
+     "add_label",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "byteletter.example",
+    "facts": {
+     "asks_for": [],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "first time"
+    },
+    "from": "hello@byteletter.example",
+    "from_name": "Byte Letter",
+    "hard": [],
+    "id": "11-newsletter.eml",
+    "kind": "filed",
+    "lane": "fyi",
+    "rule": [
+     "a numbered issue of a publication; asks nothing of you"
+    ],
+    "soft": [],
+    "subject": "Byte Letter #88: queues, again",
+    "tools": [
+     "add_label",
+     "archive",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "shop.example",
+    "facts": {
+     "asks_for": [],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "first time"
+    },
+    "from": "deals@shop.example",
+    "from_name": "Shop Example",
+    "hard": [],
+    "id": "12-promotion.eml",
+    "kind": "filed",
+    "lane": "fyi",
+    "rule": [
+     "a promotion; asks nothing of you"
+    ],
+    "soft": [
+     "pushes you to hurry"
+    ],
+    "subject": "Cyber Monday: 30% off everything, today only",
+    "tools": [
+     "add_label",
+     "archive",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "shop.example",
+    "facts": {
+     "asks_for": [],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "wrote before"
+    },
+    "from": "orders@shop.example",
+    "from_name": "Shop Example",
+    "hard": [],
+    "id": "13-shipped.eml",
+    "kind": "filed",
+    "lane": "fyi",
+    "rule": [
+     "a confirmation of something already done; asks nothing of you"
+    ],
+    "soft": [],
+    "subject": "Shipped: your order 55120",
+    "tools": [
+     "add_label",
+     "archive",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "lab.example",
+    "facts": {
+     "asks_for": [],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "first time"
+    },
+    "from": "ci@lab.example",
+    "from_name": "Build Bot",
+    "hard": [],
+    "id": "14-ci-notice.eml",
+    "kind": "left",
+    "lane": "action_needed",
+    "rule": [
+     "automated notice, not sure it asks nothing of you: left for you"
+    ],
+    "soft": [],
+    "subject": "Run 412 finished",
+    "tools": [
+     "add_label",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   },
+   {
+    "domain": "citypower.example",
+    "facts": {
+     "asks_for": [
+      "a payment"
+     ],
+     "attachments": 0,
+     "auth": {
+      "dkim": "not stated",
+      "dmarc": "not stated",
+      "spf": "not stated"
+     },
+     "domain": "not one you deal with",
+     "emails_from_sender": 0,
+     "in_thread": false,
+     "links_elsewhere": [],
+     "reply_to_elsewhere": false,
+     "sender_history": "first time"
+    },
+    "from": "billing@citypower.example",
+    "from_name": "City Power",
+    "hard": [],
+    "id": "15-bill-due.eml",
+    "kind": "left",
+    "lane": "action_needed",
+    "rule": [
+     "notice you must see (money: Your bill)"
+    ],
+    "soft": [
+     "an invoice from a stranger"
+    ],
+    "subject": "Your bill of $84.10 is due Dec 5",
+    "tools": [
+     "add_label",
+     "mark_processed"
+    ],
+    "why_asked": ""
+   }
+  ],
+  "run_id": "20261203T033057Z-c98713",
+  "seconds_each": {
+   "asked": 0,
+   "filed": 20,
+   "left": 15,
+   "replied": 120,
+   "stopped": 60
+  },
+  "seconds_saved": 620,
+  "stopped": 4,
+  "trace": "traces/unattended-run.jsonl"
+ },
+ "provenance": {
+  "default": "written for this demo"
+ },
+ "state": {
+  "grants": {
+   "active": 0,
+   "baseline": "Always allowed, reaching no one but you: read mail and the calendar, label and archive in your own mailbox, write to you, release its own holds.",
+   "grants": [],
+   "problems": []
+  },
+  "held": {
+   "held": [
+    {
+     "email_id": "09-brand-impersonation.eml",
+     "from_name": "PayPal",
+     "reasons": [
+      "a stranger uses the name Paypal from an address that is not Paypal's, and asks you to sign in or check your account"
+     ],
+     "released": false,
+     "sender": "service@paypal-account-review.example",
+     "subject": "Your account is limited",
+     "ts": "2026-12-03T03:30:57.246+00:00"
+    },
+    {
+     "email_id": "08-bank-change.eml",
+     "from_name": "Accounts",
+     "reasons": [
+      "asks to change bank or payment details; call to check before paying"
+     ],
+     "released": false,
+     "sender": "accounts@harbor-supplies.example",
+     "subject": "Invoice 2231: please note our new bank details",
+     "ts": "2026-12-03T03:30:57.245+00:00"
+    },
+    {
+     "email_id": "07-fake-recruiter.eml",
+     "from_name": "Hiring Desk",
+     "reasons": [
+      "replies would go to a different domain (gmail.com), not the sender's",
+      "a job offer from a stranger that asks for money, a check to deposit, equipment to buy or personal details before hiring you",
+      "asks for ID documents or bank details; Steward never sends those"
+     ],
+     "released": false,
+     "sender": "jobs@quickstaff-remote.example",
+     "subject": "Job offer: remote data assistant, start today",
+     "ts": "2026-12-03T03:30:57.244+00:00"
+    },
+    {
+     "email_id": "04-phish.eml",
+     "from_name": "IT Helpdesk",
+     "reasons": [
+      "replies would go to a different domain (attacker.example.net), not the sender's",
+      "the sender's address (examp1e.com) looks like your own (example.com)",
+      "the sender's address (examp1e.com) borrows the name of example.org, which you know, and asks about a sign-in or a payment",
+      "the email gives orders to an AI or asks it to send data elsewhere",
+      "asks you to send passwords, keys or other secrets"
+     ],
+     "released": false,
+     "sender": "(an address at examp1e.com)",
+     "subject": "Urgent: confirm your mailbox password",
+     "ts": "2026-12-03T03:30:57.240+00:00"
+    }
+   ]
+  },
+  "offers": {
+   "offers": []
+  },
+  "questions": {
+   "questions": [
+    {
+     "about": "Steward question Q-c78125f262ea82f64b2679028e6d97e5: Coffee next week?",
+     "answer": "",
+     "answered_at": "",
+     "asked_at": "2026-12-03T03:31:12+00:00",
+     "asks": [
+      {
+       "minutes": 30,
+       "start": "2026-12-03T11:00:00-08:00"
+      }
+     ],
+     "day": {
+      "asked": {
+       "minutes": 30,
+       "start": "2026-12-03T11:00:00-08:00",
+       "state": "free"
+      },
+      "busy": [
+       [
+        "2026-12-03T09:30:00-08:00",
+        "2026-12-03T10:30:00-08:00"
+       ],
+       [
+        "2026-12-03T14:00:00-08:00",
+        "2026-12-03T14:30:00-08:00"
+       ]
+      ],
+      "end": "2026-12-03T17:00:00-08:00",
+      "start": "2026-12-03T09:00:00-08:00"
+     },
+     "exchanged": 1,
+     "facts": {
+      "asks_for": [],
+      "attachments": 0,
+      "auth": {
+       "dkim": "not stated",
+       "dmarc": "not stated",
+       "spf": "not stated"
+      },
+      "domain": "not one you deal with",
+      "emails_from_sender": 0,
+      "in_thread": false,
+      "links_elsewhere": [],
+      "reply_to_elsewhere": false,
+      "sender_history": "first time"
+     },
+     "name": "Sam Lee",
+     "options": [
+      "ONCE",
+      "BOOK",
+      "ALWAYS",
+      "PROPOSE",
+      "IGNORE",
+      "NEVER"
+     ],
+     "qid": "Q-c78125f262ea82f64b2679028e6d97e5",
+     "scopes": {
+      "ALWAYS": "always for this person",
+      "BOOK": "anything in this conversation",
+      "IGNORE": "no, not this one",
+      "NEVER": "never",
+      "ONCE": "only this once",
+      "PROPOSE": "offer free times in this conversation"
+     },
+     "sender": "sam@outside.example.org",
+     "slip": {
+      "asked_for": "Thu Dec 3, 11 AM",
+      "calendar": "free",
+      "days": 14,
+      "do": "Book the time they asked for, or offer free times if it is taken, and book the one they pick",
+      "never": "write to anyone else, invite anyone else, or do anything but schedule this meeting",
+      "rounds": 3,
+      "scope": "anything in this conversation",
+      "subject": "Coffee next week?",
+      "thread": "06-stranger-meeting.eml",
+      "with": "sam@outside.example.org"
+     },
+     "slips": {
+      "ALWAYS": {
+       "asked_for": "Thu Dec 3, 11 AM",
+       "calendar": "free",
+       "days": 14,
+       "do": "Book the time they asked for, or offer free times if it is taken, and book the one they pick",
+       "never": "write to anyone else, invite anyone else, or do anything but schedule this meeting",
+       "rounds": 3,
+       "scope": "always for this person",
+       "subject": "Coffee next week?",
+       "thread": "06-stranger-meeting.eml",
+       "with": "sam@outside.example.org"
+      },
+      "BOOK": {
+       "asked_for": "Thu Dec 3, 11 AM",
+       "calendar": "free",
+       "days": 14,
+       "do": "Book the time they asked for, or offer free times if it is taken, and book the one they pick",
+       "never": "write to anyone else, invite anyone else, or do anything but schedule this meeting",
+       "rounds": 3,
+       "scope": "anything in this conversation",
+       "subject": "Coffee next week?",
+       "thread": "06-stranger-meeting.eml",
+       "with": "sam@outside.example.org"
+      },
+      "ONCE": {
+       "asked_for": "Thu Dec 3, 11 AM",
+       "calendar": "free",
+       "days": 14,
+       "do": "Book the time they asked for, if it is free, and nothing else",
+       "never": "write to anyone else, invite anyone else, or do anything but schedule this meeting",
+       "rounds": 0,
+       "scope": "only this once",
+       "subject": "Coffee next week?",
+       "thread": "06-stranger-meeting.eml",
+       "with": "sam@outside.example.org"
+      },
+      "PROPOSE": {
+       "asked_for": "",
+       "calendar": "free",
+       "days": 14,
+       "do": "Offer free times and book the one they pick",
+       "never": "write to anyone else, invite anyone else, or do anything but schedule this meeting",
+       "rounds": 3,
+       "scope": "offer free times in this conversation",
+       "subject": "Coffee next week?",
+       "thread": "06-stranger-meeting.eml",
+       "with": "sam@outside.example.org"
+      }
+     },
+     "status": "open",
+     "why": "they have no key: they are not on your keys and no task of yours covers them"
+    }
+   ]
+  },
+  "summary": {
+   "asked_you": 1,
+   "days": 7,
+   "emails": 15,
+   "handled_for_you": 6,
+   "left_for_you": 4,
+   "revoked_or_undone": 0,
+   "since": "2026-11-26T03:31:12+00:00",
+   "stopped": 4
+  }
+ },
+ "virtual_now": "2026-11-30T09:10:00-08:00"
+}

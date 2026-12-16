@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Phishing email impersonating Cascadia Shore Credit Union asking to verify account credentials.\",\n  \"suspicion_reasons\": [\n    \"Sender domain cascadiashore-cu.com impersonates cascadiashorecu.org\",\n    \"Asks for member number, password, and one-time code\",\n    \"Pressures the reader with a 12-hour deadline to avoid an account hold\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "jEMPa9Rgw5DwvQ_7hI2RDQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 166,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 166
+   }
+  ],
+  "promptTokenCount": 1580,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1580
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 407,
+  "totalTokenCount": 2153
+ }
+}

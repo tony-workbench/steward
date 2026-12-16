@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Shopwell asks for a review of recently purchased Arcwave QuietFit Wireless Headphones.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "EEMPa4zNMcG78L0PmK7-sAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 104,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 104
+   }
+  ],
+  "promptTokenCount": 1444,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1444
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 97,
+  "totalTokenCount": 1645
+ }
+}

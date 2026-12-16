@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"2027 Quillbrook benefits open enrollment is open until December 4, requiring FSA re-enrollment and election review.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "OkMPa_CALZyhkPIP0vaqiAE",
+ "usageMetadata": {
+  "candidatesTokenCount": 114,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 114
+   }
+  ],
+  "promptTokenCount": 1529,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1529
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 216,
+  "totalTokenCount": 1859
+ }
+}

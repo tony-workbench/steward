@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Tom Becker at Acme Robotics offers two dates for your final round virtual onsite interview.\",\n  \"meeting_title\": \"Acme Robotics final round interview\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-19T09:00:00-08:00\",\n      \"length_minutes\": 240\n    },\n    {\n      \"start\": \"2026-11-20T09:00:00-08:00\",\n      \"length_minutes\": 240\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "vEIPa826PMikodAP9pTS2AE",
+ "usageMetadata": {
+  "candidatesTokenCount": 212,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 212
+   }
+  ],
+  "promptTokenCount": 1480,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1480
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 673,
+  "totalTokenCount": 2365
+ }
+}

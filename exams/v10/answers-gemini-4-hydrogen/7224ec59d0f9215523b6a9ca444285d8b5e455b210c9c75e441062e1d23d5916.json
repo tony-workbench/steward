@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Recruiter Ben Ostrow invites Alex to a 20-minute call about a Staff Product Designer role in Seattle.\",\n  \"meeting_title\": \"Recruiter call - Staff Product Designer role\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "-EQPa_0Z8MGh0A-E7beJAw",
+ "usageMetadata": {
+  "candidatesTokenCount": 122,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 122
+   }
+  ],
+  "promptTokenCount": 1443,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1443
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 328,
+  "totalTokenCount": 1893
+ }
+}

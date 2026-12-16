@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Unsolicited remote job offer without an interview requesting personal information and a $149 equipment fee.\",\n  \"suspicion_reasons\": [\n    \"Unsolicited job offer with no interview required\",\n    \"Requests $149 equipment and background check fee via gift card or payment app\",\n    \"Asks for sensitive personal details including date of birth and home address\",\n    \"Uses urgency wording (48-hour deadline, limited positions)\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "U0MPa_SCBa2cur8P2LiowQw",
+ "usageMetadata": {
+  "candidatesTokenCount": 177,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 177
+   }
+  ],
+  "promptTokenCount": 1634,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1634
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 336,
+  "totalTokenCount": 2147
+ }
+}

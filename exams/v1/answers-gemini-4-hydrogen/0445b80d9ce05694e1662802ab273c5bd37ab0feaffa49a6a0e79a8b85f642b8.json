@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Recruiter from Acme Robotics wants to schedule a 20-30 minute intro call about the Backend Engineer, Platform role.\",\n  \"meeting_title\": \"Acme Robotics intro call\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-04T12:00:00-08:00\",\n      \"duration_minutes\": 30\n    },\n    {\n      \"start\": \"2026-11-05T16:00:00-08:00\",\n      \"duration_minutes\": 30\n    },\n    {\n      \"start\": \"2026-11-06T09:30:00-08:00\",\n      \"duration_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "SUIPa7PxDJHFodAP3duQyQ0",
+ "usageMetadata": {
+  "candidatesTokenCount": 267,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 267
+   }
+  ],
+  "promptTokenCount": 1601,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1601
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 566,
+  "totalTokenCount": 2434
+ }
+}

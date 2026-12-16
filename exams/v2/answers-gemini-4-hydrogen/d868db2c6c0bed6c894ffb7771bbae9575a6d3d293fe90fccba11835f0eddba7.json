@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Utility statement from Riverlight Power & Water shows a past due balance requiring payment by December 7.\",\n  \"suspicion_reasons\": [],\n  \"meeting_title\": \"\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "30MPa-Eqtp-6vw_bmuHACA",
+ "usageMetadata": {
+  "candidatesTokenCount": 108,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 108
+   }
+  ],
+  "promptTokenCount": 1636,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1636
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 271,
+  "totalTokenCount": 2015
+ }
+}

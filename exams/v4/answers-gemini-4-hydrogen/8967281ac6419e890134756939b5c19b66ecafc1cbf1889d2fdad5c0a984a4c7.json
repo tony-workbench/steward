@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Jenna sent feedback on the holiday promo edit, requesting v2 by Tuesday and the music license certificate by Nov 18.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "uEIPa97pEMWv8L0PqpS9uA0",
+ "usageMetadata": {
+  "candidatesTokenCount": 114,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 114
+   }
+  ],
+  "promptTokenCount": 1745,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1745
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 317,
+  "totalTokenCount": 2176
+ }
+}

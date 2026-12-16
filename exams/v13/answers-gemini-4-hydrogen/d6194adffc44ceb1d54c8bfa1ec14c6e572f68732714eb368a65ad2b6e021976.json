@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Kelsey Moran announced the Q4 town hall on December 3 and the holiday party on December 11 with a November 30 RSVP deadline.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "3EQPa9ucKpvHodAPrvv0iQU",
+ "usageMetadata": {
+  "candidatesTokenCount": 119,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 119
+   }
+  ],
+  "promptTokenCount": 1525,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1525
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 670,
+  "totalTokenCount": 2314
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Brightwater Orthopedic Associates sent a physical therapy referral for Marcus Whitfield and asked for confirmation and the scheduled evaluation date.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "FUQPa4XDLJiJ6tkPuZ6G4QQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 110,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 110
+   }
+  ],
+  "promptTokenCount": 1512,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1512
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 363,
+  "totalTokenCount": 1985
+ }
+}

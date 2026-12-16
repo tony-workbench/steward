@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Little Acorns Learning Center shares its Thanksgiving week schedule, early closure on November 25, and December invoice timing.\",\n  \"suspicion_reasons\": [],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "uEMPa_6yF5ykodAP47Lf4AQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1510,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1510
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 346,
+  "totalTokenCount": 1968
+ }
+}

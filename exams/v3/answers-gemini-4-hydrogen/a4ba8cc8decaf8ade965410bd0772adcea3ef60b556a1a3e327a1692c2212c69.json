@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Dev asks if Tony wants to play pickup on Sunday morning and how to return his foam roller.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-08T09:00:00\",\n      \"duration_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Pickup at Kinross courts\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "VEQPa56QGujeur8Pt6aQoAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 158,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 158
+   }
+  ],
+  "promptTokenCount": 1406,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1406
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 636,
+  "totalTokenCount": 2200
+ }
+}

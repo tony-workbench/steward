@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Greg invites the group to a basketball run tomorrow at 7:30 PM and asks for replies.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-04T19:30:00\",\n      \"length_minutes\": 120\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Wed run at Clement rec center\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "PkQPa7StKvTiodAP9oKQIQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 163,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 163
+   }
+  ],
+  "promptTokenCount": 1476,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1476
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 1038,
+  "totalTokenCount": 2677
+ }
+}

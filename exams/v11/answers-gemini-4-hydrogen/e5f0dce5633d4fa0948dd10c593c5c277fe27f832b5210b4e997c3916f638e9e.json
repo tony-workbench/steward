@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Message claiming a failed parcel delivery and requesting a small redelivery fee within 24 hours.\",\n  \"suspicion_reasons\": [\n    \"Asks for a redelivery fee from an unknown sender with an urgent 24-hour deadline\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "jUIPa_-pEfuIzLEPto6LiQ4",
+ "usageMetadata": {
+  "candidatesTokenCount": 136,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 136
+   }
+  ],
+  "promptTokenCount": 1479,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1479
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 340,
+  "totalTokenCount": 1955
+ }
+}
