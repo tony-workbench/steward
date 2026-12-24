@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": [],\n  \"summary\": \"Friend asks about plans for rides to the airport on the 10th and mentions a cousin's job opening.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "CUMPa-enFJGNur8P4ZLnwAI",
+ "usageMetadata": {
+  "candidatesTokenCount": 114,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 114
+   }
+  ],
+  "promptTokenCount": 1420,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1420
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 322,
+  "totalTokenCount": 1856
+ }
+}

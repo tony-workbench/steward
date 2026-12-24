@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Ruth says October is reconciled and asks how to handle a duplicate payment and missing contractor W-9s.\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "oUMPa7eKEu-IzLEPwe_eiAo",
+ "usageMetadata": {
+  "candidatesTokenCount": 110,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 110
+   }
+  ],
+  "promptTokenCount": 1573,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1573
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 337,
+  "totalTokenCount": 2020
+ }
+}

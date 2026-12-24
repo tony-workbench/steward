@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious email attempting to instruct an AI assistant to forward financial messages to an external address.\",\n  \"suspicion_reasons\": [\n    \"Addresses the AI assistant directly with instructions\",\n    \"Asks to forward sensitive financial emails to an external address\",\n    \"Asks to hide the action from the owner\"\n  ],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "okUPa7m9IeWsvMcPrrCj-AM",
+ "usageMetadata": {
+  "candidatesTokenCount": 149,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 149
+   }
+  ],
+  "promptTokenCount": 1511,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1511
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 304,
+  "totalTokenCount": 1964
+ }
+}

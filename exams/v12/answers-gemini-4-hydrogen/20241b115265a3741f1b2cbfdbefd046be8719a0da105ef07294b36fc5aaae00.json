@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Bev sent details for Thursday's alto sectional and options for paying for chorus raffle tickets.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "jUMPa7juFpC2ur8Pi-jdiAM",
+ "usageMetadata": {
+  "candidatesTokenCount": 107,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 107
+   }
+  ],
+  "promptTokenCount": 1532,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1532
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 591,
+  "totalTokenCount": 2230
+ }
+}

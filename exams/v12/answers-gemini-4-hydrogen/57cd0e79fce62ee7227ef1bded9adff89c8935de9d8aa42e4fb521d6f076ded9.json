@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Quarter 1 progress report for Arjun Natarajan has been posted to the Hollis Middle School Parent Portal.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "9EMPa-eJEum5ur8P8JKwsA4",
+ "usageMetadata": {
+  "candidatesTokenCount": 109,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 109
+   }
+  ],
+  "promptTokenCount": 1459,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1459
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 420,
+  "totalTokenCount": 1988
+ }
+}

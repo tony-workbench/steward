@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Priya proposes dropping the carrier map redesign for Q4 to fix the weekly refresh job, asking if Jordan can own the pipeline fix.\",\n  \"meeting_title\": \"\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "p0IPa7-8KLafur8P25rhwAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 115,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 115
+   }
+  ],
+  "promptTokenCount": 1427,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1427
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 510,
+  "totalTokenCount": 2052
+ }
+}

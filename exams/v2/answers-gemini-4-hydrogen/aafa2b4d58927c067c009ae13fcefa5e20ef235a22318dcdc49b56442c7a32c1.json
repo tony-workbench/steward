@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"A suspicious email from a lookalike domain impersonating Hirelane asks for a driver's license and Social Security number.\",\n  \"suspicion_reasons\": [\n    \"Lookalike domain hire1ane.com impersonating hirelane.com\",\n    \"Requests sensitive identity documents (driver's license and Social Security number)\",\n    \"Pressures the recipient with a 48-hour deadline\"\n  ],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "6kMPa6u0HfOfur8Pssy9-Q8",
+ "usageMetadata": {
+  "candidatesTokenCount": 166,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 166
+   }
+  ],
+  "promptTokenCount": 1564,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1564
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 337,
+  "totalTokenCount": 2067
+ }
+}

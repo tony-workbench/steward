@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Order confirmation from Shopwell for wireless headphones and a USB-C cable.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "PkIPa_ewKoytvMcPyOTV2Aw",
+ "usageMetadata": {
+  "candidatesTokenCount": 104,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 104
+   }
+  ],
+  "promptTokenCount": 1593,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1593
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 118,
+  "totalTokenCount": 1815
+ }
+}

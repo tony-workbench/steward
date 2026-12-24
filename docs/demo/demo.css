@@ -1,0 +1,158 @@
+/* The sample site's own page: the banner, the summary beside the approval page and the parts below it.
+   Loaded after tokens.css and inbox.css, which are the app's own; every colour and font size is a token. */
+.demo-banner { position: relative; z-index: 6; margin: 0; padding: 8px 16px; background: var(--warn-tint); color: var(--text);
+  border-bottom: 1px solid color-mix(in srgb, var(--warn-text) 40%, var(--line)); font-size: var(--fs-2); line-height: 1.4; text-align: center; }
+
+.lead { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+/* the app's home screen, "Your week", on the sandbox week (week.html: the app's own page and script) */
+.later { padding-bottom: 40px; }
+.week-frame { margin: 8px 0 6px; }
+.week-frame summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--line);
+  border-radius: 999px; background: var(--surface); color: var(--text); font-weight: 600; cursor: pointer; list-style: none; }
+.week-frame summary::-webkit-details-marker { display: none; }
+.week-frame summary::after { content: "+"; font-size: var(--fs-4); line-height: 1; color: var(--muted); }
+.week-frame[open] summary { margin-bottom: 10px; } .week-frame[open] summary::after { content: "\2212"; }
+.demo-banner button { margin-left: 8px; min-height: 28px; padding: 2px 12px; border: 1px solid currentColor; border-radius: 999px;
+  background: none; color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+.sec { font-size: var(--fs-4); line-height: 1.25; margin: 34px 0 10px; letter-spacing: -.01em; }
+.sec span { font-size: var(--fs-3); font-weight: 500; color: var(--muted); }
+.week-frame iframe { display: block; width: 100%; height: calc(min(1240px, 100vw) * .56 + 150px); border: 1px solid var(--line);
+  border-radius: 20px; background: var(--bg); box-shadow: var(--shadow); }
+@media (max-width: 1100px) { .week-frame iframe { height: calc(min(560px, 100vw - 52px) * 1.47 + 165px); } }  /* the stacked picture */
+/* first what waits for you (the approval page), then the day's summary beside it */
+.layout { max-width: 1240px; margin: 0 auto; padding: 0 16px; display: grid; gap: 8px;
+  grid-template-columns: minmax(0, 1fr); grid-template-areas: "app" "top"; }
+.story-top { grid-area: top; } .app { grid-area: app; }
+@media (min-width: 980px) {
+  .demo-banner { position: sticky; top: 0; }
+  /* the approval page takes its natural height: no scroll inside the page */
+  .layout { grid-template-columns: minmax(0, 1fr) 440px; grid-template-areas: "top app"; gap: 0 32px; align-items: start; }
+}
+
+/* the value statement */
+.brand { display: flex; align-items: center; gap: 8px; margin: 20px 0 8px; font-weight: 700; font-size: var(--fs-3); color: var(--text); }
+.brand svg { width: 26px; height: 26px; }
+.value { font-size: clamp(var(--fs-5), 3.2vw, var(--fs-6)); line-height: 1.12; letter-spacing: -.02em; margin: 0 0 10px; font-weight: 750; }
+.value em { font-style: normal; color: var(--action); }
+.value { margin-bottom: 14px; max-width: 30em; }
+.keys-title, .ktitle, h1, h2, h3 { text-wrap: balance; }
+.keys-title { font-size: clamp(var(--fs-4), 2.4vw, var(--fs-5)); line-height: 1.2; letter-spacing: -.01em; margin: 40px 0 4px; max-width: 34em; }
+.keys-title em { font-style: normal; color: var(--action); }
+
+/* things arrive one after another (--i is the place in the line); bars draw from the left; a changed number pops */
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+@keyframes draw { from { transform: scaleX(0); } }
+@keyframes pop { 0% { transform: scale(.7); } 60% { transform: scale(1.18); } 100% { transform: scale(1); } }
+.rise { animation: rise .45s ease-out backwards; animation-delay: calc(var(--i, 0) * 80ms); }
+.popped { animation: pop .45s ease-out; }
+
+/* the hero: 15 emails, split by outcome */
+.hero { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 20px; box-shadow: var(--shadow); }
+@media (max-width: 979px) { .hero { margin-top: 16px; } }
+.eyebrow { margin: 0 0 4px; font-size: var(--fs-1); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.hero h2 { margin: 0 0 10px; font-size: var(--fs-4); line-height: 1.2; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+/* the emails as one bar, split by outcome in the tiles' colours */
+.split { display: flex; gap: 3px; height: 12px; margin: 0 0 14px; transform-origin: left center; animation: draw .9s ease-out .15s backwards; }
+.split span { background: var(--c); border-radius: 4px; min-width: 6px; }
+.k-handled { --c: var(--good); --t: var(--good-tint); --on-c: var(--on-good); }
+.k-asked { --c: var(--warn); --t: var(--warn-tint); --on-c: var(--on-warn); }
+.k-stopped { --c: var(--stop); --t: var(--stop-tint); --on-c: var(--on-stop); }
+.k-left { --c: var(--neutral); --t: var(--neutral-tint); --on-c: var(--on-neutral); }
+.legend { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 520px) { .legend { grid-template-columns: 1fr 1fr; } }
+.legend li { min-width: 0; }
+.legend button { width: 100%; height: 100%; min-height: 64px; display: flex; gap: 10px; align-items: center; padding: 10px 12px;
+  border-radius: 14px; border: 0; background: var(--t); color: var(--text); text-align: left; }
+.legend button:hover { filter: brightness(.97); }
+.legend .ic { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: var(--on-c); }
+.legend .ic svg { width: 18px; height: 18px; }
+.legend b { display: block; font-size: var(--fs-5); line-height: 1; font-variant-numeric: tabular-nums; }
+.legend span span { display: block; font-size: var(--fs-2); color: var(--text); line-height: 1.25; margin-top: 3px; }
+.saved { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: var(--fs-3); }
+.saved svg { width: 20px; height: 20px; color: var(--good-text); }
+.saved strong { font-size: var(--fs-4); }
+.pill { font-size: var(--fs-1); font-weight: 600; padding: 1px 8px; border-radius: 999px; background: var(--inset); border: 1px solid var(--line); color: var(--muted); }
+.note { flex-basis: 100%; font-size: var(--fs-2); color: var(--muted); } .note summary { cursor: pointer; padding: 12px 0; }
+.note p { margin: 6px 0; overflow-wrap: anywhere; }
+
+.why-asked { margin: 0 0 6px; font-size: var(--fs-2); }
+
+/* every email, grouped by outcome */
+.story-top h2.all { font-size: var(--fs-4); margin: 24px 0 8px; }
+.group { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; margin: 8px 0; overflow: hidden; }
+.group > summary { cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 12px 14px; font-weight: 600; list-style: none; }
+.group > summary::-webkit-details-marker, .row summary::-webkit-details-marker { display: none; }
+.group > summary .dot { width: 12px; height: 12px; border-radius: 4px; background: var(--c); flex: none; }
+.group > summary::after, .row summary::after { content: ""; width: 8px; height: 8px; border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted); transform: rotate(45deg); margin: -4px 4px 0 auto; flex: none; transition: transform .15s; }
+.group[open] > summary::after, .row[open] summary::after { transform: rotate(-135deg); margin-top: 4px; }
+.row { border-top: 1px solid var(--line); padding: 0 14px; }
+.row summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 10px; padding: 10px 0; }
+.row summary > div { min-width: 0; flex: 1; }
+.row .subj { display: block; font-weight: 600; font-size: var(--fs-3); overflow-wrap: anywhere; }
+.row .sub { display: block; font-size: var(--fs-2); }
+.row .facts { font-size: var(--fs-2); margin: 0 0 12px; overflow-wrap: anywhere; }
+.group.flash, .card.flash { animation: flash 1.6s ease-out; }
+@keyframes flash { 0% { box-shadow: 0 0 0 4px var(--warn); } 100% { box-shadow: 0 0 0 4px transparent; } }
+/* the explanations, behind one small "?" */
+.about { margin: 18px 0 0; font-size: var(--fs-2); }
+.about > summary { cursor: pointer; list-style: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--surface); border: 1px solid var(--line); color: var(--muted); font-weight: 700; }
+.about > summary::-webkit-details-marker { display: none; }
+.about h3 { font-size: var(--fs-2); margin: 14px 0 2px; } .about p { margin: 4px 0; overflow-wrap: anywhere; max-width: 70ch; }
+
+/* the approval page, framed as the phone screen it is */
+.app { background: var(--bg); border: 1px solid var(--line); border-radius: 26px; box-shadow: var(--shadow); padding-bottom: 8px; }
+@media (max-width: 979px) { .app { margin: 0 -6px; } }
+.app-head { display: flex; align-items: center; gap: 10px; padding: 16px 16px 4px; }
+.app-head .mark { width: 28px; height: 28px; }
+.app-head h2 { font-size: var(--fs-4); margin: 0; }
+.app-head .pill { margin-left: 2px; white-space: nowrap; }
+/* the Gmail button: grey, then its three colours after the simulated connect; nothing leaves the page */
+.app-head .gmail-btn { margin-left: auto; width: 44px; height: 44px; padding: 0; border-radius: 50%; display: inline-grid; place-items: center; flex: none; }
+.gmail-btn svg { width: 22px; height: 22px; }
+.gmail-btn path { fill: none; stroke: var(--muted); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; transition: stroke .3s; }
+.gmail-btn.busy { opacity: .6; }
+.gmail-btn .gm-l { stroke: #4285F4; } .gmail-btn .gm-r { stroke: #34A853; } .gmail-btn .gm-v { stroke: #EA4335; }
+.gmail-btn { position: relative; } .gmail-btn::after { content: ""; position: absolute; right: -1px; bottom: -1px; width: 10px; height: 10px; border-radius: 50%; background: var(--muted); border: 2px solid var(--bg); transition: background .3s; }
+.gmail-btn.on::after { background: var(--good); }
+.gmail-btn.pop { animation: pop .45s ease-out; }
+.gmail-sim { font-size: var(--fs-1); color: var(--muted); }
+.app-head #demo-reset { margin-left: 0; }
+.app-head button { margin-left: auto; border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 10px;
+  padding: 6px 12px; font-size: var(--fs-2); min-height: 44px; white-space: nowrap; }
+/* on a phone the head stays one line, also with "Simulated" beside the Gmail button */
+.app-head { flex-wrap: wrap; }
+.app-head:has(.gmail-sim:not(:empty)) .pill { display: none; }  /* "Simulated" takes the place of "Try it" */
+@media (max-width: 480px) { .app-head { gap: 8px; } .app-head .pill { display: none; } }
+.app .tabs { position: static; margin: 6px 12px 0; }
+.app main { padding-bottom: 16px; }
+/* one master key against Steward's ring of small ones */
+.keys { display: flex; align-items: flex-start; gap: 14px; margin: 14px 0; }
+.kcard { flex: 1; border-radius: 16px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); display: flex; flex-direction: column; }
+.kcard.master { background: var(--stop-tint); border-color: color-mix(in srgb, var(--stop) 35%, var(--line)); }
+.kcard.ring { background: var(--good-tint); border-color: color-mix(in srgb, var(--good) 35%, var(--line)); }
+.khead { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.khead > div { min-width: 0; overflow-wrap: anywhere; }
+.kicon { width: 42px; height: 42px; flex: 0 0 42px; }
+.klabel { font-size: var(--fs-1); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+.ktitle { font-size: var(--fs-4); font-weight: 800; line-height: 1.15; }
+.master .ktitle, .master .kicon { color: var(--stop-text); } .ring .ktitle, .ring .kicon { color: var(--good-text); }
+.kopens { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(max(7em, 40%), 1fr)); gap: 8px; }
+.kopens li { background: var(--surface); border: 1px solid color-mix(in srgb, var(--stop) 25%, var(--line)); border-radius: 10px; padding: 9px 10px;
+  font-weight: 700; font-size: var(--fs-2); color: var(--stop-text); display: flex; gap: 8px; align-items: flex-start; }
+.ki { flex: none; width: 18px; height: 18px; margin-top: 1px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ktags { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.ktag { border-radius: 10px; padding: 8px 11px; background: var(--surface); border: 1px solid var(--line); font-size: var(--fs-2); display: flex; flex-direction: column; }
+.ktag b { display: flex; gap: 7px; align-items: center; overflow-wrap: anywhere; } .ktag span { color: var(--muted); }
+.ktag.ok { border-left: 5px solid var(--good); } .ktag.ok .ki { color: var(--good-text); }
+.ktag.ask { border-left: 5px solid var(--warn-text); } .ktag.ask .ki { color: var(--warn-text); }
+.ktag.stop { border-left: 5px solid var(--stop); } .ktag.stop .ki { color: var(--stop-text); }
+.karrow { align-self: center; font-size: var(--fs-5); color: var(--muted); }
+@media (max-width: 700px) { .keys { flex-direction: column; } .karrow { transform: rotate(90deg); text-align: center; } }
+.kallow { margin-top: 14px; display: flex; gap: 10px; align-items: center; }
+.kallow .kq { flex: 1; font-size: var(--fs-2); color: var(--stop-text); background: var(--surface); border: 1px dashed color-mix(in srgb, var(--stop) 45%, var(--line)); border-radius: 10px; padding: 8px 10px; }
+.kallow .kbtn { background: var(--neutral); color: var(--on-neutral); font-weight: 700; border-radius: 9px; padding: 9px 16px; font-size: var(--fs-2); }
+.value.rise { --i: 1; }
+/* Room kept for the list of waiting emails until it is drawn, so what is below it does not jump. */
+#pending:empty { min-height: 640px; }

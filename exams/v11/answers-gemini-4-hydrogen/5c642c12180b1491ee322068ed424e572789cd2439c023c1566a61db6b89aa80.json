@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Marcus Webb invited you to a 1:1 meeting on November 17 at 2:00 PM Central Time.\",\n  \"meeting_title\": \"Jordan / Marcus 1:1\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-17T14:00:00-06:00\",\n      \"length_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "0kIPa8jDAra28L0P0riO-Qg",
+ "usageMetadata": {
+  "candidatesTokenCount": 174,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 174
+   }
+  ],
+  "promptTokenCount": 1476,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1476
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 360,
+  "totalTokenCount": 2010
+ }
+}

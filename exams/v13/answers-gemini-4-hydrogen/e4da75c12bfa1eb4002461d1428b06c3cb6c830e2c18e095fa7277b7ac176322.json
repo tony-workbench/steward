@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": true,\n  \"summary\": \"Email from a look-alike domain asks to wire $8,400 to a new bank account and discourages phone verification.\",\n  \"suspicion_reasons\": [\n    \"Sender domain ferrarobuild-co.com imitates ferrarobuild.com\",\n    \"Requests changing payment details to a new bank account for a wire or ACH transfer\",\n    \"Creates urgency and discourages phone verification\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "yEQPa9z6LsO6kPIPq56pyQg",
+ "usageMetadata": {
+  "candidatesTokenCount": 170,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 170
+   }
+  ],
+  "promptTokenCount": 1593,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1593
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 415,
+  "totalTokenCount": 2178
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Lena asks Tony to be home for the electrician on November 19 and add a holiday party to their calendar.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "REMPa6PMMJeD8L0P0tDvmAM",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1533,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1533
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 397,
+  "totalTokenCount": 2042
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Weekly design newsletter covering design systems, motion principles, accessibility, a contrast plugin, and job listings.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "CEQPa_fxOqOqvMcPtLHOwQg",
+ "usageMetadata": {
+  "candidatesTokenCount": 107,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 107
+   }
+  ],
+  "promptTokenCount": 1471,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1471
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 236,
+  "totalTokenCount": 1814
+ }
+}

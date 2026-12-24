@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Weekly running summary from Stride showing 21.4 miles logged, upcoming training runs, and a Stride Plus discount.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "xl4Pa9vvOOXUkPIP-NCmiAU",
+ "usageMetadata": {
+  "candidatesTokenCount": 114,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 114
+   }
+  ],
+  "promptTokenCount": 1496,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1496
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 140,
+  "totalTokenCount": 1750
+ }
+}

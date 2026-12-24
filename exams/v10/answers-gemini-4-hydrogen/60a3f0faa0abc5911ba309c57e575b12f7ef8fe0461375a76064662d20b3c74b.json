@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Reminder for your dental cleaning on November 19 at 11:00 AM, asking you to confirm and complete a form.\",\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "nUQPa5CPBPiG6tkPpdPJ6AE",
+ "usageMetadata": {
+  "candidatesTokenCount": 118,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 118
+   }
+  ],
+  "promptTokenCount": 1493,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1493
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 305,
+  "totalTokenCount": 1916
+ }
+}

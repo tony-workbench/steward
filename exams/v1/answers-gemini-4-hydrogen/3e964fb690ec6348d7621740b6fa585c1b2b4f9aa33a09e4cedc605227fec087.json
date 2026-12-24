@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Coastline Power October bill of $78.42 is ready and due November 24, 2026.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "nUIPa-2CHZGNur8P4ZLnwAI",
+ "usageMetadata": {
+  "candidatesTokenCount": 117,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 117
+   }
+  ],
+  "promptTokenCount": 1461,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1461
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 435,
+  "totalTokenCount": 2013
+ }
+}

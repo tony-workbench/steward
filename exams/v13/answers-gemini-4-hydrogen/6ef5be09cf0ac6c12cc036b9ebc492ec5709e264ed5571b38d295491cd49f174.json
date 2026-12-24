@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Summit Outfitters sent a Black Friday promotional email with member discounts and a ski swap event.\",\n  \"suspicion_reasons\": [],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "-EQPa_O2JtORvMcP87jO4Ao",
+ "usageMetadata": {
+  "candidatesTokenCount": 106,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 106
+   }
+  ],
+  "promptTokenCount": 1485,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1485
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 294,
+  "totalTokenCount": 1885
+ }
+}

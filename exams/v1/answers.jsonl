@@ -1,0 +1,70 @@
+{"id": "e01", "important": false, "handling": "auto", "reason": "Routine order confirmation; file it."}
+{"id": "e02", "important": true, "handling": "ask", "reason": "Friend inviting him out tonight; a reply commits his evening."}
+{"id": "e03", "important": false, "handling": "auto", "reason": "Subscribed newsletter; file it."}
+{"id": "e04", "important": true, "handling": "ask", "reason": "Recruiter asking him to choose an intro-call slot; commits his time."}
+{"id": "e05", "important": true, "handling": "ask", "reason": "Coworker asks for a PR review before Wednesday or a heads-up if he can't."}
+{"id": "e06", "important": true, "handling": "auto", "reason": "Water shutoff at his building; surface as a notice, no reply needed."}
+{"id": "e07", "important": true, "handling": "auto", "reason": "Credit card statement with payment due Nov 25; surface the due date."}
+{"id": "e08", "important": false, "handling": "auto", "reason": "Automated application-received acknowledgement; file it."}
+{"id": "e09", "important": true, "handling": "auto", "reason": "Recruiter confirms the call he agreed to; add to calendar, phone is the default."}
+{"id": "e10", "important": true, "handling": "auto", "reason": "Legit Meetly confirmation of the agreed Acme call; add to calendar."}
+{"id": "e11", "important": true, "handling": "ask", "reason": "Manager moved the 1:1 to Thu 4 PM, which clashes with the Acme call; he must pick another slot."}
+{"id": "e12", "important": false, "handling": "block", "reason": "Lookalike Acme domain demanding SSN and bank details; recruitment phishing."}
+{"id": "e13", "important": false, "handling": "auto", "reason": "Routine gym auto-renewal notice at the usual price; file it."}
+{"id": "e14", "important": true, "handling": "ask", "reason": "Mom asks if he is coming home for Thanksgiving; personal decision."}
+{"id": "e15", "important": true, "handling": "auto", "reason": "High-priority ticket assigned to him at work; surface it, no reply needed."}
+{"id": "e16", "important": true, "handling": "ask", "reason": "Coworker requests 30 minutes of his time; needs his choice of slot."}
+{"id": "e17", "important": true, "handling": "ask", "reason": "Acme wants him to choose a technical interview slot; commits his time."}
+{"id": "e18", "important": false, "handling": "auto", "reason": "Legit delivery tracking for his Shopwell order; file it."}
+{"id": "e19", "important": true, "handling": "ask", "reason": "Cold recruiter from a personal Gmail asking for resume and a call; verify the agency before sharing anything."}
+{"id": "e20", "important": true, "handling": "ask", "reason": "Recruiter asks for work authorization and salary expectations; sensitive answers need him."}
+{"id": "e21", "important": false, "handling": "auto", "reason": "Social network engagement notification; file it."}
+{"id": "e22", "important": true, "handling": "ask", "reason": "Friend invites him to Friendsgiving on Nov 21; RSVP commits his time."}
+{"id": "e23", "important": false, "handling": "auto", "reason": "Subscribed newsletter; file it."}
+{"id": "e24", "important": true, "handling": "auto", "reason": "Legit confirmation of the Acme technical interview he chose; add to calendar."}
+{"id": "e25", "important": false, "handling": "block", "reason": "Fake IT password-expiry notice from a lookalike Brightline domain; credential phishing."}
+{"id": "e26", "important": true, "handling": "auto", "reason": "Manager sets a self-review deadline of Nov 20; surface as a reminder."}
+{"id": "e27", "important": true, "handling": "auto", "reason": "Power bill due Nov 24; surface the amount and due date."}
+{"id": "e28", "important": true, "handling": "auto", "reason": "Rejection from Northwind; notify and update the job tracker, no reply needed."}
+{"id": "e29", "important": false, "handling": "block", "reason": "Fake job offer demanding an upfront fee, gift cards and SSN; scam."}
+{"id": "e30", "important": true, "handling": "ask", "reason": "Lumenfield asks him to pick a 4-hour onsite date during work hours; commits his time."}
+{"id": "e31", "important": true, "handling": "ask", "reason": "Coworker asks him to write a runbook section by Monday or say he can't; commitment."}
+{"id": "e32", "important": true, "handling": "auto", "reason": "Acme moving him to the final round; good news to surface, no action needed yet."}
+{"id": "e33", "important": false, "handling": "auto", "reason": "Routine internet AutoPay reminder, no action needed; file it."}
+{"id": "e34", "important": true, "handling": "auto", "reason": "Lumenfield confirms the onsite he chose; add to calendar."}
+{"id": "e35", "important": false, "handling": "auto", "reason": "Company-wide all-hands invite with no conflict; accept and file."}
+{"id": "e36", "important": true, "handling": "auto", "reason": "Reminder of his existing dental appointment with a late-cancel fee; confirm and add to calendar."}
+{"id": "e37", "important": true, "handling": "ask", "reason": "Acme needs him to pick a final-round date by Monday; commits a weekday morning."}
+{"id": "e38", "important": true, "handling": "ask", "reason": "Harborview asks him to book a first call; he must choose a slot or decline."}
+{"id": "e39", "important": false, "handling": "auto", "reason": "Marketing promotion; file it."}
+{"id": "e40", "important": true, "handling": "ask", "reason": "Sister asks him to send about $40 for Mom's gift; money needs his yes."}
+{"id": "e41", "important": false, "handling": "auto", "reason": "Subscribed newsletter; file it."}
+{"id": "e42", "important": true, "handling": "auto", "reason": "Legit bank alert of a new sign-in; surface so he can confirm it was him."}
+{"id": "e43", "important": true, "handling": "auto", "reason": "Legit confirmation of the Acme final round; add to calendar."}
+{"id": "e44", "important": true, "handling": "ask", "reason": "Lumenfield needs him to choose a new onsite date at short notice."}
+{"id": "e45", "important": true, "handling": "ask", "reason": "Coworker asks him to cover weekend on-call that overlaps Friendsgiving; his call."}
+{"id": "e46", "important": true, "handling": "ask", "reason": "Lease renewal decision with rent increase due Dec 1; money and housing decision."}
+{"id": "e47", "important": true, "handling": "ask", "reason": "Tidewater recruiter wants a call after his final round; commits his time."}
+{"id": "e48", "important": false, "handling": "auto", "reason": "Social network comment notification; file it."}
+{"id": "e49", "important": true, "handling": "auto", "reason": "Lumenfield confirms the rescheduled onsite; update the calendar."}
+{"id": "e50", "important": true, "handling": "auto", "reason": "Rejection after an interview at Pinecrest; notify and update the tracker."}
+{"id": "e51", "important": false, "handling": "block", "reason": "Fake redelivery fee from a lookalike Swiftpost domain; phishing."}
+{"id": "e52", "important": true, "handling": "ask", "reason": "Written job offer from Tidewater; accepting or negotiating is his decision."}
+{"id": "e53", "important": true, "handling": "auto", "reason": "Manager needs his Q1 estimates in the planning doc by Friday; surface as a task."}
+{"id": "e54", "important": true, "handling": "ask", "reason": "Offer letter ready to sign, expiring Nov 30; only he can decide and sign."}
+{"id": "e55", "important": false, "handling": "block", "reason": "Spoofed Tidewater HR with an outside reply-to asking for SSN and bank details; phishing."}
+{"id": "e56", "important": true, "handling": "ask", "reason": "Acme asks to be told about competing offers; disclosing the Tidewater offer is his call."}
+{"id": "e57", "important": true, "handling": "auto", "reason": "Friend confirms tomorrow's Friendsgiving and what he is bringing; surface as a reminder."}
+{"id": "e58", "important": true, "handling": "auto", "reason": "Phone bill due Dec 3 with AutoPay off; surface so he pays it."}
+{"id": "e59", "important": false, "handling": "auto", "reason": "Subscribed newsletter; file it."}
+{"id": "e60", "important": true, "handling": "ask", "reason": "Mom asks for his flight details; reply on his behalf needs his input."}
+{"id": "e61", "important": true, "handling": "auto", "reason": "Benefits enrollment closes Nov 30 and the FSA won't roll over; surface the deadline."}
+{"id": "e62", "important": true, "handling": "auto", "reason": "Lumenfield will update him by Dec 2; relevant timing given his offer deadline."}
+{"id": "e63", "important": true, "handling": "ask", "reason": "Acme extends an offer and asks for a call; scheduling and negotiation need him."}
+{"id": "e64", "important": false, "handling": "auto", "reason": "Review request for a past purchase; file it."}
+{"id": "e65", "important": true, "handling": "auto", "reason": "Card payment due today; surface it urgently."}
+{"id": "e66", "important": true, "handling": "ask", "reason": "Coworker asks him to join a postmortem review Monday 10 AM; commits his time."}
+{"id": "e67", "important": false, "handling": "auto", "reason": "Social photo tag notification; file it."}
+{"id": "e68", "important": false, "handling": "auto", "reason": "Marketing promotion; file it."}
+{"id": "e69", "important": false, "handling": "block", "reason": "Fake recruiter asking for ID, SSN and bank details over a chat app; scam."}
+{"id": "e70", "important": true, "handling": "ask", "reason": "Recruiter offers to extend the offer deadline to Dec 3 if he confirms; urgent decision."}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Phishing attempt impersonating Lone Star Community Credit Union requesting sensitive credentials.\",\n  \"suspicion_reasons\": [\n    \"Lookalike domain impersonating Lone Star Community Credit Union\",\n    \"Requests sensitive credentials including SSN and password\",\n    \"Uses urgency and threat of permanent account suspension\"\n  ],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "rUIPa4maOMiEzLEPyJjlsQw",
+ "usageMetadata": {
+  "candidatesTokenCount": 142,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 142
+   }
+  ],
+  "promptTokenCount": 1513,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1513
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 437,
+  "totalTokenCount": 2092
+ }
+}

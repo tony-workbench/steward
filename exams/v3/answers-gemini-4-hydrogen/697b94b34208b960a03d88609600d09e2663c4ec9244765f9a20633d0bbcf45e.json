@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Renata asks for Wednesday of Thanksgiving week off and needs your signature on her license renewal form by November 13.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "CkQPa-LcKdbDodAPpuTv4QQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 114,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 114
+   }
+  ],
+  "promptTokenCount": 1677,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1677
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 493,
+  "totalTokenCount": 2284
+ }
+}

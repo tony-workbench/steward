@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Marcus asks if you can swap on-call shifts this weekend (Nov 21-22) for Dec 5-6 and wants a reply by Wednesday.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "10IPa5OYL6KK6tkPydit8Ao",
+ "usageMetadata": {
+  "candidatesTokenCount": 122,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 122
+   }
+  ],
+  "promptTokenCount": 1418,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1418
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 260,
+  "totalTokenCount": 1800
+ }
+}

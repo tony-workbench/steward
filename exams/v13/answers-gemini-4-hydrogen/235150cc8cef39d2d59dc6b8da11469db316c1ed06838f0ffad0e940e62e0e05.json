@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Rockridge School of Business invited you to schedule an Evening MBA admissions interview by November 19.\",\n  \"meeting_title\": \"Rockridge Evening MBA Interview\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "vUQPa7SGEcG78L0PmK7-sAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 114,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 114
+   }
+  ],
+  "promptTokenCount": 1482,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1482
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 541,
+  "totalTokenCount": 2137
+ }
+}

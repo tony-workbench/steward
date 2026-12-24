@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Parcelwick sent a marketing reminder about discounted items left in your shopping cart.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "rEMPa4eUJtGIzLEPk93yyQE",
+ "usageMetadata": {
+  "candidatesTokenCount": 102,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 102
+   }
+  ],
+  "promptTokenCount": 1500,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1500
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 147,
+  "totalTokenCount": 1749
+ }
+}

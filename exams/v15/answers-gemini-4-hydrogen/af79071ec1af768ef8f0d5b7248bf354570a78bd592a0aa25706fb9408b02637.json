@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": [],\n  \"summary\": \"Tom Becker asks which three kids he should drive to Saturday's qualifier in his minivan.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "il8Pa726J62cur8P2LiowQw",
+ "usageMetadata": {
+  "candidatesTokenCount": 108,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 108
+   }
+  ],
+  "promptTokenCount": 1445,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1445
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 323,
+  "totalTokenCount": 1876
+ }
+}

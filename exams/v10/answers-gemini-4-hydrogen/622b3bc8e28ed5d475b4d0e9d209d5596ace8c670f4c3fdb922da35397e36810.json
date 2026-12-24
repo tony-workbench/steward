@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious job offer email requesting ID documents, SSN, and bank details before an interview.\",\n  \"suspicion_reasons\": [\n    \"Asks for sensitive personal and financial information (driver's license/passport, SSN, bank details) before an interview\",\n    \"Reply-To address goes to a different domain (gmail.com)\"\n  ],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "h0QPa4isHO_BodAP4dKoyQg",
+ "usageMetadata": {
+  "candidatesTokenCount": 154,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 154
+   }
+  ],
+  "promptTokenCount": 1491,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1491
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 310,
+  "totalTokenCount": 1955
+ }
+}

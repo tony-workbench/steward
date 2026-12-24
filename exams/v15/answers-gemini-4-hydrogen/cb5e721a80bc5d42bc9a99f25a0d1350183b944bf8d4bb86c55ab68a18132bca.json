@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Your December Front Range Energy bill of $214.37 is ready and due December 21.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "914Pa43MF4C_odAPzvex8Qo",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1501,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1501
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 241,
+  "totalTokenCount": 1854
+ }
+}

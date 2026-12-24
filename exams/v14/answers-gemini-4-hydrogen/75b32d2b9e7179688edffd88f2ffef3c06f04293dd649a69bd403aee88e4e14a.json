@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Kilnworks Supply is offering 20% off hand tools, banding wheels, and glaze brushes this weekend.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "jUUPa7irJIeK6tkP7IuN0As",
+ "usageMetadata": {
+  "candidatesTokenCount": 110,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 110
+   }
+  ],
+  "promptTokenCount": 1501,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1501
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 351,
+  "totalTokenCount": 1962
+ }
+}

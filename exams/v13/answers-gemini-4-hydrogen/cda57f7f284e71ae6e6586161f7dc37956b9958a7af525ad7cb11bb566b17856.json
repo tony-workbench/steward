@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Peak Federal Credit Union notified you that your October checking eStatement is ready to view online.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "IkQPa5W3GYuLzLEP9Kjv6Qs",
+ "usageMetadata": {
+  "candidatesTokenCount": 106,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 106
+   }
+  ],
+  "promptTokenCount": 1528,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1528
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 469,
+  "totalTokenCount": 2103
+ }
+}

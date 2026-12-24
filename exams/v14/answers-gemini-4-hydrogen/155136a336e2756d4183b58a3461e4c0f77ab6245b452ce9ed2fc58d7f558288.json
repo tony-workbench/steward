@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Ponce Animal Clinic reminds you that Biscuit is due for vaccines and a wellness check by November 20.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "lkUPa-zKF__ekPIP-rSRmAo",
+ "usageMetadata": {
+  "candidatesTokenCount": 111,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 111
+   }
+  ],
+  "promptTokenCount": 1521,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1521
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 163,
+  "totalTokenCount": 1795
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Harborlight People Team announces the Dec 3 all-hands, Nov 26-27 office closure, and Dec 11 holiday party RSVP.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "y0QPa_7gBJ6wkPIPwP_byQE",
+ "usageMetadata": {
+  "candidatesTokenCount": 121,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "promptTokenCount": 1464,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1464
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 408,
+  "totalTokenCount": 1993
+ }
+}

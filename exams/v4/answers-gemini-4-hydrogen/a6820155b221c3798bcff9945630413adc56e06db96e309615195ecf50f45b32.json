@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"November newsletter from Bramblewood Animal Shelter sharing adoption stories, an upcoming holiday event, and a wish list.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "zEIPa6OnEqOqvMcPtLHOwQg",
+ "usageMetadata": {
+  "candidatesTokenCount": 110,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 110
+   }
+  ],
+  "promptTokenCount": 1525,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1525
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 100,
+  "totalTokenCount": 1735
+ }
+}

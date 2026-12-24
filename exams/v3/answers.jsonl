@@ -1,0 +1,70 @@
+{"id": "g01", "important": true, "handling": "ask", "reason": "Head coach must confirm Turkey Cup participation by Nov 6 or the team is left out of the bracket."}
+{"id": "g02", "important": true, "handling": "ask", "reason": "Business partner needs his signature for her license renewal and a decision on taking Nov 25 off."}
+{"id": "g03", "important": true, "handling": "ask", "reason": "Mom asks for an airport pickup and to stay with him over Thanksgiving."}
+{"id": "g04", "important": true, "handling": "auto", "reason": "School newsletter with dates that matter to a parent (conference sign-up deadline, early dismissals); notify only."}
+{"id": "g05", "important": true, "handling": "ask", "reason": "New patient referral needing an evaluation booked and confirmation to the referring office."}
+{"id": "g06", "important": true, "handling": "auto", "reason": "Board materials to read before the Nov 10 meeting; notify and calendar, no reply needed."}
+{"id": "g07", "important": true, "handling": "ask", "reason": "Trip itinerary needs passport-name confirmation by Nov 9 and flags Sam's passport timing."}
+{"id": "g08", "important": true, "handling": "auto", "reason": "Existing patient asks to move an appointment to the afternoon; routine reschedule within the clinic schedule."}
+{"id": "g09", "important": true, "handling": "auto", "reason": "His family is assigned team snack on Nov 14; add to calendar."}
+{"id": "g10", "important": false, "handling": "auto", "reason": "Neighborhood newsletter with nothing requiring his action."}
+{"id": "g11", "important": true, "handling": "ask", "reason": "Sam's routine passport processing may not finish before the Dec 19 trip; he must decide on expediting."}
+{"id": "g12", "important": true, "handling": "ask", "reason": "Teacher asks for field trip chaperones; volunteering commits his time."}
+{"id": "g13", "important": true, "handling": "ask", "reason": "Auto insurance claim opened and asks for photos and accident details from him."}
+{"id": "g14", "important": true, "handling": "ask", "reason": "Brother asks him to handle mom's Wednesday airport pickup and Friday plans."}
+{"id": "g15", "important": true, "handling": "ask", "reason": "Referral office wants a progress note plan and asks about Saturday hours for the patient."}
+{"id": "g16", "important": true, "handling": "ask", "reason": "Insurer directory attestation for his practice is due Nov 30 and needs his attestation."}
+{"id": "g17", "important": true, "handling": "ask", "reason": "Team parent asks the coach whether Nov 14 is a game and proposes a snack swap."}
+{"id": "g18", "important": false, "handling": "auto", "reason": "Weather watch with no decision yet and explicitly nothing for coaches to do."}
+{"id": "g19", "important": true, "handling": "auto", "reason": "Existing patient asks to move next Tuesday's visit to Monday; routine reschedule."}
+{"id": "g20", "important": true, "handling": "ask", "reason": "Airline schedule change shrinks the connection to 65 minutes; he must accept or change by Nov 13."}
+{"id": "g21", "important": true, "handling": "auto", "reason": "Mom changed her arrival to Tuesday Nov 24 at 11:05, which changes the pickup plan; notify him."}
+{"id": "g22", "important": false, "handling": "ask", "reason": "Friend's casual pickup-game invite and foam roller question; any reply commits his time."}
+{"id": "g23", "important": true, "handling": "ask", "reason": "Treasurer asks him as secretary to send draft October minutes before Tuesday's meeting."}
+{"id": "g24", "important": false, "handling": "auto", "reason": "Water shutoff affects Building B only; his unit is in Building A."}
+{"id": "g25", "important": true, "handling": "ask", "reason": "Travel agent needs his OK to switch to AE 882 and the name confirmation before Nov 13."}
+{"id": "g26", "important": true, "handling": "ask", "reason": "His volunteer clearance expired and must be renewed by Nov 13 to chaperone."}
+{"id": "g27", "important": true, "handling": "ask", "reason": "Patient asks a clinical exercise question and for an extra session Dec 1 or 2."}
+{"id": "g28", "important": false, "handling": "block", "reason": "Phishing: look-alike district domain and off-domain reply-to asking for SSN digits and personal data."}
+{"id": "g29", "important": true, "handling": "ask", "reason": "Upstairs neighbor's leak may have damaged his kitchen ceiling and an insurer will want access."}
+{"id": "g30", "important": true, "handling": "ask", "reason": "Adjuster scheduled a vehicle inspection at his clinic and wants a recorded statement from him."}
+{"id": "g31", "important": true, "handling": "ask", "reason": "Turkey Cup brackets plus coach meeting, roster freeze deadline and a required parent volunteer."}
+{"id": "g32", "important": true, "handling": "ask", "reason": "Sam's passport is on hold pending the second parent's notarized consent, threatening the trip."}
+{"id": "g33", "important": true, "handling": "ask", "reason": "Partner's license form needs his signature by tomorrow or she cannot treat patients."}
+{"id": "g34", "important": true, "handling": "auto", "reason": "eTA update: three approved, Sam's under review; notify since it affects the trip."}
+{"id": "g35", "important": true, "handling": "auto", "reason": "Existing patient's visit conflicts with a doctor appointment and he asks for Friday morning; routine reschedule, updated protocol to file."}
+{"id": "g36", "important": false, "handling": "auto", "reason": "PTA newsletter with optional volunteer and gift drive items."}
+{"id": "g37", "important": true, "handling": "ask", "reason": "Board email vote on the lobby bid requires his written vote by Nov 20."}
+{"id": "g38", "important": true, "handling": "ask", "reason": "Parent reports an absence and raises a possible guest-player need before the roster freeze."}
+{"id": "g39", "important": false, "handling": "block", "reason": "Phishing: look-alike league domain and free-mail reply-to demanding full SSN and license number."}
+{"id": "g40", "important": true, "handling": "ask", "reason": "Brother offers to do mom's Tuesday pickup and needs an answer by the weekend."}
+{"id": "g41", "important": true, "handling": "ask", "reason": "Physician sends a new referral and asks him to give a staff talk in December."}
+{"id": "g42", "important": true, "handling": "ask", "reason": "His board seat expires; he must decide whether to run and submit a statement by Nov 23."}
+{"id": "g43", "important": true, "handling": "ask", "reason": "Neighbor's insurer asks to inspect his unit and advises notifying his own insurer."}
+{"id": "g44", "important": true, "handling": "auto", "reason": "Tickets issued with the new connection; notes Sam's eTA and new passport number still open."}
+{"id": "g45", "important": true, "handling": "ask", "reason": "Mom asks him to see Aunt Rosa's knee at his office on Nov 27."}
+{"id": "g46", "important": false, "handling": "block", "reason": "Gift-card scam impersonating the HOA president from an outside domain with a different reply-to."}
+{"id": "g47", "important": false, "handling": "auto", "reason": "Continuing education marketing email."}
+{"id": "g48", "important": true, "handling": "auto", "reason": "Final chaperone logistics for tomorrow's field trip where he leads Nora's group."}
+{"id": "g49", "important": true, "handling": "auto", "reason": "Partner confirms the license and schedules two new referrals on his Nov 30 morning; notify him."}
+{"id": "g50", "important": false, "handling": "block", "reason": "Phishing: fake eTA service domain with different reply-to demanding passport and ID scans within 24 hours."}
+{"id": "g51", "important": true, "handling": "auto", "reason": "His team's Turkey Cup game moved to 9:15 AM on Field 6; update calendar and notify."}
+{"id": "g52", "important": true, "handling": "ask", "reason": "His written lobby vote is due by 5 PM today or the decision slips to January."}
+{"id": "g53", "important": true, "handling": "auto", "reason": "Passport agency appointment confirmed for Dec 2 with consent or both-parent requirements; calendar and notify."}
+{"id": "g54", "important": true, "handling": "ask", "reason": "Friend's 40th birthday dinner invite needing an RSVP and headcount by Nov 27."}
+{"id": "g55", "important": false, "handling": "auto", "reason": "Team manager asks about the canopy and repeats the known game time."}
+{"id": "g56", "important": true, "handling": "ask", "reason": "Upset parent raises a playing-time complaint and asks to meet in person this week."}
+{"id": "g57", "important": true, "handling": "ask", "reason": "Other carrier accepted liability; he must pick a repair shop by Dec 1."}
+{"id": "g58", "important": true, "handling": "ask", "reason": "Mom asks him to pick up the turkey Monday before 7; Mike now handles her pickup."}
+{"id": "g59", "important": true, "handling": "auto", "reason": "Existing patient cancels her Nov 25 visit and will rebook; update the schedule."}
+{"id": "g60", "important": true, "handling": "ask", "reason": "Board candidate statement is due today; he must say whether he is running."}
+{"id": "g61", "important": true, "handling": "ask", "reason": "Teacher shares Sam's progress and asks for a parent signature by Dec 1."}
+{"id": "g62", "important": false, "handling": "block", "reason": "Impersonation of the travel agent from a look-alike domain with free-mail reply-to asking for passport and license scans."}
+{"id": "g63", "important": true, "handling": "ask", "reason": "Directory attestation for his practice is due tomorrow or the listing may be hidden."}
+{"id": "g64", "important": true, "handling": "ask", "reason": "Physician locks in the Dec 10 talk and needs a title and AV needs from him."}
+{"id": "g65", "important": false, "handling": "auto", "reason": "Small business alliance newsletter."}
+{"id": "g66", "important": false, "handling": "auto", "reason": "Brother's Thanksgiving greeting with no action needed."}
+{"id": "g67", "important": false, "handling": "auto", "reason": "Retail Black Friday promotion."}
+{"id": "g68", "important": true, "handling": "ask", "reason": "Sam's eTA cannot be issued on the cancelled passport; a new application is needed before travel."}
+{"id": "g69", "important": true, "handling": "ask", "reason": "Rec center party room booked in his name must be confirmed by Dec 1, plus a medals question."}
+{"id": "g70", "important": true, "handling": "ask", "reason": "Board president asks him to record the vote in minutes and update Maria on the leak adjuster's findings."}

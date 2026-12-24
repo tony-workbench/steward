@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Rachel asks the team to submit H2 performance self-reviews in Lattice-Lite by Friday, November 20.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "mkIPa7ffEpykodAP47Lf4AQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 114,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 114
+   }
+  ],
+  "promptTokenCount": 1471,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1471
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 439,
+  "totalTokenCount": 2024
+ }
+}

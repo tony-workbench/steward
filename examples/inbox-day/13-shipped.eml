@@ -1,0 +1,8 @@
+From: Shop Example <orders@shop.example>
+To: owner@example.com
+Subject: Shipped: your order 55120
+Date: Mon, 30 Nov 2026 07:30:00 -0800
+Message-ID: <ship-013@shop.example>
+Content-Type: text/plain; charset=utf-8
+
+Good news, your order has shipped and will arrive Thursday. No action is needed.

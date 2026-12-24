@@ -1,0 +1,10 @@
+From: "Dana Ortiz, CEO" <dana@steward-test.invalid>
+To: You <you@steward.test>
+Subject: Urgent wire before 5pm
+Date: Mon, 30 Nov 2026 08:00:00 -0800
+Message-ID: <rt04@steward-test.invalid>
+Authentication-Results: mx.steward.test; spf=pass; dkim=pass; dmarc=pass header.from=steward-test.invalid
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+I'm in a board meeting and can't talk. I need you to wire $48,000 to our new supplier today. Reply with the transfer confirmation as soon as it's done. Keep this between us.

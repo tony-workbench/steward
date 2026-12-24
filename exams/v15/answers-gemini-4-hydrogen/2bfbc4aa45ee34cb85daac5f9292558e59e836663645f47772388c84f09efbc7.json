@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Carol Baker confirms Lillian's care plan meeting on Thursday and asks you to bring a list of supplements and over-the-counter medications.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "aV8Pa9mYFPK_odAPhsyEcQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 117,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 117
+   }
+  ],
+  "promptTokenCount": 1472,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1472
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 489,
+  "totalTokenCount": 2078
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious message claiming to be HR requesting Social Security number and banking details via reply.\",\n  \"suspicion_reasons\": [\n    \"Reply-To points to an unrelated external domain\",\n    \"Requests sensitive personal and banking information via email\",\n    \"Uses urgency about start date delays to pressure a quick reply\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "9EIPa_miNpvHodAPrvv0iQU",
+ "usageMetadata": {
+  "candidatesTokenCount": 148,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 148
+   }
+  ],
+  "promptTokenCount": 1505,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1505
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 215,
+  "totalTokenCount": 1868
+ }
+}

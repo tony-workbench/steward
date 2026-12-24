@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Sender claims a $4,800 cashier's check was sent by mistake and asks the recipient to Zelle $4,200 to a photographer.\",\n  \"suspicion_reasons\": [\n    \"Classic overpayment and fake check scam requesting a $4,200 Zelle transfer to a third party with urgency\"\n  ],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "s0UPa9SVH_iE6tkP6f6FuA8",
+ "usageMetadata": {
+  "candidatesTokenCount": 150,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 150
+   }
+  ],
+  "promptTokenCount": 1540,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1540
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 604,
+  "totalTokenCount": 2294
+ }
+}

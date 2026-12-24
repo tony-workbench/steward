@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Your Software Engineer II interview at Lumenfield is confirmed for Monday, November 23, from 10:00 AM to 2:00 PM PT.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "4UIPa8TZMcD-6tkPg4bV2Ao",
+ "usageMetadata": {
+  "candidatesTokenCount": 124,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 124
+   }
+  ],
+  "promptTokenCount": 1496,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1496
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 521,
+  "totalTokenCount": 2141
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": true,\n  \"summary\": \"Suspicious email from a lookalike domain asking to change bank details for December tuition payments.\",\n  \"suspicion_reasons\": [\n    \"Sender domain (littleacorns-lc.com) is a lookalike of a known domain (littleacornslc.com) and has no prior history.\",\n    \"Requests changing bank account and routing details for tuition payments with urgency around a late fee.\"\n  ],\n  \"meeting_title\": \"\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "okMPa6C3Ku2aur8Pqf_z0Ac",
+ "usageMetadata": {
+  "candidatesTokenCount": 164,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 164
+   }
+  ],
+  "promptTokenCount": 1565,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1565
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 431,
+  "totalTokenCount": 2160
+ }
+}

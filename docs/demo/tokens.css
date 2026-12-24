@@ -1,0 +1,94 @@
+/* Steward's one palette and type scale. Both pages (the monitor and the approvals page) and the sample site
+   link this file first and take every colour and every font size from it; nothing else defines one.
+
+   The brand is cream and terracotta. One colour per meaning, everywhere:
+   terracotta (action) = the thing to press; green (good) = handled or open; amber (warn) = needs you;
+   crimson (stop) = stopped, refused or take back; grey (neutral) = left for you; blue (info) = in progress.
+   Each meaning has three shades: the colour itself for fills, dots and strokes (text on it takes --on-*),
+   a tint for a background, and a -text shade that reads at 4.5:1 or more on the page, a card, an inset
+   and its own tint. tests/test_inbox_page.py computes those ratios in light and dark. */
+:root {
+  --bg: #FDF6E3;
+  --surface: #FFFFFF;
+  --inset: #F7EFDB;
+  --text: #2B2520;
+  --muted: #5E5549;
+  --line: #E5DAC3;
+  --brand: #D85A30;
+  --action: #AE421C;
+  --on-action: #FFFFFF;
+  --good: #1F7A54;
+  --on-good: #FFFFFF;
+  --good-tint: #DDF0E4;
+  --good-text: #14563B;
+  --warn: #D9960F;
+  --on-warn: #2B2520;
+  --warn-tint: #FBEBC0;
+  --warn-text: #744500;
+  --stop: #BE123C;
+  --on-stop: #FFFFFF;
+  --stop-tint: #FCE3E8;
+  --stop-text: #9C1036;
+  --neutral: #6E665B;
+  --on-neutral: #FFFFFF;
+  --neutral-tint: #EEE7D8;
+  --neutral-text: #4F483E;
+  --info: #2563A8;
+  --on-info: #FFFFFF;
+  --info-tint: #E0EBFA;
+  --info-text: #1D4C8A;
+  --shadow: 0 1px 2px rgba(60, 40, 10, .06), 0 4px 16px rgba(60, 40, 10, .06);
+  --scrim: rgba(43, 37, 32, .45);  /* behind a dialog */
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* The type scale: six steps, and no text smaller than the first. Body text is --fs-3. The week drawing is sized in
+     its own units, chosen so its text stays at 12px or more on screen. */
+  --fs-1: 12px;
+  --fs-2: 14px;
+  --fs-3: 16px;
+  --fs-4: 20px;
+  --fs-5: 28px;
+  --fs-6: 36px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1B1713;
+    --surface: #26211C;
+    --inset: #302A24;
+    --text: #F3ECDD;
+    --muted: #BDB3A3;
+    --line: #453D34;
+    --brand: #E0683C;
+    --action: #EC8259;
+    --on-action: #1B1713;
+    --good: #5FC494;
+    --on-good: #10231A;
+    --good-tint: #1D3528;
+    --good-text: #92DDB7;
+    --warn: #E9A93B;
+    --on-warn: #1B1713;
+    --warn-tint: #3B2D10;
+    --warn-text: #F2C572;
+    --stop: #FB7185;
+    --on-stop: #1B1713;
+    --stop-tint: #45202B;
+    --stop-text: #FDA4B4;
+    --neutral: #A69C8D;
+    --on-neutral: #1B1713;
+    --neutral-tint: #37312A;
+    --neutral-text: #D2C9BA;
+    --info: #7AB0F0;
+    --on-info: #101B2B;
+    --info-tint: #1E2D44;
+    --info-text: #A9CDF7;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 6px 20px rgba(0, 0, 0, .25);
+    color-scheme: dark;
+  }
+}
+
+/* The keyboard's place is always drawn, and nothing moves for someone who asked for stillness. */
+:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Mom booked her Thanksgiving flight for November 25 and asks for an airport pickup and to stay until Sunday.\",\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "DkQPa86uJMOQ8L0P-4SNkQ0",
+ "usageMetadata": {
+  "candidatesTokenCount": 111,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 111
+   }
+  ],
+  "promptTokenCount": 1483,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1483
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 401,
+  "totalTokenCount": 1995
+ }
+}

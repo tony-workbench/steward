@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Lauren asks you to handle Thursday daycare pickup, take Theo to his check-up on the 17th, and pick a hardware finish.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "WEQPa-yIDs2EodAPw8PgiAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 118,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 118
+   }
+  ],
+  "promptTokenCount": 1485,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1485
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 514,
+  "totalTokenCount": 2117
+ }
+}

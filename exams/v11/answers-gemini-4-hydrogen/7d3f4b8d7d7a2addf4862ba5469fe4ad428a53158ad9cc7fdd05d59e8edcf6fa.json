@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Weekly Fitloop fitness summary showing 31,204 steps, 142 active minutes, and 3 workouts.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "1EIPa76LNcWtodAP-OibiQY",
+ "usageMetadata": {
+  "candidatesTokenCount": 115,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 115
+   }
+  ],
+  "promptTokenCount": 1431,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1431
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 247,
+  "totalTokenCount": 1793
+ }
+}

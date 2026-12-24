@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"suspicion_reasons\": [],\n  \"summary\": \"InvoiceNest confirmed a $900.00 payment from Hearthstone Candle Co. for your copywriting invoice, with deposit expected on November 23.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "IEYPa8_zNdaeur8PurXy8Ag",
+ "usageMetadata": {
+  "candidatesTokenCount": 121,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "promptTokenCount": 1480,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1480
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 423,
+  "totalTokenCount": 2024
+ }
+}

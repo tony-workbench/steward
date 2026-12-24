@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Sender proposes an overpayment scam involving a cashier's check and an urgent Zelle or wire transfer.\",\n  \"suspicion_reasons\": [\n    \"Classic overpayment scam: offers a cashier's check for more than the purchase price and pressures the recipient to send the balance via Zelle or wire right away.\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "2kIPa6WALdaxvMcPquLZMQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 143,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 143
+   }
+  ],
+  "promptTokenCount": 1451,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1451
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 251,
+  "totalTokenCount": 1845
+ }
+}

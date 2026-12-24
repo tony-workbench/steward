@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Marcus Webb sent the agenda for Monday's sync, asking Jordan and the team to bring top priorities or send updates by 10am.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "RUIPa8SmHc7zkPIPgpyMoQw",
+ "usageMetadata": {
+  "candidatesTokenCount": 118,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 118
+   }
+  ],
+  "promptTokenCount": 1450,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1450
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 531,
+  "totalTokenCount": 2099
+ }
+}

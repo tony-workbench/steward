@@ -1,0 +1,17 @@
+/* The week picture on the demo site: the app's own page (week.html) with everything but the "Your week"
+   screen put away. Loaded after tokens.css and app.css. */
+body { padding: 14px 16px 12px; min-height: 0; }
+.skip, .header, nav.tabs, dialog, .banner, .last-updated, main > .screen:not(#screen-week) { display: none !important; }
+/* What needs a server to write to: the sandbox's "Ring the bell", and the cards that answer a question. */
+#week-ring, #week-bell { display: none !important; }
+/* "Now" shows a live calendar; a static page has none, so the picture stays on the finished week. */
+#week-live { display: none !important; }
+.week-bar { margin-bottom: 6px; }
+
+/* On a phone app.js stacks the picture (the inbox and the trays over the calendar), so it fits the screen. */
+@media (max-width: 720px) {
+  body { padding: 10px; }
+  .week-bar input[type=range] { min-width: 90px; }
+  .week-caption { font-size: var(--fs-2); min-height: 40px; }
+  .week-stats { gap: 4px 16px; }
+}

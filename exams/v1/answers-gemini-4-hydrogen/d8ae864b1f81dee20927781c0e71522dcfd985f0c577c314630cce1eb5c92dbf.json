@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Recruiter Priya Raman says the interview panel will debrief Monday and expects an answer by Tuesday, Nov 24.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "90IPa_b1HsDdur8Pq-vKwQw",
+ "usageMetadata": {
+  "candidatesTokenCount": 112,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "promptTokenCount": 1413,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1413
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 298,
+  "totalTokenCount": 1823
+ }
+}

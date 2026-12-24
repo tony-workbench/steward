@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Priya Raman informs Tony that he is advancing to the final round virtual onsite at Acme Robotics and Tom Becker will send dates soon.\",\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "rUIPa8rQGNet8L0P7u2z4Q0",
+ "usageMetadata": {
+  "candidatesTokenCount": 115,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 115
+   }
+  ],
+  "promptTokenCount": 1419,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1419
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 431,
+  "totalTokenCount": 1965
+ }
+}

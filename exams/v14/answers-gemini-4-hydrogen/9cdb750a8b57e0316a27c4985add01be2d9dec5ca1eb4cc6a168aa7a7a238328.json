@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-10T14:00:00-05:00\",\n      \"duration_minutes\": 60\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Q4 Pipeline Review - Insights\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"summary\": \"Marcus Webb invited you to the Q4 Pipeline Review - Insights meeting on November 10.\",\n  \"important\": true,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "fkUPa8PvHte36tkPiqOAwA8",
+ "usageMetadata": {
+  "candidatesTokenCount": 166,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 166
+   }
+  ],
+  "promptTokenCount": 1554,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1554
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 714,
+  "totalTokenCount": 2434
+ }
+}

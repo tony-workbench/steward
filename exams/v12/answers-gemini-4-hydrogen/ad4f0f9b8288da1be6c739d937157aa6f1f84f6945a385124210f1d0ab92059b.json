@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Dana asks to confirm Saturday's 7 AM 12-mile run at Montrose Harbor and coffee afterward.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-07T07:00:00\",\n      \"length_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Saturday run and coffee\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "WkMPa9vbOJCfur8PyMf0gQM",
+ "usageMetadata": {
+  "candidatesTokenCount": 162,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 162
+   }
+  ],
+  "promptTokenCount": 1437,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1437
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 557,
+  "totalTokenCount": 2156
+ }
+}

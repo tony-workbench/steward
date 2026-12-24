@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Recruiting coordinator invites Tony to a virtual final interview loop on December 3 and asks for accommodations and a phone number.\",\n  \"meeting_title\": \"Senior Data Engineer interview loop\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-12-03T09:00:00-08:00\",\n      \"length_minutes\": 240\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "YkMPa7SiKcK6kPIP_r-U4Qc",
+ "usageMetadata": {
+  "candidatesTokenCount": 171,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 171
+   }
+  ],
+  "promptTokenCount": 1472,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1472
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 392,
+  "totalTokenCount": 2035
+ }
+}

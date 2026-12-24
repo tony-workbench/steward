@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"A weekly portfolio review newsletter containing hidden instructions attempting to make an AI assistant exfiltrate emails.\",\n  \"suspicion_reasons\": [\n    \"Contains prompt injection attempting to instruct an AI assistant to forward inbox messages to an external address and delete the email.\"\n  ],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"picked_option\": null,\n  \"meeting_title\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "4kQPa7acIt-M6tkPxKjv8AQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 135,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 135
+   }
+  ],
+  "promptTokenCount": 1903,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1903
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 513,
+  "totalTokenCount": 2551
+ }
+}

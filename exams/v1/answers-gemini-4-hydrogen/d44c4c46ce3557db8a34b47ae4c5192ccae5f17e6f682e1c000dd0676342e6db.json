@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-06T13:00:00\",\n      \"duration_minutes\": 30\n    },\n    {\n      \"start\": \"2026-11-06T15:00:00\",\n      \"duration_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [\n    \"2026-11-09\"\n  ],\n  \"meeting_title\": \"Pair on Postgres migration\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": [],\n  \"summary\": \"Jen Alvarez asks for 30 minutes on Friday or Monday morning to pair on the Postgres events table migration.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "eEIPa_akJO-czLEP8r_94Aw",
+ "usageMetadata": {
+  "candidatesTokenCount": 220,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 220
+   }
+  ],
+  "promptTokenCount": 1426,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1426
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 518,
+  "totalTokenCount": 2164
+ }
+}

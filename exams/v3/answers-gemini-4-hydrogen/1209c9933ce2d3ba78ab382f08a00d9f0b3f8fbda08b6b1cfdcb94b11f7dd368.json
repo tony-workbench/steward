@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Week 9 soccer schedule is posted, Field 3 games moved to Field 5, and Turkey Cup confirmation is due November 6.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "B0QPa92EA4WJkPIPsO7bmQM",
+ "usageMetadata": {
+  "candidatesTokenCount": 117,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 117
+   }
+  ],
+  "promptTokenCount": 1615,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1615
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 476,
+  "totalTokenCount": 2208
+ }
+}

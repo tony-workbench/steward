@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": [],\n  \"summary\": \"Jordan asks Riley to pick up Mia from piano on Wednesday at 5:15 and shares home delivery updates.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "1l4Pa9PoKKaWur8P05qe4A4",
+ "usageMetadata": {
+  "candidatesTokenCount": 113,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 113
+   }
+  ],
+  "promptTokenCount": 1449,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1449
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 316,
+  "totalTokenCount": 1878
+ }
+}

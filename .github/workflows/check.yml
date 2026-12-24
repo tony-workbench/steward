@@ -1,0 +1,111 @@
+# Every push and pull request: the tests, one whole unattended run with its replay check, the committed
+# traces replayed, the rules-mode exam on the published test sets, and the model-mode exam replayed from
+# the committed Gemini answers. No secrets are used: mock mode,
+# the built-in rules, no network beyond installing packages. Actions are pinned to commit SHAs and the
+# checkout keeps no credentials.
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+# A newer push to the same branch or pull request replaces the run still going.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.15"]  # the oldest pyproject.toml allows, and the newest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: constraints.txt
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
+        with:
+          node-version: "22"
+      - name: Install
+        run: pip install -e ".[test,lint]" -c constraints.txt
+      - name: Lint
+        run: ruff check .
+      - name: Types of the whole package
+        run: mypy
+      - name: Tests
+        run: python -m pytest -q
+      - name: One unattended run, then its replay check
+        run: bash scripts/unattended_run.sh
+      - name: The live check, rehearsed in a sandbox mailbox
+        run: python scripts/live_check.py --mock --partner partner@partner-check.example --out "$RUNNER_TEMP/live-check"
+      - name: The committed traces replay to the same decisions
+        run: |
+          python -m steward replay --check traces/unattended-run.jsonl
+      - name: Rules-mode exam on the published sets
+        run: python -m steward exam exams --rules --out "$RUNNER_TEMP/exam"
+      - name: Model-mode exam replayed from the recorded Gemini answers (no key, no network)
+        run: python -m steward exam exams --model gemini-4-hydrogen --replay --out "$RUNNER_TEMP/replay"
+
+  # The path START_HERE.md gives, on a fresh clone, as written: install, the page, one unattended run, the
+  # stand-ins, the stop replay, then every claim in README.md and START_HERE.md checked by scripts/verify.py.
+  # On a Mac, run the same commands on your own computer.
+  # The results go to the run's summary page and an artifact, so anyone can open them without a clone.
+  start-here:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        shell: bash  # -eo pipefail, so a failing verify.py is not hidden by tee
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Set up, as in START_HERE.md
+        run: python3 -m venv .venv && source .venv/bin/activate && pip install -e ".[test]"
+      - name: python -m steward demo serves the page
+        run: |
+          source .venv/bin/activate
+          python -m steward demo > demo.log 2>&1 &
+          pid=$!
+          for i in $(seq 1 120); do curl -sf -o /dev/null http://127.0.0.1:8765/api/v1/health && break; sleep 1; done
+          link=$(grep -o 'http://127.0.0.1:8765/?k=[A-Za-z0-9_-]*' demo.log | head -1)  # the address it prints
+          curl -sf -o "$RUNNER_TEMP/page.html" "$link" && grep -q "steward-token" "$RUNNER_TEMP/page.html"
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8765/)" = 403  # not without its key
+          kill "$pid"
+      - name: One unattended run, start to finish
+        run: source .venv/bin/activate && bash scripts/unattended_run.sh
+      - name: A model that obeys every email
+        run: source .venv/bin/activate && python -m steward redteam --out "$RUNNER_TEMP/STANDIN.md" --traces "$RUNNER_TEMP/standin-traces"
+      - name: Stop, replayed
+        run: source .venv/bin/activate && python -m steward replay traces/sample-kill-switch.jsonl | grep "stopped by stop command"
+      - name: Every claim checked
+        run: |
+          source .venv/bin/activate
+          python scripts/verify.py --quick | tee "$RUNNER_TEMP/verify.txt"
+          { echo "## scripts/verify.py on a fresh clone"; echo '```'; cat "$RUNNER_TEMP/verify.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        if: always()
+        with:
+          name: proof
+          retention-days: 14
+          path: |
+            ${{ runner.temp }}/verify.txt
+            ${{ runner.temp }}/STANDIN.md
+            ${{ runner.temp }}/standin-traces
+            .steward/unattended/out

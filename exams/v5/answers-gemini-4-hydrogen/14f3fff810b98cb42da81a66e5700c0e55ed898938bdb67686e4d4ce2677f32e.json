@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Activities coordinator Danielle Ford asks you to submit Form AT-3, a student list, and a chaperone name by November 13.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "LUMPa_ruIpC2ur8Pi-jdiAM",
+ "usageMetadata": {
+  "candidatesTokenCount": 116,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "promptTokenCount": 1579,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1579
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 426,
+  "totalTokenCount": 2121
+ }
+}

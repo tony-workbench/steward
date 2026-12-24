@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"Tom can drive Saturday's carpool, asks about picking up Ava Patterson, and says he cannot host Sunday's build session.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "-V4Pa77gN9aeur8PurXy8Ag",
+ "usageMetadata": {
+  "candidatesTokenCount": 115,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 115
+   }
+  ],
+  "promptTokenCount": 1471,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1471
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 564,
+  "totalTokenCount": 2150
+ }
+}

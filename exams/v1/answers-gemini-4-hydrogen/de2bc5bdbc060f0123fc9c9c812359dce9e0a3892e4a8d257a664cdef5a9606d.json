@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"summary\": \"First Harbor Bank reminds Tony that his Visa payment is due today.\",\n  \"suspicion_reasons\": [],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "E0MPa8PtJLXA8L0P3NTSqAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 102,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 102
+   }
+  ],
+  "promptTokenCount": 1461,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1461
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 396,
+  "totalTokenCount": 1959
+ }
+}

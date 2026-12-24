@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"action_needed\",\n  \"important\": true,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": [],\n  \"summary\": \"Tomasz Nowak offers $6,800 cash for Priya's Honda CR-V and asks to pick it up next Saturday.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "nEMPa9GwNIqSvMcPusKF8Aw",
+ "usageMetadata": {
+  "candidatesTokenCount": 116,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "promptTokenCount": 1445,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1445
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 339,
+  "totalTokenCount": 1900
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Automated confirmation that your Data Engineer II application to Tessellate Health was sent.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "fUMPa_KfE8KdkPIP4eniwAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 103,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 103
+   }
+  ],
+  "promptTokenCount": 1430,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1430
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 297,
+  "totalTokenCount": 1830
+ }
+}

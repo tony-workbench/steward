@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Recruiter Rob Castellano asks for three afternoon time windows the week of Dec 7 for an intro call and notice period confirmation.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Quarrystone Financial intro call\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "qUMPa5KzJu3EodAPqcL52AQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 121,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "promptTokenCount": 1473,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1473
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 414,
+  "totalTokenCount": 2008
+ }
+}

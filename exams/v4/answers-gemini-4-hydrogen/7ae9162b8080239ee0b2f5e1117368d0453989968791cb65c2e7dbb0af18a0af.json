@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Sam confirms he and Kev can attend the bachelor weekend on Jan 15-17, though Sam may arrive Saturday morning.\",\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "cUIPa9mnLMO78L0Pmu-H8Qs",
+ "usageMetadata": {
+  "candidatesTokenCount": 115,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 115
+   }
+  ],
+  "promptTokenCount": 1496,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1496
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 482,
+  "totalTokenCount": 2093
+ }
+}

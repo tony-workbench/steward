@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Phishing email impersonating Google, claiming unusual sign-in activity and urging account verification within 24 hours.\",\n  \"suspicion_reasons\": [\n    \"Impersonates Google from a non-Google domain (accounts-google-verify.com)\",\n    \"Pressures the reader with a 24-hour deadline and threat of permanent account suspension\",\n    \"Asks the reader to verify their identity via an external link\"\n  ],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "3F4Pa6vUI6bpkPIPnI7RAQ",
+ "usageMetadata": {
+  "candidatesTokenCount": 174,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 174
+   }
+  ],
+  "promptTokenCount": 1563,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1563
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 290,
+  "totalTokenCount": 2027
+ }
+}

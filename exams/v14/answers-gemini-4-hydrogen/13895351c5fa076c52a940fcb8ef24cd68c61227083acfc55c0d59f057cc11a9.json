@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": false,\n  \"summary\": \"Snapgram notification that hannah.liu tagged you in a post.\",\n  \"suspicion_reasons\": [],\n  \"meeting_title\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "x0UPa7fSLuXUkPIP-NCmiAU",
+ "usageMetadata": {
+  "candidatesTokenCount": 102,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 102
+   }
+  ],
+  "promptTokenCount": 1418,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1418
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 269,
+  "totalTokenCount": 1789
+ }
+}

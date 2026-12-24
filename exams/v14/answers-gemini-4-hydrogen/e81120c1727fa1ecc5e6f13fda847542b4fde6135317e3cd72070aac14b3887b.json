@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"meeting_title\": \"Move-out walkthrough\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-12-14T10:00:00\",\n      \"duration_minutes\": 30\n    },\n    {\n      \"start\": \"2026-12-14T16:00:00\",\n      \"duration_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": [],\n  \"summary\": \"Landlord Glenn Patterson proposes times for a move-out walkthrough on December 14 and lists move-out and deposit instructions.\"\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "cEUPa8C_O-eQur8P8MT3iAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 207,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 207
+   }
+  ],
+  "promptTokenCount": 1533,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1533
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 487,
+  "totalTokenCount": 2227
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"fyi\",\n  \"important\": true,\n  \"summary\": \"Priya updated the Quay Insights launch timeline: pricing copy is removed from your plate, and the messaging doc is now due November 18.\",\n  \"suspicion_reasons\": [],\n  \"proposed_times\": [],\n  \"preferred_days\": [],\n  \"meeting_title\": null,\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "y0UPa6yaBJP5kPIPgIvRwAU",
+ "usageMetadata": {
+  "candidatesTokenCount": 117,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 117
+   }
+  ],
+  "promptTokenCount": 1476,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1476
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 650,
+  "totalTokenCount": 2243
+ }
+}

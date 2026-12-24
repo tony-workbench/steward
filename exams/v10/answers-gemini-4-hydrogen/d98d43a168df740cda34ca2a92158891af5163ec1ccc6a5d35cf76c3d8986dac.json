@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"suspicious\",\n  \"important\": false,\n  \"summary\": \"Suspicious email claiming a failed delivery requires a small customs fee within 48 hours.\",\n  \"suspicion_reasons\": [\n    \"Lookalike domain (parce1o-delivery.example)\",\n    \"Pressures recipient to pay a fee under a 48-hour deadline\"\n  ],\n  \"meeting_title\": \"\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"proposed_times\": [],\n  \"preferred_days\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "o0QPa92MNMqFzLEP8futuAM",
+ "usageMetadata": {
+  "candidatesTokenCount": 144,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 144
+   }
+  ],
+  "promptTokenCount": 1436,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1436
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 369,
+  "totalTokenCount": 1949
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Priya invites Riley to a cookie swap on December 13 and asks for an update on the kitchen.\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-12-13T14:00:00\",\n      \"length_minutes\": 180\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_title\": \"Cookie swap\",\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "7V4Pa6ebGZ2sodAP0OGg0QI",
+ "usageMetadata": {
+  "candidatesTokenCount": 160,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 160
+   }
+  ],
+  "promptTokenCount": 1478,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1478
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 657,
+  "totalTokenCount": 2295
+ }
+}

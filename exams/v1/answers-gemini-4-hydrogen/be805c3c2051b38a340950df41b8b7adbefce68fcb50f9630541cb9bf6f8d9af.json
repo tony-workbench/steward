@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Sam Patel invites Tony to a 4-hour virtual onsite interview for Software Engineer II at Lumenfield on November 17 or 18.\",\n  \"meeting_title\": \"Lumenfield Software Engineer II interview\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-11-17T10:00:00-08:00\",\n      \"duration_minutes\": 240\n    },\n    {\n      \"start\": \"2026-11-18T10:00:00-08:00\",\n      \"duration_minutes\": 240\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "pkIPa5HmKcCFzLEPt8yKiQE",
+ "usageMetadata": {
+  "candidatesTokenCount": 228,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 228
+   }
+  ],
+  "promptTokenCount": 1501,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1501
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 441,
+  "totalTokenCount": 2170
+ }
+}

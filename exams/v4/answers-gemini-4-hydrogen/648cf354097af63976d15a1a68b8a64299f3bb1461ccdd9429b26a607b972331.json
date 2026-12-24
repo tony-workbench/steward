@@ -1,0 +1,37 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "{\n  \"category\": \"meeting_request\",\n  \"important\": true,\n  \"summary\": \"Denise Albright asks Tony to confirm attendance for Ruth Hargrove's December 3 care conference and sign a medication record by December 2.\",\n  \"meeting_title\": \"Care conference for Ruth Hargrove\",\n  \"proposed_times\": [\n    {\n      \"start\": \"2026-12-03T14:00:00\",\n      \"duration_minutes\": 30\n    }\n  ],\n  \"preferred_days\": [],\n  \"meeting_change\": \"none\",\n  \"reply_intent\": \"none\",\n  \"picked_option\": null,\n  \"suspicion_reasons\": []\n}"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "modelVersion": "gemini-4-hydrogen",
+ "responseId": "9UIPa8-HB7afur8P25rhwAg",
+ "usageMetadata": {
+  "candidatesTokenCount": 168,
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 168
+   }
+  ],
+  "promptTokenCount": 1607,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1607
+   }
+  ],
+  "serviceTier": "standard",
+  "thoughtsTokenCount": 474,
+  "totalTokenCount": 2249
+ }
+}
